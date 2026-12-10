@@ -19,7 +19,8 @@ This app is made using HTML, CSS, and JavaScript for the Lingotran LaunchPad int
 - 10 second timer for each question (green → yellow → red).
 - 3 lives ❤️, the game ends if you lose them all.
 - Streak bonus 🔥: more points for answering right in a row and for answering fast.
-- 🔊 Hear it button that says the word out loud.
+- 🗣️ How to say button that breaks the word into easy sounds (like nee · ru).
+- 💡 One 50/50 hint per game that removes 2 wrong answers (or press H).
 - Confetti and sounds for right and wrong answers.
 - Results screen with score, best streak and a list of words to practise.
 - Best score is saved in the browser (localStorage).

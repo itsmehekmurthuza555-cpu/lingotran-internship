@@ -1,20 +1,20 @@
 // ===== all the words =====
 const allWords = [
-  { word: "Water", meaning: "ನೀರು", say: "neeru", emoji: "💧" },
-  { word: "Milk", meaning: "ಹಾಲು", say: "haalu", emoji: "🥛" },
-  { word: "Food", meaning: "ಊಟ", say: "oota", emoji: "🍛" },
-  { word: "House", meaning: "ಮನೆ", say: "mane", emoji: "🏠" },
-  { word: "Mother", meaning: "ಅಮ್ಮ", say: "amma", emoji: "👩" },
-  { word: "Friend", meaning: "ಸ್ನೇಹಿತ", say: "snehita", emoji: "🤝" },
-  { word: "Book", meaning: "ಪುಸ್ತಕ", say: "pustaka", emoji: "📖" },
-  { word: "Flower", meaning: "ಹೂವು", say: "hoovu", emoji: "🌸" },
-  { word: "Thank you", meaning: "ಧನ್ಯವಾದ", say: "dhanyavaada", emoji: "🙏" },
-  { word: "Come", meaning: "ಬಾ", say: "baa", emoji: "👋" },
-  { word: "Father", meaning: "ಅಪ್ಪ", say: "appa", emoji: "👨" },
-  { word: "Tree", meaning: "ಮರ", say: "mara", emoji: "🌳" },
-  { word: "Sun", meaning: "ಸೂರ್ಯ", say: "soorya", emoji: "☀️" },
-  { word: "Dog", meaning: "ನಾಯಿ", say: "naayi", emoji: "🐶" },
-  { word: "Rain", meaning: "ಮಳೆ", say: "male", emoji: "🌧️" }
+  { word: "Water", meaning: "ನೀರು", say: "neeru", sound: "nee · ru", emoji: "💧" },
+  { word: "Milk", meaning: "ಹಾಲು", say: "haalu", sound: "haa · lu", emoji: "🥛" },
+  { word: "Food", meaning: "ಊಟ", say: "oota", sound: "oo · ta", emoji: "🍛" },
+  { word: "House", meaning: "ಮನೆ", say: "mane", sound: "ma · ne", emoji: "🏠" },
+  { word: "Mother", meaning: "ಅಮ್ಮ", say: "amma", sound: "am · ma", emoji: "👩" },
+  { word: "Friend", meaning: "ಸ್ನೇಹಿತ", say: "snehita", sound: "snay · hi · ta", emoji: "🤝" },
+  { word: "Book", meaning: "ಪುಸ್ತಕ", say: "pustaka", sound: "pus · ta · ka", emoji: "📖" },
+  { word: "Flower", meaning: "ಹೂವು", say: "hoovu", sound: "hoo · vu", emoji: "🌸" },
+  { word: "Thank you", meaning: "ಧನ್ಯವಾದ", say: "dhanyavaada", sound: "dhan · ya · vaa · da", emoji: "🙏" },
+  { word: "Come", meaning: "ಬಾ", say: "baa", sound: "baa", emoji: "👋" },
+  { word: "Father", meaning: "ಅಪ್ಪ", say: "appa", sound: "ap · pa", emoji: "👨" },
+  { word: "Tree", meaning: "ಮರ", say: "mara", sound: "ma · ra", emoji: "🌳" },
+  { word: "Sun", meaning: "ಸೂರ್ಯ", say: "soorya", sound: "soor · ya", emoji: "☀️" },
+  { word: "Dog", meaning: "ನಾಯಿ", say: "naayi", sound: "naa · yi", emoji: "🐶" },
+  { word: "Rain", meaning: "ಮಳೆ", say: "male", sound: "ma · le", emoji: "🌧️" }
 ];
 
 const QUESTIONS_PER_GAME = 10;
@@ -32,6 +32,7 @@ let missed = [];
 let answered = false;
 let timeLeft = 0;
 let timer;
+let hintUsed = false;
 
 // ===== grab elements from the page =====
 const startScreen = document.getElementById("startScreen");
@@ -49,6 +50,8 @@ const wordText = document.getElementById("word");
 const optionsBox = document.getElementById("options");
 const feedback = document.getElementById("feedback");
 const feedbackText = document.getElementById("feedbackText");
+const sayBox = document.getElementById("sayBox");
+const hintBtn = document.getElementById("hintBtn");
 
 
 // ===== helper: shuffle an array (same trick as before!) =====
@@ -88,6 +91,8 @@ function startGame() {
   bestStreak = 0;
   correctCount = 0;
   missed = [];
+  hintUsed = false;
+  updateHintButton();
 
   showScreen(gameScreen);
   showQuestion();
@@ -106,7 +111,8 @@ function showQuestion() {
   livesText.textContent = "❤️".repeat(lives) + "🤍".repeat(3 - lives);
   scoreText.textContent = `⭐ ${score}`;
   feedback.classList.add("hidden");
-  document.getElementById("speakBtn").textContent = "🔊 Hear it";
+  sayBox.classList.add("hidden");
+  hintBtn.classList.remove("hidden");
 
   // make 4 choices: 1 right + 3 wrong
   const wrongOnes = shuffle(allWords.filter(function (w) {
@@ -208,6 +214,7 @@ function checkAnswer(button, choice) {
   streakText.textContent = streak >= 2 ? `🔥 ${streak} in a row!` : "Keep going!";
   scoreText.textContent = `⭐ ${score}`;
   livesText.textContent = "❤️".repeat(lives) + "🤍".repeat(3 - lives);
+  hintBtn.classList.add("hidden");
   feedback.classList.remove("hidden");
 }
 
@@ -283,60 +290,41 @@ function endGame() {
 }
 
 
-// ===== say the word out loud =====
-let voices = [];
-let talk; // keep it here so Chrome doesn't drop it mid-sentence
-
-// Chrome loads the voices a bit late, so we save them when they're ready
-function loadVoices() {
-  voices = speechSynthesis.getVoices();
-}
-
-if ("speechSynthesis" in window) {
-  loadVoices();
-  speechSynthesis.onvoiceschanged = loadVoices;
-}
-
-function speakWord() {
+// ===== show how to say the word =====
+function showHowToSay() {
   const current = questions[index];
-  const speakBtn = document.getElementById("speakBtn");
+  sayBox.innerHTML = `
+    <span class="say-big">${current.sound}</span>
+    <span class="say-tip">Say it slowly, one part at a time 🙂</span>
+  `;
+  sayBox.classList.remove("hidden");
+}
 
-  // browser can't talk at all -> just show how to say it
-  if (!("speechSynthesis" in window)) {
-    speakBtn.textContent = `🗣️ say "${current.say}"`;
-    return;
-  }
 
-  if (voices.length === 0) loadVoices();
+// ===== 50/50 hint: hide 2 wrong answers (once per game) =====
+function useHint() {
+  if (answered || hintUsed) return;
+  hintUsed = true;
 
-  // best voice: Kannada -> Indian English -> any English -> anything
-  const kannada = voices.find(function (v) { return v.lang.startsWith("kn"); });
-  const indian = voices.find(function (v) { return v.lang === "en-IN"; });
-  const english = voices.find(function (v) { return v.lang.startsWith("en"); });
+  const current = questions[index];
+  const buttons = optionsBox.querySelectorAll(".option");
+  let removed = 0;
 
-  if (kannada) {
-    talk = new SpeechSynthesisUtterance(current.meaning);
-    talk.voice = kannada;
-  } else {
-    talk = new SpeechSynthesisUtterance(current.say);
-    talk.voice = indian || english || voices[0] || null;
-    talk.lang = "en-IN";
-  }
-  talk.rate = 0.8;
+  buttons.forEach(function (btn) {
+    const isRight = btn.querySelector(".kn").textContent === current.meaning;
+    if (!isRight && removed < 2) {
+      btn.disabled = true;
+      btn.classList.add("gone");
+      removed++;
+    }
+  });
 
-  talk.onstart = function () {
-    speakBtn.textContent = "🔊 Speaking...";
-  };
-  talk.onend = function () {
-    speakBtn.textContent = "🔊 Hear it";
-  };
-  talk.onerror = function () {
-    speakBtn.textContent = `🗣️ say "${current.say}"`;
-  };
+  updateHintButton();
+}
 
-  speechSynthesis.cancel(); // stop anything stuck from before
-  speechSynthesis.resume();
-  speechSynthesis.speak(talk);
+function updateHintButton() {
+  hintBtn.disabled = hintUsed;
+  hintBtn.textContent = hintUsed ? "💡 Hint used" : "💡 50/50 hint (1 left)";
 }
 
 
@@ -401,9 +389,10 @@ makeLetters();
 document.getElementById("startBtn").addEventListener("click", startGame);
 document.getElementById("againBtn").addEventListener("click", startGame);
 document.getElementById("nextBtn").addEventListener("click", nextQuestion);
-document.getElementById("speakBtn").addEventListener("click", speakWord);
+document.getElementById("sayBtn").addEventListener("click", showHowToSay);
+hintBtn.addEventListener("click", useHint);
 
-// ===== keyboard: 1-4 to answer, Enter for next =====
+// ===== keyboard: 1-4 to answer, H for hint, Enter for next =====
 document.addEventListener("keydown", function (event) {
   if (gameScreen.classList.contains("hidden")) return;
 
@@ -411,6 +400,8 @@ document.addEventListener("keydown", function (event) {
 
   if (!answered && event.key >= "1" && event.key <= "4") {
     buttons[Number(event.key) - 1].click();
+  } else if (!answered && (event.key === "h" || event.key === "H")) {
+    useHint();
   } else if (answered && event.key === "Enter") {
     event.preventDefault();
     nextQuestion();
