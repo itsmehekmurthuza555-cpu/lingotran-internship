@@ -106,6 +106,7 @@ function showQuestion() {
   livesText.textContent = "❤️".repeat(lives) + "🤍".repeat(3 - lives);
   scoreText.textContent = `⭐ ${score}`;
   feedback.classList.add("hidden");
+  document.getElementById("speakBtn").textContent = "🔊 Hear it";
 
   // make 4 choices: 1 right + 3 wrong
   const wrongOnes = shuffle(allWords.filter(function (w) {
@@ -283,23 +284,58 @@ function endGame() {
 
 
 // ===== say the word out loud =====
+let voices = [];
+let talk; // keep it here so Chrome doesn't drop it mid-sentence
+
+// Chrome loads the voices a bit late, so we save them when they're ready
+function loadVoices() {
+  voices = speechSynthesis.getVoices();
+}
+
+if ("speechSynthesis" in window) {
+  loadVoices();
+  speechSynthesis.onvoiceschanged = loadVoices;
+}
+
 function speakWord() {
   const current = questions[index];
-  const voices = speechSynthesis.getVoices();
-  const kannadaVoice = voices.find(function (v) {
-    return v.lang.startsWith("kn");
-  });
+  const speakBtn = document.getElementById("speakBtn");
 
-  let talk;
-  if (kannadaVoice) {
+  // browser can't talk at all -> just show how to say it
+  if (!("speechSynthesis" in window)) {
+    speakBtn.textContent = `🗣️ say "${current.say}"`;
+    return;
+  }
+
+  if (voices.length === 0) loadVoices();
+
+  // best voice: Kannada -> Indian English -> any English -> anything
+  const kannada = voices.find(function (v) { return v.lang.startsWith("kn"); });
+  const indian = voices.find(function (v) { return v.lang === "en-IN"; });
+  const english = voices.find(function (v) { return v.lang.startsWith("en"); });
+
+  if (kannada) {
     talk = new SpeechSynthesisUtterance(current.meaning);
-    talk.voice = kannadaVoice;
+    talk.voice = kannada;
   } else {
-    // no Kannada voice on this computer, so read the english spelling
     talk = new SpeechSynthesisUtterance(current.say);
+    talk.voice = indian || english || voices[0] || null;
     talk.lang = "en-IN";
   }
   talk.rate = 0.8;
+
+  talk.onstart = function () {
+    speakBtn.textContent = "🔊 Speaking...";
+  };
+  talk.onend = function () {
+    speakBtn.textContent = "🔊 Hear it";
+  };
+  talk.onerror = function () {
+    speakBtn.textContent = `🗣️ say "${current.say}"`;
+  };
+
+  speechSynthesis.cancel(); // stop anything stuck from before
+  speechSynthesis.resume();
   speechSynthesis.speak(talk);
 }
 
