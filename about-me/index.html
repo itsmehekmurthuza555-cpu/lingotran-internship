@@ -3,32 +3,326 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Me</title>
+  <title>Mehek Murthuza | About Me</title>
+  <meta name="description" content="Mehek Murthuza - BCA student and technical intern at Lingotran">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="intro">
-  <img src="images.jpg" alt="My avatar">
-  <div>
-  <h1>Hello, I'm Mehek Murthuza</h1>
-  <p>I am a second-year BCA student at St. Joseph's College, Jayalakshmipuram<br> i am  technical intern at Lingotran.</p><br>
-  </div>
-  </div>
-  <h2>Languages I speak</h2>
-  <ul>
-    <li>English</li>
-    <li>Hindi</li>
-    <li>kannada</li>
-    <li>urdu</li>
-  </ul>
 
-  <h2>What I want to learn</h2>
-  <ul>
-    <li>Full stack development</li>
-    <li>Building apps with AI </li>
-  </ul>
+  <!-- background effects -->
+  <canvas id="bgCanvas"></canvas>
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
 
-  <h2>Find me online</h2>
-  <p><a href="https://github.com/itsmehekmurthuza555-cpu">My GitHub profile</a></p>
+  <!-- top navigation -->
+  <nav class="navbar">
+    <a href="#home" class="logo">Mehek<span>.</span></a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- hero section -->
+  <header class="hero" id="home">
+    <div class="photo-ring">
+      <img src="images.jpg" alt="Mehek's avatar">
+    </div>
+
+    <p class="hello">👋 Hello, I'm</p>
+    <h1>Mehek Murthuza</h1>
+    <p class="typing-line">
+      <span id="typingText"></span><span class="cursor">|</span>
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#projects" class="btn btn-main">See my work</a>
+      <a href="https://github.com/itsmehekmurthuza555-cpu" class="btn btn-outline" target="_blank">GitHub</a>
+    </div>
+
+    <a href="#about" class="scroll-down">↓</a>
+  </header>
+
+  <main>
+    <!-- about -->
+    <section id="about" class="reveal">
+      <h2 class="section-title">About me</h2>
+      <div class="glass about-box">
+        <p>
+          I'm a second-year <b>BCA student</b> at St. Joseph's College, Jayalakshmipuram,
+          and a <b>technical intern at Lingotran</b>. I love building small, colourful web
+          apps that make learning feel fun.
+        </p>
+
+        <div class="stats">
+          <div class="stat">
+            <span class="stat-num" data-target="4">0</span>
+            <span class="stat-label">Languages I speak</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-target="3">0</span>
+            <span class="stat-label">Projects built</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-target="2">0</span>
+            <span class="stat-label">Year of BCA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- skills -->
+    <section id="skills" class="reveal">
+      <h2 class="section-title">Languages I speak</h2>
+      <div class="chips">
+        <span class="chip">🇬🇧 English</span>
+        <span class="chip">🇮🇳 Hindi</span>
+        <span class="chip">🌼 Kannada</span>
+        <span class="chip">✒️ Urdu</span>
+      </div>
+
+      <h2 class="section-title">What I'm learning</h2>
+      <div class="cards">
+        <div class="glass card tilt">
+          <div class="card-icon">💻</div>
+          <h3>Full stack development</h3>
+          <p>HTML, CSS, JavaScript now. Backend and databases next.</p>
+        </div>
+        <div class="glass card tilt">
+          <div class="card-icon">🤖</div>
+          <h3>Building apps with AI</h3>
+          <p>Learning how to add smart features to my own apps.</p>
+        </div>
+        <div class="glass card tilt">
+          <div class="card-icon">🌿</div>
+          <h3>Git &amp; GitHub</h3>
+          <p>Branches, pull requests and publishing with GitHub Pages.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- projects -->
+    <section id="projects" class="reveal">
+      <h2 class="section-title">My projects</h2>
+      <div class="glass project tilt">
+        <div class="project-preview">
+          <span>ನೀರು</span>
+        </div>
+        <div class="project-info">
+          <span class="tag">Featured</span>
+          <h3>LingoFlip 🧠</h3>
+          <p>
+            A quiz game to learn Kannada words. Pick the right answer before the timer
+            runs out, build a streak and beat your best score!
+          </p>
+          <div class="tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <a href="../lingoflip/" class="btn btn-main">Play now ▶</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section id="contact" class="reveal">
+      <h2 class="section-title">Find me online</h2>
+      <div class="glass contact-box">
+        <p>Want to see my code or say hi? Find me on GitHub 💜</p>
+        <a href="https://github.com/itsmehekmurthuza555-cpu" class="btn btn-main" target="_blank">My GitHub profile</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>Made with 💜 by Mehek for Lingotran LaunchPad</footer>
+
+  <button id="topBtn" title="Back to top">↑</button>
+
+  <script>
+    // ===== 1. floating dots background (canvas) =====
+    const canvas = document.getElementById("bgCanvas");
+    const ctx = canvas.getContext("2d");
+    let dots = [];
+
+    function makeDots() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      dots = [];
+
+      // fewer dots on small screens
+      const count = Math.floor(canvas.width / 25);
+
+      for (let i = 0; i < count; i++) {
+        dots.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          speedX: (Math.random() - 0.5) * 0.6,
+          speedY: (Math.random() - 0.5) * 0.6,
+          size: Math.random() * 3 + 1
+        });
+      }
+    }
+
+    function drawDots() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      for (let i = 0; i < dots.length; i++) {
+        const d = dots[i];
+
+        // move the dot
+        d.x += d.speedX;
+        d.y += d.speedY;
+
+        // bounce off the edges
+        if (d.x < 0 || d.x > canvas.width) d.speedX *= -1;
+        if (d.y < 0 || d.y > canvas.height) d.speedY *= -1;
+
+        // draw the dot
+        ctx.beginPath();
+        ctx.arc(d.x, d.y, d.size, 0, Math.PI * 2);
+        ctx.fillStyle = "rgba(167, 139, 250, 0.6)";
+        ctx.fill();
+
+        // draw a line to dots that are close
+        for (let j = i + 1; j < dots.length; j++) {
+          const other = dots[j];
+          const dist = Math.hypot(d.x - other.x, d.y - other.y);
+
+          if (dist < 120) {
+            ctx.beginPath();
+            ctx.moveTo(d.x, d.y);
+            ctx.lineTo(other.x, other.y);
+            ctx.strokeStyle = `rgba(244, 114, 182, ${0.25 - dist / 500})`;
+            ctx.stroke();
+          }
+        }
+      }
+
+      requestAnimationFrame(drawDots);
+    }
+
+    makeDots();
+    drawDots();
+    window.addEventListener("resize", makeDots);
+
+
+    // ===== 2. typing effect =====
+    const words = [
+      "BCA Student 🎓",
+      "Tech Intern @ Lingotran 💼",
+      "Future Full Stack Developer 🚀",
+      "I speak 4 languages 🌍"
+    ];
+    const typingText = document.getElementById("typingText");
+    let wordIndex = 0;
+    let letterIndex = 0;
+    let deleting = false;
+
+    function typeEffect() {
+      const word = words[wordIndex];
+
+      if (deleting) {
+        letterIndex--;
+      } else {
+        letterIndex++;
+      }
+
+      typingText.textContent = word.slice(0, letterIndex);
+
+      let speed = deleting ? 40 : 90;
+
+      // finished typing the word -> wait, then delete
+      if (!deleting && letterIndex === word.length) {
+        speed = 1500;
+        deleting = true;
+      }
+
+      // finished deleting -> go to next word
+      if (deleting && letterIndex === 0) {
+        deleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+        speed = 300;
+      }
+
+      setTimeout(typeEffect, speed);
+    }
+
+    typeEffect();
+
+
+    // ===== 3. show sections when you scroll to them =====
+    const revealItems = document.querySelectorAll(".reveal");
+
+    const observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          countUp(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    revealItems.forEach(function (item) {
+      observer.observe(item);
+    });
+
+
+    // ===== 4. numbers count up (0 -> target) =====
+    function countUp(section) {
+      const numbers = section.querySelectorAll(".stat-num");
+
+      numbers.forEach(function (num) {
+        if (num.dataset.done) return; // only run once
+        num.dataset.done = "yes";
+
+        const target = Number(num.dataset.target);
+        let current = 0;
+
+        const timer = setInterval(function () {
+          current++;
+          num.textContent = current;
+          if (current >= target) clearInterval(timer);
+        }, 250);
+      });
+    }
+
+
+    // ===== 5. 3D tilt on cards when mouse moves =====
+    const tiltCards = document.querySelectorAll(".tilt");
+
+    tiltCards.forEach(function (card) {
+      card.addEventListener("mousemove", function (e) {
+        const box = card.getBoundingClientRect();
+        const x = e.clientX - box.left - box.width / 2;
+        const y = e.clientY - box.top - box.height / 2;
+
+        card.style.transform = `perspective(800px) rotateX(${-y / 20}deg) rotateY(${x / 20}deg) translateY(-4px)`;
+      });
+
+      card.addEventListener("mouseleave", function () {
+        card.style.transform = "";
+      });
+    });
+
+
+    // ===== 6. back to top button =====
+    const topBtn = document.getElementById("topBtn");
+
+    window.addEventListener("scroll", function () {
+      if (window.scrollY > 400) {
+        topBtn.classList.add("show");
+      } else {
+        topBtn.classList.remove("show");
+      }
+    });
+
+    topBtn.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
 </body>
 </html>
