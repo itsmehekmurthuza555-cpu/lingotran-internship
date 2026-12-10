@@ -1,0 +1,52 @@
+body {
+  font-family: 'Trebuchet MS', sans-serif;
+  font-size: 17px;
+  background-color: #f7f3ec;
+  color: #1f2a2e;
+  margin: 0;
+  padding: 28px;
+}
+
+h1 {
+  font-family: 'Palatino Linotype', Palatino, serif;
+  font-size: 2.6rem;
+  letter-spacing: -0.5px;
+  color: #2e5e5a;
+}
+
+p {
+  line-height: 1.7;
+}
+
+a {
+  color: #c8553d;
+}
+
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.intro img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #2e5e5a;
+}
+
+@media (max-width: 600px) {
+  .intro {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  body {
+    padding: 16px;
+  }
+}
