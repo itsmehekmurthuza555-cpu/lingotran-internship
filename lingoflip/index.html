@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LingoFlip</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Noto+Sans+Kannada:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>LingoFlip</h1>
+    <p class="tagline">Turning words into connections</p>
+    <p class="subtitle">Flip a card to unlock a language</p>
+  </header>
+
+  <main class="phone">
+    <!-- top bar of the chat -->
+    <div class="chat-top">
+      <div class="avatar">ಅ</div>
+      <div>
+        <p class="buddy-name">Kannada Buddy</p>
+        <p id="counter" class="status"></p>
+      </div>
+    </div>
+
+    <div class="progress">
+      <div id="progressBar"></div>
+    </div>
+
+    <!-- the messages -->
+    <div class="chat">
+      <div class="msg me" id="question">
+        How do you say <span id="emoji"></span> <b id="front"></b>?
+      </div>
+
+      <div class="msg buddy hidden" id="typing">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+
+      <div class="msg buddy hidden" id="answer">
+        <span id="back"></span>
+        <span id="sound"></span>
+      </div>
+    </div>
+
+    <div class="check hidden" id="check">
+      <span>Did you get it right?</span>
+      <button id="rightBtn">✓</button>
+      <button id="wrongBtn">✗</button>
+    </div>
+
+    <div class="buttons">
+      <button id="prevBtn">←</button>
+      <button id="flipBtn">Reveal</button>
+      <button id="nextBtn">→</button>
+    </div>
+
+    <p id="score" class="score"></p>
+  </main>
+
+  <p class="hint">Explore the unknown ← → to navigate</p>
+  <footer>Made by Mehek for Lingotran LaunchPad</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

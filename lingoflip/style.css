@@ -1,0 +1,301 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Nunito", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 24px;
+  color: #3b2470;
+  background: linear-gradient(135deg, #fce7f3, #ede9fe, #e0f2fe);
+}
+
+/* heading */
+header {
+  text-align: center;
+}
+
+header h1 {
+  font-size: 40px;
+  font-weight: 800;
+  color: #6d28d9;
+}
+
+.tagline {
+  font-size: 17px;
+  font-weight: 700;
+  color: #8b5cf6;
+  margin-top: 4px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #a78bfa;
+  margin-top: 6px;
+}
+
+/* the phone box */
+.phone {
+  width: 100%;
+  max-width: 360px;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid white;
+  border-radius: 28px;
+  padding: 18px;
+  box-shadow: 0 15px 35px rgba(139, 92, 246, 0.18);
+}
+
+/* top bar */
+.chat-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #ede4ff;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #c4b5fd, #f9a8d4);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Noto Sans Kannada", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.buddy-name {
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.status {
+  font-size: 12px;
+  color: #8b74c4;
+}
+
+/* little green "online" dot */
+.status::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #4ade80;
+  margin-right: 5px;
+}
+
+/* progress bar */
+.progress {
+  height: 6px;
+  background: #ede4ff;
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 14px 0;
+}
+
+#progressBar {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #c4b5fd, #f9a8d4);
+  border-radius: 6px;
+  transition: width 0.4s ease;
+}
+
+/* chat messages */
+.chat {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 170px;
+  padding: 6px 2px;
+}
+
+.msg {
+  max-width: 80%;
+  padding: 10px 16px;
+  font-size: 16px;
+  line-height: 1.4;
+  animation: popIn 0.35s ease;
+}
+
+.me {
+  align-self: flex-end;
+  background: linear-gradient(135deg, #a78bfa, #c084fc);
+  color: white;
+  border-radius: 20px 20px 6px 20px;
+}
+
+.buddy {
+  align-self: flex-start;
+  background: #f5f0ff;
+  border: 1px solid #ede4ff;
+  border-radius: 20px 20px 20px 6px;
+}
+
+#back {
+  display: block;
+  font-family: "Noto Sans Kannada", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+#sound {
+  font-size: 13px;
+  color: #8b74c4;
+}
+
+/* typing dots */
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #a78bfa;
+  margin: 0 2px;
+  animation: blink 1s infinite;
+}
+
+.dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.dot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes blink {
+  0%, 80%, 100% {
+    opacity: 0.25;
+    transform: translateY(0);
+  }
+  40% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* did you get it right? */
+.check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 6px 0 4px;
+  font-size: 14px;
+  color: #6d28d9;
+  animation: popIn 0.35s ease;
+}
+
+.check button {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.check button:hover {
+  transform: scale(1.1);
+}
+
+#rightBtn {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+#wrongBtn {
+  background: #ffe4e6;
+  color: #be123c;
+}
+
+/* main buttons */
+.buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 14px;
+}
+
+.buttons button {
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 800;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.2s;
+}
+
+#prevBtn,
+#nextBtn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: white;
+  color: #7c3aed;
+  border: 2px solid #e9d5ff;
+}
+
+#flipBtn {
+  height: 44px;
+  padding: 0 30px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #a78bfa, #f472b6);
+  color: white;
+}
+
+.buttons button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(167, 139, 250, 0.35);
+}
+
+.buttons button:active {
+  transform: scale(0.95);
+}
+
+.score {
+  text-align: center;
+  font-size: 13px;
+  color: #8b74c4;
+  margin-top: 10px;
+  min-height: 18px;
+}
+
+.hint {
+  font-size: 13px;
+  color: #8b5cf6;
+}
+
+footer {
+  font-size: 13px;
+  color: #a78bfa;
+}
+
+/* keep this at the bottom */
+.hidden {
+  display: none;
+}
