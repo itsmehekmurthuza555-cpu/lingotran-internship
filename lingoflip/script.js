@@ -39,14 +39,12 @@ function showCard() {
   counter.textContent = `Word ${index + 1} of ${cards.length}`;
   progressBar.style.width = ((index + 1) / cards.length) * 100 + "%";
 
-  // hide the reply until Reveal is pressed
   clearTimeout(typingTimer);
   revealed = false;
   typing.classList.add("hidden");
   answer.classList.add("hidden");
   check.classList.add("hidden");
 
-  // hide and show the question again so it pops in
   question.classList.add("hidden");
   setTimeout(function () {
     question.classList.remove("hidden");
@@ -78,6 +76,23 @@ function prevCard() {
   showCard();
 }
 
+function shuffleCards() {
+  // go from the last card down to the second card
+  for (let i = cards.length - 1; i > 0; i--) {
+    // pick a random spot from 0 to i
+    let j = Math.floor(Math.random() * (i + 1));
+
+    // swap card i and card j using temp
+    let temp = cards[i];
+    cards[i] = cards[j];
+    cards[j] = temp;
+  }
+
+  // go back to the first card and show it
+  index = 0;
+  showCard();
+}
+
 function markAnswer(isRight) {
   tried++;
   if (isRight) {
@@ -90,6 +105,7 @@ function markAnswer(isRight) {
 document.getElementById("flipBtn").addEventListener("click", reveal);
 document.getElementById("nextBtn").addEventListener("click", nextCard);
 document.getElementById("prevBtn").addEventListener("click", prevCard);
+document.getElementById("shuffleBtn").addEventListener("click", shuffleCards);
 document.getElementById("rightBtn").addEventListener("click", function () {
   markAnswer(true);
 });
@@ -97,7 +113,6 @@ document.getElementById("wrongBtn").addEventListener("click", function () {
   markAnswer(false);
 });
 
-// keyboard shortcuts
 document.addEventListener("keydown", function (event) {
   if (event.code === "Space") {
     event.preventDefault();
