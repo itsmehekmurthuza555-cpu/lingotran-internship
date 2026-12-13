@@ -52,17 +52,15 @@ fine for testing.
 
 ## Put it online for everyone (free)
 
-The game runs on **Render** (free) and the data is kept on **Neon** (free Postgres that doesn't expire).
-Render's own free database is deleted after 30 days, and Render's free server forgets files when it
-restarts, so the data must live on Neon.
+1. Sign in to **render.com**, connect your GitHub, then click **New > Blueprint** and pick the
+   `lingotran-internship` repo (branch `task6-quizora-node`). Render reads `render.yaml` and creates
+   the game **and** its database, and connects them by itself.
+2. Click **Apply**. After a few minutes the game is live at `https://quizora-xxxx.onrender.com`.
+   Open `/api/health` on that address to check it says `"store":"postgres"`.
 
-1. **Neon**: sign up at neon.tech, create a project called `quizora`, then click **Connect**, choose the
-   **pooled connection** and copy the address (it starts with `postgresql://`).
-2. **Render**: sign up at render.com with GitHub, click **New > Blueprint**, pick the `lingotran-internship`
-   repo. Render reads `render.yaml` and sets up the `quizora` web service.
-3. When Render asks for `DATABASE_URL`, paste the Neon address. Click **Apply**.
-4. After a few minutes the game is live at `https://quizora-xxxx.onrender.com`. Open
-   `/api/health` on that address to check it says `"store":"postgres"`.
+**Keep the data forever:** Render's free database expires after 30 days. Before then, make a free
+**Neon** database (neon.tech, never expires), copy the data across with `pg_dump` / `psql`,
+and change `DATABASE_URL` in the Render web service to the Neon pooled address.
 
 The free Render server sleeps after 15 minutes with no players. The first visit after that takes about
 a minute, and the game shows "Waking up the server…" while it waits.

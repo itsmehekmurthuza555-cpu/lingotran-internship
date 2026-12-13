@@ -10,11 +10,18 @@ const crypto = require('crypto');
 const newId = () => crypto.randomBytes(12).toString('hex');
 
 // ---------- POSTGRES ----------
+function noSsl(url) {
+  if (process.env.DB_SSL === 'off') return true;
+  if (process.env.DB_SSL === 'on') return false;
+  try { const h = new URL(url).hostname; return h === 'localhost' || h === '127.0.0.1' || !h.includes('.'); } catch (e) { return false; }
+}
+
 function postgresStore(url) {
   const { Pool } = require('pg');
   const pool = new Pool({
     connectionString: url,
-    ssl: /localhost|127\.0\.0\.1/.test(url) ? false : { rejectUnauthorized: false },
+    // no SSL for a database on the same computer or inside Render's private network (host with no dots)
+    ssl: noSsl(url) ? false : { rejectUnauthorized: false },
     max: Number(process.env.DB_POOL || 10),
     connectionTimeoutMillis: 15000,   // Neon can take a moment to wake up
     idleTimeoutMillis: 30000

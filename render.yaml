@@ -1,4 +1,14 @@
 # Render setup for Quizora (free plan). Render reads this file when you choose "New > Blueprint".
+# The game and its database are created together, and Render connects them by itself
+# (no password is ever copied by hand or put on GitHub).
+# Note: Render's free database expires after 30 days. Before that, move the data to Neon
+# (free, never expires) and put the Neon address in the web service's DATABASE_URL.
+databases:
+  - name: quizora-db
+    plan: free
+    databaseName: quizora
+    user: quizora
+
 services:
   - type: web
     name: quizora
@@ -10,6 +20,8 @@ services:
     healthCheckPath: /api/health
     envVars:
       - key: DATABASE_URL
-        sync: false        # you paste the Neon address in Render, so the password never goes on GitHub
+        fromDatabase:
+          name: quizora-db
+          property: connectionString
       - key: NODE_VERSION
         value: "22"
