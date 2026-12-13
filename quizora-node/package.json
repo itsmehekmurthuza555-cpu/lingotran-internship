@@ -1,0 +1,12 @@
+{
+  "name": "quizora",
+  "version": "1.0.0",
+  "description": "Quizora word quiz (English, Kannada, Spanish) running on Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
