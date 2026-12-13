@@ -1,2 +1,5 @@
 node_modules/
-scores.json
+data/players.json
+data/players.json.tmp
+.env
+tools/last-load-test-ids.json

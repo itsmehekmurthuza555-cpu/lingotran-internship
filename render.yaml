@@ -1,0 +1,15 @@
+# Render setup for Quizora (free plan). Render reads this file when you choose "New > Blueprint".
+services:
+  - type: web
+    name: quizora
+    runtime: node
+    plan: free
+    rootDir: quizora-node
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false        # you paste the Neon address in Render, so the password never goes on GitHub
+      - key: NODE_VERSION
+        value: "22"

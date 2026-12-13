@@ -1,47 +1,126 @@
 // Quizora server (Node.js + Express)
-// 1. Sends the game files (in the "public" folder) to the browser
-// 2. Saves the high scores in scores.json, so everyone sees the same list
-
+// - Sends the game (public folder) to phones and laptops
+// - Saves every player's progress in the database (Postgres on Neon, or a file when testing)
+// - Picks words, checks answers and gives XP, so rewards can't be faked or claimed twice
 const express = require('express');
-const fs = require('fs');
 const path = require('path');
+const makeStore = require('./lib/store');
+const game = require('./lib/game');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
-const SCORES_FILE = path.join(__dirname, 'scores.json');
+const store = makeStore();
 
-app.use(express.json());                                  // lets the server read JSON sent by the game
-app.use(express.static(path.join(__dirname, 'public')));  // index.html, style.css, script.js, data, assets
+app.disable('x-powered-by');
+app.use(express.json({ limit: '10kb' }));
+app.use(express.static(path.join(__dirname, 'public'), {
+  setHeaders(res, file) {   // big audio/video files can be cached by the phone; the page itself always fresh
+    res.setHeader('Cache-Control', /\.(mp3|mp4|jpg|png|svg|js)$/.test(file) && !file.endsWith('app.js') ? 'public, max-age=86400' : 'no-cache');
+  }
+}));
 
-// Read the scores from the file (empty list if the file isn't there yet)
-function readScores() {
+// ---------- checks for what the phone sends ----------
+const ID = /^[a-f0-9]{24}$/;
+function bad(res, msg, code = 400) { return res.status(code).json({ error: msg }); }
+function pickEnum(v, list) { return list.includes(v) ? v : null; }
+function cleanName(v) { return String(v || '').replace(/[^\p{L}\p{N} _.-]/gu, '').trim().slice(0, 16) || 'PLAYER'; }
+
+// Run one change for one player; handles "player not found" and errors in one place
+async function forPlayer(req, res, fn) {
+  const id = req.body.id || req.query.id;
+  if (!ID.test(id || '')) return bad(res, 'Unknown player. Reload the game.', 404);
   try {
-    return JSON.parse(fs.readFileSync(SCORES_FILE, 'utf8'));
+    const out = await store.withPlayer(id, (doc, name) => fn(doc, name));
+    if (out === null) return bad(res, 'Unknown player. Reload the game.', 404);
+    if (out && out.error) return res.status(409).json(out);
+    res.json(out);
   } catch (e) {
-    return [];
+    console.error(req.path, e);
+    bad(res, 'Something went wrong on the server. Please try again.', 500);
   }
 }
+const day = req => game.checkDay(req.body.day || req.query.day);
 
-// GET /api/scores -> the top 5 scores
-app.get('/api/scores', function (req, res) {
-  res.json(readScores());
+// ---------- API ----------
+app.get('/api/health', async (req, res) => {
+  try { res.json({ ok: true, store: store.kind, players: await store.count(), words: game.wordCount() }); }
+  catch (e) { res.status(500).json({ ok: false }); }
 });
 
-// POST /api/scores -> add a new score, keep the top 5
-app.post('/api/scores', function (req, res) {
-  const name = String(req.body.name || 'PLAYER').slice(0, 10);
-  const points = Number(req.body.points) || 0;
-  const mode = String(req.body.mode || '').slice(0, 30);
-
-  const list = readScores();
-  list.push({ name: name, points: points, mode: mode });
-  list.sort(function (a, b) { return b.points - a.points; });
-  const top5 = list.slice(0, 5);
-
-  fs.writeFileSync(SCORES_FILE, JSON.stringify(top5, null, 2));
-  res.json(top5);
+// New player (the phone keeps the id it gets back)
+app.post('/api/player', async (req, res) => {
+  try {
+    const name = cleanName(req.body.name);
+    const { id, doc } = await store.createPlayer(name, game.newDoc);
+    res.json({ id, profile: game.profile(doc, name, day(req)) });
+  } catch (e) { console.error(e); bad(res, 'Could not create a player. Please try again.', 500); }
 });
 
-app.listen(PORT, function () {
-  console.log('Quizora is running at http://localhost:' + PORT);
+app.post('/api/me', (req, res) => forPlayer(req, res, (doc, name) => {
+  if (req.body.name) doc.name = cleanName(req.body.name);
+  return game.profile(doc, doc.name || name, day(req));
+}));
+
+app.post('/api/daily', (req, res) => {
+  const d = day(req), lang = pickEnum(req.body.lang, game.LANGS), g = pickEnum(req.body.g, game.GROUPS);
+  if (!d || !lang || !g) return bad(res, 'Check your phone\'s date and try again.');
+  forPlayer(req, res, doc => game.startDaily(doc, d, lang, g));
 });
+
+app.post('/api/stop', (req, res) => {
+  const lang = pickEnum(req.body.lang, game.LANGS), g = pickEnum(req.body.g, game.GROUPS), lvl = pickEnum(req.body.lvl, game.LEVELS);
+  if (!lang || !g || !lvl) return bad(res, 'Unknown stop.');
+  forPlayer(req, res, doc => {
+    const li = game.LEVELS.indexOf(lvl);
+    if (li > 0 && !(doc.stars[lang + '|' + g + '|' + game.LEVELS[li - 1]] >= 1)) return { error: 'Get a star on the stop before this one first.' };
+    return game.startStop(doc, lang, g, lvl);
+  });
+});
+
+app.post('/api/answer', (req, res) => {
+  const kind = pickEnum(req.body.kind, ['daily', 'stop']);
+  const i = Number.isInteger(req.body.i) ? req.body.i : -1;
+  const pick = req.body.pick === null ? null : String(req.body.pick ?? '');
+  if (!kind || i < 0) return bad(res, 'Bad answer.');
+  forPlayer(req, res, doc => game.answer(doc, kind, i, pick, req.body.secs, day(req)));
+});
+
+app.post('/api/resume', (req, res) => {
+  const kind = pickEnum(req.body.kind, ['daily', 'stop']);
+  if (!kind) return bad(res, 'Bad request.');
+  forPlayer(req, res, doc => game.resume(doc, kind, day(req)));
+});
+
+app.post('/api/fifty', (req, res) => {
+  const kind = pickEnum(req.body.kind, ['daily', 'stop']);
+  const i = Number.isInteger(req.body.i) ? req.body.i : -1;
+  if (!kind || i < 0) return bad(res, 'Bad request.');
+  forPlayer(req, res, doc => game.fifty(doc, kind, i));
+});
+
+app.post('/api/finish', (req, res) => {
+  const kind = pickEnum(req.body.kind, ['daily', 'stop']);
+  const d = day(req);
+  if (!kind || (kind === 'daily' && !d)) return bad(res, 'Bad request.');
+  forPlayer(req, res, doc => game.finish(doc, kind, d));
+});
+
+app.get('/api/wod', (req, res) => {
+  const d = day(req), lang = pickEnum(req.query.lang, game.LANGS), g = pickEnum(req.query.g, game.GROUPS);
+  if (!d || !lang || !g) return bad(res, 'Bad request.');
+  res.json(game.wordOfDay(lang, g, d));
+});
+
+app.get('/api/scores', async (req, res) => {
+  try { res.json(await store.topScores(10)); }
+  catch (e) { console.error(e); res.json([]); }
+});
+
+app.use('/api', (req, res) => bad(res, 'Not found', 404));
+
+// ---------- start ----------
+store.init().then(() => {
+  const server = app.listen(PORT, () => console.log(`Quizora is running at http://localhost:${PORT} (saving to ${store.kind})`));
+  const stop = () => server.close(() => store.close().then(() => process.exit(0)));
+  process.on('SIGTERM', stop); process.on('SIGINT', stop);
+}).catch(e => { console.error('Could not open the database:', e.message); process.exit(1); });
