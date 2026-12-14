@@ -6,13 +6,23 @@ const express = require('express');
 const path = require('path');
 const makeStore = require('./lib/store');
 const game = require('./lib/game');
+const voiceRoutes = require('./lib/voiceRoutes');   // Voice Translate (speech -> translation)
 
 const app = express();
 const PORT = process.env.PORT || 3000;
 const store = makeStore();
 
 app.disable('x-powered-by');
-app.use(express.json({ limit: '10kb' }));
+app.set('trust proxy', 1);
+app.use((req, res, next) => {   // basic browser safety headers
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+  res.setHeader('X-Frame-Options', 'SAMEORIGIN');
+  next();
+});   // Render sits in front of us; this makes https links come out right
+// Small JSON for the game; the voice route reads its own (bigger) body because it carries audio
+const smallJson = express.json({ limit: '10kb' });
+app.use((req, res, next) => req.path === '/api/voice/translate' ? next() : smallJson(req, res, next));
 app.use(express.static(path.join(__dirname, 'public'), {
   setHeaders(res, file) {   // big audio/video files can be cached by the phone; the page itself always fresh
     res.setHeader('Cache-Control', /\.(mp3|mp4|jpg|png|svg|js)$/.test(file) && !file.endsWith('app.js') ? 'public, max-age=86400' : 'no-cache');
@@ -116,11 +126,24 @@ app.get('/api/scores', async (req, res) => {
   catch (e) { console.error(e); res.json([]); }
 });
 
+// ---------- Voice Translate ----------
+const voiceApi = voiceRoutes();
+app.use(voiceApi);
+
 app.use('/api', (req, res) => bad(res, 'Not found', 404));
+
+// Bad or too-big requests get a short message instead of a page full of server details
+app.use((err, req, res, next) => {
+  if (res.headersSent) return next(err);
+  const status = err.status || err.statusCode || 500;
+  if (status >= 500) console.error(req.path, err);
+  const msg = status === 413 ? 'That request is too big.' : status < 500 ? 'Bad request.' : 'Something went wrong on the server. Please try again.';
+  res.status(status).json({ error: msg });
+});
 
 // ---------- start ----------
 store.init().then(() => {
   const server = app.listen(PORT, () => console.log(`Quizora is running at http://localhost:${PORT} (saving to ${store.kind})`));
-  const stop = () => server.close(() => store.close().then(() => process.exit(0)));
+  const stop = () => server.close(() => Promise.all([store.close(), voiceApi.close()]).then(() => process.exit(0)));
   process.on('SIGTERM', stop); process.on('SIGINT', stop);
 }).catch(e => { console.error('Could not open the database:', e.message); process.exit(1); });

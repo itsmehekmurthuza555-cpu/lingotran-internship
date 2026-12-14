@@ -415,6 +415,8 @@ $('startBtn').onclick = () => { $('nameIn').onchange(); beep('win'); renderMap()
 $('sound').onclick = () => { st.sound = !st.sound; save(); beep('tap'); renderTitle(); };
 $('tHow').onclick = () => { prev = 'sTitle'; show('sHow'); };
 $('tBadges').onclick = () => { prev = 'sTitle'; renderBadges(); };
+// Voice Translate is its own app (React, on Vercel); the server sends this player there
+$('tVoice').onclick = () => { location.href = '/voice?id=' + encodeURIComponent(st.id || '') + '&lang=' + encodeURIComponent(st.lang || 'en'); };
 document.querySelectorAll('.backBtn').forEach(b => b.onclick = () => prev === 'sMap' ? renderMap() : renderTitle());
 $('mBack').onclick = renderTitle;
 $('zones').onclick = e => { const b = e.target.closest('.stop'); if (b && !b.disabled) { beep('tap'); startStop(b.dataset.g, LV[+b.dataset.j]); } };

@@ -47,8 +47,30 @@ npm install
 npm start
 ```
 
-Then open http://localhost:3000. Without a database address it saves to `data/players.json`, which is
+Then open http://localhost:3000. Run `npm test` to check the Voice Translate API (no keys needed). Without a database address it saves to `data/players.json`, which is
 fine for testing.
+
+## Voice Translate (new section)
+
+Tap **🎙 Voice Translate** on the title screen. It opens a separate React app (folder `quizora-voice`, hosted on Vercel)
+where you speak in English, Kannada or Spanish and get the translation, how to say it, a word tip and an example.
+
+- Server code: `lib/voice.js` (AI engine switch), `lib/voicestore.js` (MongoDB history), `lib/voiceRoutes.js` (API).
+- API: `GET /voice` (opens the app), `GET /api/voice/health`, `POST /api/voice/translate`, `POST /api/voice/speak`, `GET /api/voice/history`.
+- 🔊 Hear it: uses the device's own voice; if it has none for that language (Windows has no Kannada voice), the server makes the sound with Gemini text-to-speech (`GEMINI_TTS_MODEL`, default `gemini-3.8-flash-lite-tts`).
+- Engine: `VOICE_ENGINE=gemini` (needs `GEMINI_API_KEY`) or `mock` (fake answers for testing). Azure can be added later.
+- History: saved in MongoDB Atlas when `MONGODB_URI` is set, otherwise kept in memory (fine for testing).
+- Safety: the AI key and database password stay on the server; only the Vercel app may call the API (`ALLOWED_ORIGINS`);
+  each player is limited to a few translations a minute so the free AI quota isn't used up.
+
+Settings to add in Render > quizora > Environment:
+
+| Key | Value |
+|---|---|
+| `GEMINI_API_KEY` | your key from Google AI Studio |
+| `MONGODB_URI` | your MongoDB Atlas link (with the real password in place of `<db_password>`) |
+| `VOICE_APP_URL` | the Vercel address of quizora-voice |
+| `ALLOWED_ORIGINS` | the same Vercel address |
 
 ## Put it online for everyone (free)
 

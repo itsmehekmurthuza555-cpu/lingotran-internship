@@ -5,13 +5,15 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
+    "test": "node --test test/voice.test.js",
     "test:load": "node tools/load-test.js"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20.19"
   },
   "dependencies": {
     "express": "^4.21.2",
+    "mongodb": "^7.10.0",
     "pg": "^8.13.1"
   }
 }
