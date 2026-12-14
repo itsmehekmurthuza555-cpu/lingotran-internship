@@ -1,0 +1,36 @@
+# Render setup for Quizora (free plan). Render reads this file when you choose "New > Blueprint".
+# The game and its database are created together, and Render connects them by itself
+# (no password is ever copied by hand or put on GitHub).
+# Note: Render's free database expires after 30 days. Before that, move the data to Neon
+# (free, never expires) and put the Neon address in the web service's DATABASE_URL.
+databases:
+  - name: quizora-db
+    plan: free
+    databaseName: quizora
+    user: quizora
+
+services:
+  - type: web
+    name: quizora
+    runtime: node
+    plan: free
+    rootDir: quizora-node
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: quizora-db
+          property: connectionString
+      - key: NODE_VERSION
+        value: "22"
+      # Voice Translate (values are secret: type them in Render > quizora > Environment, never in GitHub)
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: VOICE_APP_URL       # the Vercel address of the quizora-voice app
+        sync: false
+      - key: ALLOWED_ORIGINS     # same Vercel address, so the app is allowed to call this server
+        sync: false

@@ -1,0 +1,19 @@
+{
+  "name": "quizora",
+  "version": "2.0.0",
+  "description": "Quizora word quiz (English, Kannada, Spanish) with daily challenge, journey map, XP and streaks, on Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/voice.test.js",
+    "test:load": "node tools/load-test.js"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongodb": "^7.10.0",
+    "pg": "^8.13.1"
+  }
+}

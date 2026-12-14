@@ -6,7 +6,7 @@ This app is made using HTML, CSS, and JavaScript for the Lingotran LaunchPad int
 
 ## Live link
 
-👉 https://itsmehekmurthuza555-cpu.github.io/lingotran-internship/lingoflip/
+👉 https://mehekuza.github.io/lingotran-internship/lingoflip/
 
 ## Screenshot
 

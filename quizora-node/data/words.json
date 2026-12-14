@@ -1,0 +1,7856 @@
+{
+ "en": {
+  "kids": {
+   "easy": [
+    [
+     {
+      "k": "big",
+      "w": "big",
+      "mean": "Large",
+      "wrong": [
+       "Tiny",
+       "Slow",
+       "Cold"
+      ]
+     },
+     {
+      "k": "happy",
+      "w": "happy",
+      "mean": "Glad",
+      "wrong": [
+       "Sad",
+       "Angry",
+       "Sleepy"
+      ]
+     },
+     {
+      "k": "fast",
+      "w": "fast",
+      "mean": "Quick",
+      "wrong": [
+       "Slow",
+       "Heavy",
+       "Quiet"
+      ]
+     },
+     {
+      "k": "shut",
+      "w": "shut",
+      "mean": "Close",
+      "wrong": [
+       "Open",
+       "Jump",
+       "Eat"
+      ]
+     },
+     {
+      "k": "begin",
+      "w": "begin",
+      "mean": "Start",
+      "wrong": [
+       "Stop",
+       "End",
+       "Lose"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"hot\"?",
+      "q": "What is the opposite of \"hot\"?",
+      "mean": "Cold",
+      "wrong": [
+       "Warm",
+       "Big",
+       "Red"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"up\"?",
+      "q": "What is the opposite of \"up\"?",
+      "mean": "Down",
+      "wrong": [
+       "Over",
+       "Top",
+       "High"
+      ]
+     },
+     {
+      "k": "q:a baby cat is called a...",
+      "q": "A baby cat is called a...",
+      "mean": "Kitten",
+      "wrong": [
+       "Puppy",
+       "Calf",
+       "Cub"
+      ]
+     },
+     {
+      "k": "q:which one is a fruit?",
+      "q": "Which one is a fruit?",
+      "mean": "Mango",
+      "wrong": [
+       "Carrot",
+       "Onion",
+       "Potato"
+      ]
+     },
+     {
+      "k": "jump",
+      "w": "jump",
+      "mean": "Leap",
+      "wrong": [
+       "Sit",
+       "Sleep",
+       "Cry"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "small",
+      "w": "small",
+      "mean": "Little",
+      "wrong": [
+       "Huge",
+       "Loud",
+       "Fast"
+      ]
+     },
+     {
+      "k": "sad",
+      "w": "sad",
+      "mean": "Unhappy",
+      "wrong": [
+       "Glad",
+       "Funny",
+       "Brave"
+      ]
+     },
+     {
+      "k": "talk",
+      "w": "talk",
+      "mean": "Speak",
+      "wrong": [
+       "Sleep",
+       "Run",
+       "Hide"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"day\"?",
+      "q": "What is the opposite of \"day\"?",
+      "mean": "Night",
+      "wrong": [
+       "Morning",
+       "Sun",
+       "Week"
+      ]
+     },
+     {
+      "k": "q:a baby dog is called a...",
+      "q": "A baby dog is called a...",
+      "mean": "Puppy",
+      "wrong": [
+       "Kitten",
+       "Lamb",
+       "Chick"
+      ]
+     },
+     {
+      "k": "laugh",
+      "w": "laugh",
+      "mean": "Giggle",
+      "wrong": [
+       "Cry",
+       "Shout",
+       "Sleep"
+      ]
+     },
+     {
+      "k": "q:which one is a colour?",
+      "q": "Which one is a colour?",
+      "mean": "Blue",
+      "wrong": [
+       "Chair",
+       "Apple",
+       "Dog"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"wet\"?",
+      "q": "What is the opposite of \"wet\"?",
+      "mean": "Dry",
+      "wrong": [
+       "Cold",
+       "Soft",
+       "Dirty"
+      ]
+     },
+     {
+      "k": "look",
+      "w": "look",
+      "mean": "See",
+      "wrong": [
+       "Hear",
+       "Eat",
+       "Smell"
+      ]
+     },
+     {
+      "k": "q:which animal says \"moo\"?",
+      "q": "Which animal says \"moo\"?",
+      "mean": "Cow",
+      "wrong": [
+       "Dog",
+       "Cat",
+       "Duck"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "tiny",
+      "w": "tiny",
+      "mean": "Very small",
+      "wrong": [
+       "Very big",
+       "Very tall",
+       "Very loud"
+      ]
+     },
+     {
+      "k": "shout",
+      "w": "shout",
+      "mean": "Yell",
+      "wrong": [
+       "Whisper",
+       "Sleep",
+       "Walk"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"full\"?",
+      "q": "What is the opposite of \"full\"?",
+      "mean": "Empty",
+      "wrong": [
+       "Heavy",
+       "Big",
+       "Round"
+      ]
+     },
+     {
+      "k": "q:a baby sheep is called a...",
+      "q": "A baby sheep is called a...",
+      "mean": "Lamb",
+      "wrong": [
+       "Calf",
+       "Foal",
+       "Cub"
+      ]
+     },
+     {
+      "k": "q:which one is a vegetable?",
+      "q": "Which one is a vegetable?",
+      "mean": "Carrot",
+      "wrong": [
+       "Banana",
+       "Grape",
+       "Mango"
+      ]
+     },
+     {
+      "k": "glad",
+      "w": "glad",
+      "mean": "Happy",
+      "wrong": [
+       "Sad",
+       "Tired",
+       "Angry"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"old\"?",
+      "q": "What is the opposite of \"old\"?",
+      "mean": "New",
+      "wrong": [
+       "Tall",
+       "Slow",
+       "Hard"
+      ]
+     },
+     {
+      "k": "finish",
+      "w": "finish",
+      "mean": "End",
+      "wrong": [
+       "Start",
+       "Play",
+       "Draw"
+      ]
+     },
+     {
+      "k": "q:we use our ears to...",
+      "q": "We use our ears to...",
+      "mean": "Hear",
+      "wrong": [
+       "See",
+       "Smell",
+       "Taste"
+      ]
+     },
+     {
+      "k": "q:which one can fly?",
+      "q": "Which one can fly?",
+      "mean": "Bird",
+      "wrong": [
+       "Fish",
+       "Cow",
+       "Dog"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "smile",
+      "w": "smile",
+      "mean": "Happy face",
+      "wrong": [
+       "Sad face",
+       "Angry face",
+       "Sleepy face"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"in\"?",
+      "q": "What is the opposite of \"in\"?",
+      "mean": "Out",
+      "wrong": [
+       "On",
+       "Up",
+       "At"
+      ]
+     },
+     {
+      "k": "q:a baby cow is called a...",
+      "q": "A baby cow is called a...",
+      "mean": "Calf",
+      "wrong": [
+       "Lamb",
+       "Kitten",
+       "Chick"
+      ]
+     },
+     {
+      "k": "q:which one is a shape?",
+      "q": "Which one is a shape?",
+      "mean": "Circle",
+      "wrong": [
+       "Table",
+       "Orange",
+       "River"
+      ]
+     },
+     {
+      "k": "near",
+      "w": "near",
+      "mean": "Close by",
+      "wrong": [
+       "Far away",
+       "Above",
+       "Behind"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"early\"?",
+      "q": "What is the opposite of \"early\"?",
+      "mean": "Late",
+      "wrong": [
+       "Soon",
+       "First",
+       "Fast"
+      ]
+     },
+     {
+      "k": "q:which one do we drink?",
+      "q": "Which one do we drink?",
+      "mean": "Milk",
+      "wrong": [
+       "Bread",
+       "Rice",
+       "Egg"
+      ]
+     },
+     {
+      "k": "sleepy",
+      "w": "sleepy",
+      "mean": "Tired",
+      "wrong": [
+       "Hungry",
+       "Happy",
+       "Loud"
+      ]
+     },
+     {
+      "k": "q:a home for bees is a...",
+      "q": "A home for bees is a...",
+      "mean": "Hive",
+      "wrong": [
+       "Nest",
+       "Den",
+       "Burrow"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"clean\"?",
+      "q": "What is the opposite of \"clean\"?",
+      "mean": "Dirty",
+      "wrong": [
+       "Shiny",
+       "Wet",
+       "New"
+      ]
+     }
+    ]
+   ],
+   "medium": [
+    [
+     {
+      "k": "brave",
+      "w": "brave",
+      "mean": "Not afraid",
+      "wrong": [
+       "Very tired",
+       "Very hungry",
+       "Not kind"
+      ]
+     },
+     {
+      "k": "giant",
+      "w": "giant",
+      "mean": "Very big",
+      "wrong": [
+       "Very small",
+       "Very old",
+       "Very loud"
+      ]
+     },
+     {
+      "k": "whisper",
+      "w": "whisper",
+      "mean": "Speak very softly",
+      "wrong": [
+       "Shout loudly",
+       "Sing a song",
+       "Laugh a lot"
+      ]
+     },
+     {
+      "k": "gentle",
+      "w": "gentle",
+      "mean": "Soft and kind",
+      "wrong": [
+       "Rough",
+       "Loud",
+       "Angry"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"noisy\"?",
+      "q": "What is the opposite of \"noisy\"?",
+      "mean": "Quiet",
+      "wrong": [
+       "Loud",
+       "Busy",
+       "Happy"
+      ]
+     },
+     {
+      "k": "q:a place where you borrow books is a...",
+      "q": "A place where you borrow books is a...",
+      "mean": "Library",
+      "wrong": [
+       "Kitchen",
+       "Garage",
+       "Hospital"
+      ]
+     },
+     {
+      "k": "tidy",
+      "w": "tidy",
+      "mean": "Neat and clean",
+      "wrong": [
+       "Messy",
+       "Broken",
+       "Wet"
+      ]
+     },
+     {
+      "k": "shiver",
+      "w": "shiver",
+      "mean": "Shake from cold",
+      "wrong": [
+       "Run fast",
+       "Smile",
+       "Sleep"
+      ]
+     },
+     {
+      "k": "q:a person who flies a plane is a...",
+      "q": "A person who flies a plane is a...",
+      "mean": "Pilot",
+      "wrong": [
+       "Driver",
+       "Sailor",
+       "Farmer"
+      ]
+     },
+     {
+      "k": "enormous",
+      "w": "enormous",
+      "mean": "Very large",
+      "wrong": [
+       "Very thin",
+       "Very short",
+       "Very cold"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "silly",
+      "w": "silly",
+      "mean": "Funny and foolish",
+      "wrong": [
+       "Very smart",
+       "Very angry",
+       "Very quiet"
+      ]
+     },
+     {
+      "k": "scared",
+      "w": "scared",
+      "mean": "Afraid",
+      "wrong": [
+       "Brave",
+       "Happy",
+       "Proud"
+      ]
+     },
+     {
+      "k": "q:a doctor for animals is a...",
+      "q": "A doctor for animals is a...",
+      "mean": "Vet",
+      "wrong": [
+       "Chef",
+       "Pilot",
+       "Builder"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"rough\"?",
+      "q": "What is the opposite of \"rough\"?",
+      "mean": "Smooth",
+      "wrong": [
+       "Hard",
+       "Sharp",
+       "Bumpy"
+      ]
+     },
+     {
+      "k": "damp",
+      "w": "damp",
+      "mean": "A little wet",
+      "wrong": [
+       "Very dry",
+       "Very hot",
+       "Very soft"
+      ]
+     },
+     {
+      "k": "grin",
+      "w": "grin",
+      "mean": "A big smile",
+      "wrong": [
+       "A loud cry",
+       "A small jump",
+       "A long nap"
+      ]
+     },
+     {
+      "k": "huge",
+      "w": "huge",
+      "mean": "Very big",
+      "wrong": [
+       "Very tiny",
+       "Very old",
+       "Very slow"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"remember\"?",
+      "q": "What is the opposite of \"remember\"?",
+      "mean": "Forget",
+      "wrong": [
+       "Learn",
+       "Think",
+       "Know"
+      ]
+     },
+     {
+      "k": "q:a group of fish swimming together is a...",
+      "q": "A group of fish swimming together is a...",
+      "mean": "School",
+      "wrong": [
+       "Herd",
+       "Flock",
+       "Pack"
+      ]
+     },
+     {
+      "k": "stroll",
+      "w": "stroll",
+      "mean": "Walk slowly",
+      "wrong": [
+       "Run fast",
+       "Jump high",
+       "Sit down"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "nibble",
+      "w": "nibble",
+      "mean": "Take small bites",
+      "wrong": [
+       "Swallow whole",
+       "Drink fast",
+       "Spit out"
+      ]
+     },
+     {
+      "k": "clever",
+      "w": "clever",
+      "mean": "Smart",
+      "wrong": [
+       "Silly",
+       "Lazy",
+       "Slow"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"arrive\"?",
+      "q": "What is the opposite of \"arrive\"?",
+      "mean": "Leave",
+      "wrong": [
+       "Come",
+       "Stay",
+       "Enter"
+      ]
+     },
+     {
+      "k": "q:a person who bakes bread is a...",
+      "q": "A person who bakes bread is a...",
+      "mean": "Baker",
+      "wrong": [
+       "Tailor",
+       "Farmer",
+       "Doctor"
+      ]
+     },
+     {
+      "k": "chilly",
+      "w": "chilly",
+      "mean": "Cold",
+      "wrong": [
+       "Hot",
+       "Sunny",
+       "Dry"
+      ]
+     },
+     {
+      "k": "sparkle",
+      "w": "sparkle",
+      "mean": "Shine brightly",
+      "wrong": [
+       "Turn dark",
+       "Break apart",
+       "Fall down"
+      ]
+     },
+     {
+      "k": "q:a baby frog is called a...",
+      "q": "A baby frog is called a...",
+      "mean": "Tadpole",
+      "wrong": [
+       "Cub",
+       "Chick",
+       "Foal"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"true\"?",
+      "q": "What is the opposite of \"true\"?",
+      "mean": "False",
+      "wrong": [
+       "Real",
+       "Right",
+       "Sure"
+      ]
+     },
+     {
+      "k": "grumpy",
+      "w": "grumpy",
+      "mean": "In a bad mood",
+      "wrong": [
+       "Very cheerful",
+       "Very sleepy",
+       "Very hungry"
+      ]
+     },
+     {
+      "k": "dash",
+      "w": "dash",
+      "mean": "Run quickly",
+      "wrong": [
+       "Walk slowly",
+       "Crawl",
+       "Stand still"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "wobble",
+      "w": "wobble",
+      "mean": "Shake from side to side",
+      "wrong": [
+       "Stay still",
+       "Fly high",
+       "Sink down"
+      ]
+     },
+     {
+      "k": "polite",
+      "w": "polite",
+      "mean": "Having good manners",
+      "wrong": [
+       "Rude",
+       "Lazy",
+       "Noisy"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"shallow\"?",
+      "q": "What is the opposite of \"shallow\"?",
+      "mean": "Deep",
+      "wrong": [
+       "Wide",
+       "Flat",
+       "Long"
+      ]
+     },
+     {
+      "k": "q:a place where wild animals live for people to visit is a...",
+      "q": "A place where wild animals live for people to visit is a...",
+      "mean": "Zoo",
+      "wrong": [
+       "Farm",
+       "Park",
+       "Shop"
+      ]
+     },
+     {
+      "k": "soggy",
+      "w": "soggy",
+      "mean": "Very wet and soft",
+      "wrong": [
+       "Very dry",
+       "Very hard",
+       "Very hot"
+      ]
+     },
+     {
+      "k": "gigantic",
+      "w": "gigantic",
+      "mean": "Extremely big",
+      "wrong": [
+       "Very small",
+       "Very fast",
+       "Very thin"
+      ]
+     },
+     {
+      "k": "q:a person who writes books is an...",
+      "q": "A person who writes books is an...",
+      "mean": "Author",
+      "wrong": [
+       "Actor",
+       "Artist",
+       "Athlete"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"asleep\"?",
+      "q": "What is the opposite of \"asleep\"?",
+      "mean": "Awake",
+      "wrong": [
+       "Tired",
+       "Lying",
+       "Dreaming"
+      ]
+     },
+     {
+      "k": "hurry",
+      "w": "hurry",
+      "mean": "Move quickly",
+      "wrong": [
+       "Wait",
+       "Rest",
+       "Stop"
+      ]
+     },
+     {
+      "k": "cozy",
+      "w": "cozy",
+      "mean": "Warm and comfortable",
+      "wrong": [
+       "Cold and wet",
+       "Loud and busy",
+       "Dark and scary"
+      ]
+     }
+    ]
+   ],
+   "hard": [
+    [
+     {
+      "k": "curious",
+      "w": "curious",
+      "mean": "Wanting to know more",
+      "wrong": [
+       "Very sleepy",
+       "Very angry",
+       "Not hungry"
+      ]
+     },
+     {
+      "k": "fragile",
+      "w": "fragile",
+      "mean": "Easily broken",
+      "wrong": [
+       "Very strong",
+       "Very heavy",
+       "Very bright"
+      ]
+     },
+     {
+      "k": "exhausted",
+      "w": "exhausted",
+      "mean": "Very tired",
+      "wrong": [
+       "Very excited",
+       "Very full",
+       "Very clean"
+      ]
+     },
+     {
+      "k": "delicious",
+      "w": "delicious",
+      "mean": "Very tasty",
+      "wrong": [
+       "Very ugly",
+       "Very far",
+       "Very loud"
+      ]
+     },
+     {
+      "k": "q:when birds \"migrate\", they...",
+      "q": "When birds \"migrate\", they...",
+      "mean": "Move to another place",
+      "wrong": [
+       "Build a nest",
+       "Lay eggs",
+       "Sing songs"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"ancient\"?",
+      "q": "What is the opposite of \"ancient\"?",
+      "mean": "Modern",
+      "wrong": [
+       "Old",
+       "Broken",
+       "Huge"
+      ]
+     },
+     {
+      "k": "invisible",
+      "w": "invisible",
+      "mean": "Cannot be seen",
+      "wrong": [
+       "Very bright",
+       "Very loud",
+       "Very small"
+      ]
+     },
+     {
+      "k": "q:a \"nocturnal\" animal is...",
+      "q": "A \"nocturnal\" animal is...",
+      "mean": "Active at night",
+      "wrong": [
+       "Living in water",
+       "Eating only plants",
+       "Having wings"
+      ]
+     },
+     {
+      "k": "observe",
+      "w": "observe",
+      "mean": "Watch carefully",
+      "wrong": [
+       "Throw away",
+       "Run quickly",
+       "Forget"
+      ]
+     },
+     {
+      "k": "q:which word means \"to fix\"?",
+      "q": "Which word means \"to fix\"?",
+      "mean": "Repair",
+      "wrong": [
+       "Break",
+       "Lose",
+       "Hide"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "timid",
+      "w": "timid",
+      "mean": "Shy and nervous",
+      "wrong": [
+       "Very bold",
+       "Very loud",
+       "Very rude"
+      ]
+     },
+     {
+      "k": "astonished",
+      "w": "astonished",
+      "mean": "Very surprised",
+      "wrong": [
+       "Very bored",
+       "Very sleepy",
+       "Very angry"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"generous\"?",
+      "q": "What is the opposite of \"generous\"?",
+      "mean": "Selfish",
+      "wrong": [
+       "Kind",
+       "Giving",
+       "Friendly"
+      ]
+     },
+     {
+      "k": "furious",
+      "w": "furious",
+      "mean": "Very angry",
+      "wrong": [
+       "Very calm",
+       "Very happy",
+       "Very shy"
+      ]
+     },
+     {
+      "k": "q:a \"herbivore\" is an animal that eats...",
+      "q": "A \"herbivore\" is an animal that eats...",
+      "mean": "Only plants",
+      "wrong": [
+       "Only meat",
+       "Plants and meat",
+       "Only fish"
+      ]
+     },
+     {
+      "k": "transparent",
+      "w": "transparent",
+      "mean": "See-through",
+      "wrong": [
+       "Very dark",
+       "Very heavy",
+       "Very rough"
+      ]
+     },
+     {
+      "k": "predict",
+      "w": "predict",
+      "mean": "Say what will happen",
+      "wrong": [
+       "Forget the past",
+       "Draw a picture",
+       "Count numbers"
+      ]
+     },
+     {
+      "k": "fierce",
+      "w": "fierce",
+      "mean": "Wild and scary",
+      "wrong": [
+       "Gentle",
+       "Sleepy",
+       "Tiny"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"permanent\"?",
+      "q": "What is the opposite of \"permanent\"?",
+      "mean": "Temporary",
+      "wrong": [
+       "Forever",
+       "Strong",
+       "Fixed"
+      ]
+     },
+     {
+      "k": "vanish",
+      "w": "vanish",
+      "mean": "Disappear",
+      "wrong": [
+       "Appear",
+       "Grow",
+       "Shout"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "cautious",
+      "w": "cautious",
+      "mean": "Careful",
+      "wrong": [
+       "Careless",
+       "Fast",
+       "Noisy"
+      ]
+     },
+     {
+      "k": "magnificent",
+      "w": "magnificent",
+      "mean": "Very beautiful",
+      "wrong": [
+       "Very ugly",
+       "Very small",
+       "Very plain"
+      ]
+     },
+     {
+      "k": "q:a \"carnivore\" is an animal that eats...",
+      "q": "A \"carnivore\" is an animal that eats...",
+      "mean": "Meat",
+      "wrong": [
+       "Only plants",
+       "Only fruit",
+       "Only seeds"
+      ]
+     },
+     {
+      "k": "hibernate",
+      "w": "hibernate",
+      "mean": "Sleep through winter",
+      "wrong": [
+       "Fly south",
+       "Hunt at night",
+       "Swim upstream"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"include\"?",
+      "q": "What is the opposite of \"include\"?",
+      "mean": "Exclude",
+      "wrong": [
+       "Add",
+       "Join",
+       "Keep"
+      ]
+     },
+     {
+      "k": "examine",
+      "w": "examine",
+      "mean": "Look at closely",
+      "wrong": [
+       "Ignore",
+       "Throw",
+       "Hide"
+      ]
+     },
+     {
+      "k": "weary",
+      "w": "weary",
+      "mean": "Very tired",
+      "wrong": [
+       "Very lively",
+       "Very rich",
+       "Very young"
+      ]
+     },
+     {
+      "k": "gleaming",
+      "w": "gleaming",
+      "mean": "Shining brightly",
+      "wrong": [
+       "Very dull",
+       "Very dirty",
+       "Very wet"
+      ]
+     },
+     {
+      "k": "abundant",
+      "w": "abundant",
+      "mean": "More than enough",
+      "wrong": [
+       "Very little",
+       "None at all",
+       "Broken"
+      ]
+     },
+     {
+      "k": "q:a word that means the same as another word is a...",
+      "q": "A word that means the same as another word is a...",
+      "mean": "Synonym",
+      "wrong": [
+       "Antonym",
+       "Verb",
+       "Noun"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "peculiar",
+      "w": "peculiar",
+      "mean": "Strange",
+      "wrong": [
+       "Normal",
+       "Pretty",
+       "Happy"
+      ]
+     },
+     {
+      "k": "q:a word that means the opposite of another word is an...",
+      "q": "A word that means the opposite of another word is an...",
+      "mean": "Antonym",
+      "wrong": [
+       "Synonym",
+       "Adjective",
+       "Pronoun"
+      ]
+     },
+     {
+      "k": "evaporate",
+      "w": "evaporate",
+      "mean": "Turn into vapour",
+      "wrong": [
+       "Freeze solid",
+       "Melt down",
+       "Grow bigger"
+      ]
+     },
+     {
+      "k": "ferocious",
+      "w": "ferocious",
+      "mean": "Very fierce",
+      "wrong": [
+       "Very gentle",
+       "Very slow",
+       "Very shy"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"maximum\"?",
+      "q": "What is the opposite of \"maximum\"?",
+      "mean": "Minimum",
+      "wrong": [
+       "Most",
+       "Middle",
+       "Total"
+      ]
+     },
+     {
+      "k": "dazzling",
+      "w": "dazzling",
+      "mean": "Extremely bright",
+      "wrong": [
+       "Very dim",
+       "Very quiet",
+       "Very soft"
+      ]
+     },
+     {
+      "k": "compassion",
+      "w": "compassion",
+      "mean": "Caring for others",
+      "wrong": [
+       "Being selfish",
+       "Feeling bored",
+       "Being lazy"
+      ]
+     },
+     {
+      "k": "q:what comes out of an erupting volcano?",
+      "q": "What comes out of an erupting volcano?",
+      "mean": "Lava",
+      "wrong": [
+       "Snow",
+       "Sand",
+       "Ice"
+      ]
+     },
+     {
+      "k": "triumph",
+      "w": "triumph",
+      "mean": "A great win",
+      "wrong": [
+       "A big loss",
+       "A short rest",
+       "A long walk"
+      ]
+     },
+     {
+      "k": "inquire",
+      "w": "inquire",
+      "mean": "Ask",
+      "wrong": [
+       "Answer",
+       "Forget",
+       "Hide"
+      ]
+     }
+    ]
+   ]
+  },
+  "teens": {
+   "easy": [
+    [
+     {
+      "k": "ancient",
+      "w": "ancient",
+      "mean": "Very old",
+      "wrong": [
+       "Very new",
+       "Very fast",
+       "Very rich"
+      ]
+     },
+     {
+      "k": "reluctant",
+      "w": "reluctant",
+      "mean": "Unwilling",
+      "wrong": [
+       "Eager",
+       "Angry",
+       "Lucky"
+      ]
+     },
+     {
+      "k": "generous",
+      "w": "generous",
+      "mean": "Happy to give",
+      "wrong": [
+       "Selfish",
+       "Shy",
+       "Rude"
+      ]
+     },
+     {
+      "k": "rapid",
+      "w": "rapid",
+      "mean": "Very quick",
+      "wrong": [
+       "Very slow",
+       "Very loud",
+       "Very calm"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"victory\"?",
+      "q": "What is the opposite of \"victory\"?",
+      "mean": "Defeat",
+      "wrong": [
+       "Win",
+       "Prize",
+       "Success"
+      ]
+     },
+     {
+      "k": "obvious",
+      "w": "obvious",
+      "mean": "Easy to see or understand",
+      "wrong": [
+       "Hidden",
+       "Strange",
+       "Difficult"
+      ]
+     },
+     {
+      "k": "fatigue",
+      "w": "fatigue",
+      "mean": "Tiredness",
+      "wrong": [
+       "Hunger",
+       "Joy",
+       "Anger"
+      ]
+     },
+     {
+      "k": "scarce",
+      "w": "scarce",
+      "mean": "In short supply",
+      "wrong": [
+       "Plentiful",
+       "Expensive",
+       "Dangerous"
+      ]
+     },
+     {
+      "k": "assist",
+      "w": "assist",
+      "mean": "Help",
+      "wrong": [
+       "Stop",
+       "Ignore",
+       "Copy"
+      ]
+     },
+     {
+      "k": "vacant",
+      "w": "vacant",
+      "mean": "Empty",
+      "wrong": [
+       "Full",
+       "Noisy",
+       "Broken"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "humble",
+      "w": "humble",
+      "mean": "Not proud",
+      "wrong": [
+       "Very proud",
+       "Very rude",
+       "Very rich"
+      ]
+     },
+     {
+      "k": "hostile",
+      "w": "hostile",
+      "mean": "Unfriendly",
+      "wrong": [
+       "Friendly",
+       "Shy",
+       "Calm"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"ascend\"?",
+      "q": "What is the opposite of \"ascend\"?",
+      "mean": "Descend",
+      "wrong": [
+       "Climb",
+       "Rise",
+       "Float"
+      ]
+     },
+     {
+      "k": "brief",
+      "w": "brief",
+      "mean": "Short",
+      "wrong": [
+       "Long",
+       "Loud",
+       "Slow"
+      ]
+     },
+     {
+      "k": "conceal",
+      "w": "conceal",
+      "mean": "Hide",
+      "wrong": [
+       "Show",
+       "Break",
+       "Find"
+      ]
+     },
+     {
+      "k": "vivid",
+      "w": "vivid",
+      "mean": "Bright and clear",
+      "wrong": [
+       "Dull and faded",
+       "Very small",
+       "Very old"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"majority\"?",
+      "q": "What is the opposite of \"majority\"?",
+      "mean": "Minority",
+      "wrong": [
+       "Most",
+       "Total",
+       "Group"
+      ]
+     },
+     {
+      "k": "anxious",
+      "w": "anxious",
+      "mean": "Worried",
+      "wrong": [
+       "Relaxed",
+       "Bored",
+       "Sleepy"
+      ]
+     },
+     {
+      "k": "frequent",
+      "w": "frequent",
+      "mean": "Happening often",
+      "wrong": [
+       "Rare",
+       "Never",
+       "Once"
+      ]
+     },
+     {
+      "k": "purchase",
+      "w": "purchase",
+      "mean": "Buy",
+      "wrong": [
+       "Sell",
+       "Lend",
+       "Borrow"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "accurate",
+      "w": "accurate",
+      "mean": "Correct",
+      "wrong": [
+       "Wrong",
+       "Rough",
+       "Late"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"artificial\"?",
+      "q": "What is the opposite of \"artificial\"?",
+      "mean": "Natural",
+      "wrong": [
+       "Fake",
+       "Plastic",
+       "Modern"
+      ]
+     },
+     {
+      "k": "tremendous",
+      "w": "tremendous",
+      "mean": "Very great",
+      "wrong": [
+       "Very small",
+       "Very weak",
+       "Very plain"
+      ]
+     },
+     {
+      "k": "discard",
+      "w": "discard",
+      "mean": "Throw away",
+      "wrong": [
+       "Keep",
+       "Collect",
+       "Repair"
+      ]
+     },
+     {
+      "k": "courteous",
+      "w": "courteous",
+      "mean": "Polite",
+      "wrong": [
+       "Rude",
+       "Shy",
+       "Loud"
+      ]
+     },
+     {
+      "k": "ignite",
+      "w": "ignite",
+      "mean": "Set on fire",
+      "wrong": [
+       "Put out",
+       "Freeze",
+       "Clean"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"expensive\"?",
+      "q": "What is the opposite of \"expensive\"?",
+      "mean": "Cheap",
+      "wrong": [
+       "Costly",
+       "Rich",
+       "Rare"
+      ]
+     },
+     {
+      "k": "gloomy",
+      "w": "gloomy",
+      "mean": "Dark and sad",
+      "wrong": [
+       "Bright and cheerful",
+       "Busy",
+       "Noisy"
+      ]
+     },
+     {
+      "k": "abandon",
+      "w": "abandon",
+      "mean": "Leave behind",
+      "wrong": [
+       "Hold on to",
+       "Build",
+       "Protect"
+      ]
+     },
+     {
+      "k": "sincere",
+      "w": "sincere",
+      "mean": "Honest and genuine",
+      "wrong": [
+       "Fake",
+       "Rude",
+       "Lazy"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "ally",
+      "w": "ally",
+      "mean": "A friend or supporter",
+      "wrong": [
+       "An enemy",
+       "A stranger",
+       "A teacher"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"rigid\"?",
+      "q": "What is the opposite of \"rigid\"?",
+      "mean": "Flexible",
+      "wrong": [
+       "Stiff",
+       "Hard",
+       "Strong"
+      ]
+     },
+     {
+      "k": "tranquil",
+      "w": "tranquil",
+      "mean": "Calm and peaceful",
+      "wrong": [
+       "Noisy",
+       "Busy",
+       "Angry"
+      ]
+     },
+     {
+      "k": "eager",
+      "w": "eager",
+      "mean": "Keen and excited",
+      "wrong": [
+       "Unwilling",
+       "Bored",
+       "Tired"
+      ]
+     },
+     {
+      "k": "drowsy",
+      "w": "drowsy",
+      "mean": "Sleepy",
+      "wrong": [
+       "Alert",
+       "Angry",
+       "Hungry"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"import\"?",
+      "q": "What is the opposite of \"import\"?",
+      "mean": "Export",
+      "wrong": [
+       "Bring in",
+       "Trade",
+       "Buy"
+      ]
+     },
+     {
+      "k": "hazard",
+      "w": "hazard",
+      "mean": "A danger",
+      "wrong": [
+       "A prize",
+       "A rule",
+       "A game"
+      ]
+     },
+     {
+      "k": "negligent",
+      "w": "negligent",
+      "mean": "Careless",
+      "wrong": [
+       "Careful",
+       "Clever",
+       "Kind"
+      ]
+     },
+     {
+      "k": "obstacle",
+      "w": "obstacle",
+      "mean": "Something in the way",
+      "wrong": [
+       "A shortcut",
+       "A reward",
+       "A helper"
+      ]
+     },
+     {
+      "k": "q:what is a \"biography\"?",
+      "q": "What is a \"biography\"?",
+      "mean": "A life story of a person",
+      "wrong": [
+       "A science book",
+       "A poem",
+       "A map"
+      ]
+     }
+    ]
+   ],
+   "medium": [
+    [
+     {
+      "k": "meticulous",
+      "w": "meticulous",
+      "mean": "Very careful with details",
+      "wrong": [
+       "Careless",
+       "Very quick",
+       "Lazy"
+      ]
+     },
+     {
+      "k": "ambiguous",
+      "w": "ambiguous",
+      "mean": "Having more than one meaning",
+      "wrong": [
+       "Very clear",
+       "Very loud",
+       "Very old"
+      ]
+     },
+     {
+      "k": "resilient",
+      "w": "resilient",
+      "mean": "Able to recover quickly",
+      "wrong": [
+       "Easily broken",
+       "Always late",
+       "Very shy"
+      ]
+     },
+     {
+      "k": "candid",
+      "w": "candid",
+      "mean": "Honest and direct",
+      "wrong": [
+       "Secretive",
+       "Sweet",
+       "Polite"
+      ]
+     },
+     {
+      "k": "procrastinate",
+      "w": "procrastinate",
+      "mean": "Delay doing something",
+      "wrong": [
+       "Finish early",
+       "Plan carefully",
+       "Work hard"
+      ]
+     },
+     {
+      "k": "diligent",
+      "w": "diligent",
+      "mean": "Hardworking",
+      "wrong": [
+       "Lazy",
+       "Forgetful",
+       "Noisy"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"optimistic\"?",
+      "q": "What is the opposite of \"optimistic\"?",
+      "mean": "Pessimistic",
+      "wrong": [
+       "Hopeful",
+       "Cheerful",
+       "Positive"
+      ]
+     },
+     {
+      "k": "inevitable",
+      "w": "inevitable",
+      "mean": "Certain to happen",
+      "wrong": [
+       "Impossible",
+       "Unlikely",
+       "Unknown"
+      ]
+     },
+     {
+      "k": "eloquent",
+      "w": "eloquent",
+      "mean": "Speaking clearly and well",
+      "wrong": [
+       "Rude",
+       "Silent",
+       "Confused"
+      ]
+     },
+     {
+      "k": "q:what is a \"hypothesis\"?",
+      "q": "What is a \"hypothesis\"?",
+      "mean": "An idea to be tested",
+      "wrong": [
+       "A proven fact",
+       "A short story",
+       "A maths answer"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "arrogant",
+      "w": "arrogant",
+      "mean": "Too proud of oneself",
+      "wrong": [
+       "Humble",
+       "Kind",
+       "Shy"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"reluctant\"?",
+      "q": "What is the opposite of \"reluctant\"?",
+      "mean": "Willing",
+      "wrong": [
+       "Unwilling",
+       "Slow",
+       "Sad"
+      ]
+     },
+     {
+      "k": "versatile",
+      "w": "versatile",
+      "mean": "Able to do many things",
+      "wrong": [
+       "Good at one thing only",
+       "Very slow",
+       "Very old"
+      ]
+     },
+     {
+      "k": "skeptical",
+      "w": "skeptical",
+      "mean": "Not easily convinced",
+      "wrong": [
+       "Very trusting",
+       "Very happy",
+       "Very rude"
+      ]
+     },
+     {
+      "k": "trivial",
+      "w": "trivial",
+      "mean": "Not important",
+      "wrong": [
+       "Very serious",
+       "Very big",
+       "Very rare"
+      ]
+     },
+     {
+      "k": "advocate",
+      "w": "advocate",
+      "mean": "Publicly support",
+      "wrong": [
+       "Strongly oppose",
+       "Ignore",
+       "Forget"
+      ]
+     },
+     {
+      "k": "vulnerable",
+      "w": "vulnerable",
+      "mean": "Easily hurt",
+      "wrong": [
+       "Very strong",
+       "Very safe",
+       "Very fast"
+      ]
+     },
+     {
+      "k": "q:what is a \"metaphor\"?",
+      "q": "What is a \"metaphor\"?",
+      "mean": "Describing something as something else",
+      "wrong": [
+       "A rhyming poem",
+       "A type of verb",
+       "A long story"
+      ]
+     },
+     {
+      "k": "coherent",
+      "w": "coherent",
+      "mean": "Clear and logical",
+      "wrong": [
+       "Confusing",
+       "Very loud",
+       "Very short"
+      ]
+     },
+     {
+      "k": "innovative",
+      "w": "innovative",
+      "mean": "New and creative",
+      "wrong": [
+       "Old-fashioned",
+       "Boring",
+       "Copied"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "q:what is the opposite of \"conceal\"?",
+      "q": "What is the opposite of \"conceal\"?",
+      "mean": "Reveal",
+      "wrong": [
+       "Hide",
+       "Cover",
+       "Bury"
+      ]
+     },
+     {
+      "k": "nostalgia",
+      "w": "nostalgia",
+      "mean": "Missing the past",
+      "wrong": [
+       "Fear of the future",
+       "Love of travel",
+       "Dislike of change"
+      ]
+     },
+     {
+      "k": "impartial",
+      "w": "impartial",
+      "mean": "Fair and not taking sides",
+      "wrong": [
+       "Biased",
+       "Angry",
+       "Lazy"
+      ]
+     },
+     {
+      "k": "persevere",
+      "w": "persevere",
+      "mean": "Keep trying",
+      "wrong": [
+       "Give up",
+       "Rest",
+       "Complain"
+      ]
+     },
+     {
+      "k": "dilemma",
+      "w": "dilemma",
+      "mean": "A hard choice",
+      "wrong": [
+       "An easy answer",
+       "A big party",
+       "A short trip"
+      ]
+     },
+     {
+      "k": "frugal",
+      "w": "frugal",
+      "mean": "Careful with money",
+      "wrong": [
+       "Wasteful",
+       "Rich",
+       "Generous"
+      ]
+     },
+     {
+      "k": "q:what is an \"idiom\"?",
+      "q": "What is an \"idiom\"?",
+      "mean": "A phrase with a special meaning",
+      "wrong": [
+       "A type of noun",
+       "A spelling mistake",
+       "A short poem"
+      ]
+     },
+     {
+      "k": "exaggerate",
+      "w": "exaggerate",
+      "mean": "Make something seem bigger",
+      "wrong": [
+       "Tell the exact truth",
+       "Make smaller",
+       "Stay quiet"
+      ]
+     },
+     {
+      "k": "spontaneous",
+      "w": "spontaneous",
+      "mean": "Done without planning",
+      "wrong": [
+       "Carefully planned",
+       "Very slow",
+       "Repeated"
+      ]
+     },
+     {
+      "k": "contradict",
+      "w": "contradict",
+      "mean": "Say the opposite",
+      "wrong": [
+       "Agree with",
+       "Repeat",
+       "Praise"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "q:what is the opposite of \"deny\"?",
+      "q": "What is the opposite of \"deny\"?",
+      "mean": "Admit",
+      "wrong": [
+       "Refuse",
+       "Reject",
+       "Hide"
+      ]
+     },
+     {
+      "k": "credible",
+      "w": "credible",
+      "mean": "Believable",
+      "wrong": [
+       "Unbelievable",
+       "Funny",
+       "Boring"
+      ]
+     },
+     {
+      "k": "obsolete",
+      "w": "obsolete",
+      "mean": "Out of date",
+      "wrong": [
+       "Brand new",
+       "Popular",
+       "Useful"
+      ]
+     },
+     {
+      "k": "enthusiastic",
+      "w": "enthusiastic",
+      "mean": "Very excited",
+      "wrong": [
+       "Bored",
+       "Angry",
+       "Tired"
+      ]
+     },
+     {
+      "k": "aspire",
+      "w": "aspire",
+      "mean": "Aim to achieve",
+      "wrong": [
+       "Give up",
+       "Forget",
+       "Copy"
+      ]
+     },
+     {
+      "k": "q:what is \"irony\"?",
+      "q": "What is \"irony\"?",
+      "mean": "When the opposite of what you expect happens",
+      "wrong": [
+       "A type of metal",
+       "A rhyme",
+       "A true fact"
+      ]
+     },
+     {
+      "k": "negligible",
+      "w": "negligible",
+      "mean": "So small it does not matter",
+      "wrong": [
+       "Very large",
+       "Very important",
+       "Dangerous"
+      ]
+     },
+     {
+      "k": "hesitate",
+      "w": "hesitate",
+      "mean": "Pause before acting",
+      "wrong": [
+       "Act quickly",
+       "Shout",
+       "Run away"
+      ]
+     },
+     {
+      "k": "compatible",
+      "w": "compatible",
+      "mean": "Able to work well together",
+      "wrong": [
+       "Always fighting",
+       "Broken",
+       "Different sizes"
+      ]
+     },
+     {
+      "k": "indifferent",
+      "w": "indifferent",
+      "mean": "Not caring either way",
+      "wrong": [
+       "Very interested",
+       "Very angry",
+       "Very excited"
+      ]
+     }
+    ]
+   ],
+   "hard": [
+    [
+     {
+      "k": "ubiquitous",
+      "w": "ubiquitous",
+      "mean": "Found everywhere",
+      "wrong": [
+       "Very rare",
+       "Very old",
+       "Hidden"
+      ]
+     },
+     {
+      "k": "ephemeral",
+      "w": "ephemeral",
+      "mean": "Lasting a very short time",
+      "wrong": [
+       "Lasting forever",
+       "Very large",
+       "Very heavy"
+      ]
+     },
+     {
+      "k": "pragmatic",
+      "w": "pragmatic",
+      "mean": "Practical and realistic",
+      "wrong": [
+       "Dreamy",
+       "Lazy",
+       "Emotional"
+      ]
+     },
+     {
+      "k": "benevolent",
+      "w": "benevolent",
+      "mean": "Kind and generous",
+      "wrong": [
+       "Cruel",
+       "Greedy",
+       "Lazy"
+      ]
+     },
+     {
+      "k": "lethargic",
+      "w": "lethargic",
+      "mean": "Lacking energy",
+      "wrong": [
+       "Full of energy",
+       "Angry",
+       "Joyful"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"verbose\"?",
+      "q": "What is the opposite of \"verbose\"?",
+      "mean": "Concise",
+      "wrong": [
+       "Wordy",
+       "Loud",
+       "Long"
+      ]
+     },
+     {
+      "k": "scrutinize",
+      "w": "scrutinize",
+      "mean": "Examine closely",
+      "wrong": [
+       "Ignore",
+       "Destroy",
+       "Celebrate"
+      ]
+     },
+     {
+      "k": "tenacious",
+      "w": "tenacious",
+      "mean": "Not giving up easily",
+      "wrong": [
+       "Quitting quickly",
+       "Very weak",
+       "Very polite"
+      ]
+     },
+     {
+      "k": "q:what is an \"anomaly\"?",
+      "q": "What is an \"anomaly\"?",
+      "mean": "Something unusual",
+      "wrong": [
+       "A normal event",
+       "A rule",
+       "A copy"
+      ]
+     },
+     {
+      "k": "q:what is \"empathy\"?",
+      "q": "What is \"empathy\"?",
+      "mean": "Understanding others' feelings",
+      "wrong": [
+       "Feeling bored",
+       "Being jealous",
+       "Being proud"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "q:what is the opposite of \"ephemeral\"?",
+      "q": "What is the opposite of \"ephemeral\"?",
+      "mean": "Permanent",
+      "wrong": [
+       "Brief",
+       "Fleeting",
+       "Short"
+      ]
+     },
+     {
+      "k": "cacophony",
+      "w": "cacophony",
+      "mean": "A harsh mix of sounds",
+      "wrong": [
+       "A sweet song",
+       "Total silence",
+       "A soft whisper"
+      ]
+     },
+     {
+      "k": "ambivalent",
+      "w": "ambivalent",
+      "mean": "Having mixed feelings",
+      "wrong": [
+       "Completely sure",
+       "Very happy",
+       "Very angry"
+      ]
+     },
+     {
+      "k": "juxtapose",
+      "w": "juxtapose",
+      "mean": "Place side by side to compare",
+      "wrong": [
+       "Throw away",
+       "Hide away",
+       "Mix together"
+      ]
+     },
+     {
+      "k": "gregarious",
+      "w": "gregarious",
+      "mean": "Fond of company",
+      "wrong": [
+       "Shy and quiet",
+       "Angry",
+       "Lazy"
+      ]
+     },
+     {
+      "k": "ostentatious",
+      "w": "ostentatious",
+      "mean": "Showy to impress others",
+      "wrong": [
+       "Simple and plain",
+       "Quiet",
+       "Humble"
+      ]
+     },
+     {
+      "k": "mundane",
+      "w": "mundane",
+      "mean": "Ordinary and dull",
+      "wrong": [
+       "Exciting",
+       "Magical",
+       "Rare"
+      ]
+     },
+     {
+      "k": "catalyst",
+      "w": "catalyst",
+      "mean": "Something that causes change",
+      "wrong": [
+       "Something that stops change",
+       "A type of rock",
+       "A measurement"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"candid\"?",
+      "q": "What is the opposite of \"candid\"?",
+      "mean": "Guarded",
+      "wrong": [
+       "Honest",
+       "Open",
+       "Direct"
+      ]
+     },
+     {
+      "k": "altruistic",
+      "w": "altruistic",
+      "mean": "Caring about others more than yourself",
+      "wrong": [
+       "Selfish",
+       "Lazy",
+       "Proud"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "paradox",
+      "w": "paradox",
+      "mean": "A statement that seems to contradict itself",
+      "wrong": [
+       "A simple fact",
+       "A long poem",
+       "A type of map"
+      ]
+     },
+     {
+      "k": "meander",
+      "w": "meander",
+      "mean": "Wander slowly",
+      "wrong": [
+       "Run straight",
+       "Stop suddenly",
+       "Climb up"
+      ]
+     },
+     {
+      "k": "zealous",
+      "w": "zealous",
+      "mean": "Very enthusiastic",
+      "wrong": [
+       "Uninterested",
+       "Tired",
+       "Careful"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"ubiquitous\"?",
+      "q": "What is the opposite of \"ubiquitous\"?",
+      "mean": "Rare",
+      "wrong": [
+       "Common",
+       "Everywhere",
+       "Popular"
+      ]
+     },
+     {
+      "k": "condescending",
+      "w": "condescending",
+      "mean": "Acting superior to others",
+      "wrong": [
+       "Very humble",
+       "Very kind",
+       "Very shy"
+      ]
+     },
+     {
+      "k": "enigma",
+      "w": "enigma",
+      "mean": "A mystery",
+      "wrong": [
+       "A solution",
+       "A rule",
+       "A machine"
+      ]
+     },
+     {
+      "k": "fastidious",
+      "w": "fastidious",
+      "mean": "Very fussy about details",
+      "wrong": [
+       "Careless",
+       "Fast",
+       "Lazy"
+      ]
+     },
+     {
+      "k": "euphoria",
+      "w": "euphoria",
+      "mean": "Intense happiness",
+      "wrong": [
+       "Deep sadness",
+       "Mild boredom",
+       "Sudden fear"
+      ]
+     },
+     {
+      "k": "alleviate",
+      "w": "alleviate",
+      "mean": "Make less painful",
+      "wrong": [
+       "Make worse",
+       "Cause",
+       "Measure"
+      ]
+     },
+     {
+      "k": "impeccable",
+      "w": "impeccable",
+      "mean": "Without any fault",
+      "wrong": [
+       "Full of mistakes",
+       "Average",
+       "Broken"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "q:what is the opposite of \"benevolent\"?",
+      "q": "What is the opposite of \"benevolent\"?",
+      "mean": "Malevolent",
+      "wrong": [
+       "Kind",
+       "Generous",
+       "Gentle"
+      ]
+     },
+     {
+      "k": "serendipity",
+      "w": "serendipity",
+      "mean": "A lucky accident",
+      "wrong": [
+       "A planned event",
+       "Bad luck",
+       "A sad ending"
+      ]
+     },
+     {
+      "k": "lucid",
+      "w": "lucid",
+      "mean": "Clear and easy to understand",
+      "wrong": [
+       "Confusing",
+       "Dark",
+       "Loud"
+      ]
+     },
+     {
+      "k": "melancholy",
+      "w": "melancholy",
+      "mean": "Deep sadness",
+      "wrong": [
+       "Great joy",
+       "Anger",
+       "Excitement"
+      ]
+     },
+     {
+      "k": "inquisitive",
+      "w": "inquisitive",
+      "mean": "Curious and asking questions",
+      "wrong": [
+       "Not interested",
+       "Rude",
+       "Quiet"
+      ]
+     },
+     {
+      "k": "venerate",
+      "w": "venerate",
+      "mean": "Respect deeply",
+      "wrong": [
+       "Mock",
+       "Ignore",
+       "Fear"
+      ]
+     },
+     {
+      "k": "facetious",
+      "w": "facetious",
+      "mean": "Joking at the wrong time",
+      "wrong": [
+       "Very serious",
+       "Very sad",
+       "Very polite"
+      ]
+     },
+     {
+      "k": "q:what is \"onomatopoeia\"?",
+      "q": "What is \"onomatopoeia\"?",
+      "mean": "A word that sounds like its meaning",
+      "wrong": [
+       "A very long word",
+       "A word with no vowels",
+       "A borrowed word"
+      ]
+     },
+     {
+      "k": "indolent",
+      "w": "indolent",
+      "mean": "Lazy",
+      "wrong": [
+       "Hardworking",
+       "Clever",
+       "Brave"
+      ]
+     },
+     {
+      "k": "audacious",
+      "w": "audacious",
+      "mean": "Bold and daring",
+      "wrong": [
+       "Timid",
+       "Quiet",
+       "Careful"
+      ]
+     }
+    ]
+   ]
+  },
+  "pros": {
+   "easy": [
+    [
+     {
+      "k": "q:what is a \"deadline\"?",
+      "q": "What is a \"deadline\"?",
+      "mean": "Latest time to finish something",
+      "wrong": [
+       "Start of a project",
+       "A meeting",
+       "A holiday"
+      ]
+     },
+     {
+      "k": "punctual",
+      "w": "punctual",
+      "mean": "On time",
+      "wrong": [
+       "Late",
+       "Lazy",
+       "Loud"
+      ]
+     },
+     {
+      "k": "negotiate",
+      "w": "negotiate",
+      "mean": "Discuss to reach an agreement",
+      "wrong": [
+       "Refuse to talk",
+       "Argue loudly",
+       "Sign quickly"
+      ]
+     },
+     {
+      "k": "q:what is a \"budget\"?",
+      "q": "What is a \"budget\"?",
+      "mean": "A plan for spending money",
+      "wrong": [
+       "A bank loan",
+       "A shopping bag",
+       "A salary"
+      ]
+     },
+     {
+      "k": "q:what is \"feedback\"?",
+      "q": "What is \"feedback\"?",
+      "mean": "Comments on someone's work",
+      "wrong": [
+       "A payment",
+       "A complaint form",
+       "A mistake"
+      ]
+     },
+     {
+      "k": "collaborate",
+      "w": "collaborate",
+      "mean": "Work together",
+      "wrong": [
+       "Work alone",
+       "Compete",
+       "Quit"
+      ]
+     },
+     {
+      "k": "q:what is an \"estimate\"?",
+      "q": "What is an \"estimate\"?",
+      "mean": "A rough calculation",
+      "wrong": [
+       "An exact number",
+       "A final bill",
+       "A wrong guess"
+      ]
+     },
+     {
+      "k": "q:what is a \"priority\"?",
+      "q": "What is a \"priority\"?",
+      "mean": "Something more important",
+      "wrong": [
+       "Something optional",
+       "A delay",
+       "A rule"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"expand\"?",
+      "q": "What is the opposite of \"expand\"?",
+      "mean": "Shrink",
+      "wrong": [
+       "Grow",
+       "Stretch",
+       "Widen"
+      ]
+     },
+     {
+      "k": "efficient",
+      "w": "efficient",
+      "mean": "Getting results without waste",
+      "wrong": [
+       "Slow and costly",
+       "Very busy",
+       "Very old"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "q:what is an \"agenda\"?",
+      "q": "What is an \"agenda\"?",
+      "mean": "A list of things to discuss",
+      "wrong": [
+       "A salary slip",
+       "A holiday plan",
+       "A job title"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"profit\"?",
+      "q": "What is the opposite of \"profit\"?",
+      "mean": "Loss",
+      "wrong": [
+       "Gain",
+       "Income",
+       "Sale"
+      ]
+     },
+     {
+      "k": "q:what is \"revenue\"?",
+      "q": "What is \"revenue\"?",
+      "mean": "Money a business earns",
+      "wrong": [
+       "Money a business owes",
+       "Office rent",
+       "A staff list"
+      ]
+     },
+     {
+      "k": "delegate",
+      "w": "delegate",
+      "mean": "Give a task to someone else",
+      "wrong": [
+       "Do everything yourself",
+       "Cancel a task",
+       "Delay a task"
+      ]
+     },
+     {
+      "k": "postpone",
+      "w": "postpone",
+      "mean": "Put off to a later time",
+      "wrong": [
+       "Do right away",
+       "Cancel forever",
+       "Repeat"
+      ]
+     },
+     {
+      "k": "flexible",
+      "w": "flexible",
+      "mean": "Able to change easily",
+      "wrong": [
+       "Fixed",
+       "Strict",
+       "Slow"
+      ]
+     },
+     {
+      "k": "q:what is a \"resume\"?",
+      "q": "What is a \"resume\"?",
+      "mean": "A summary of your work history",
+      "wrong": [
+       "A bank statement",
+       "A job contract",
+       "A cover photo"
+      ]
+     },
+     {
+      "k": "reliable",
+      "w": "reliable",
+      "mean": "Can be trusted",
+      "wrong": [
+       "Always late",
+       "Careless",
+       "Unknown"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"approve\"?",
+      "q": "What is the opposite of \"approve\"?",
+      "mean": "Reject",
+      "wrong": [
+       "Accept",
+       "Agree",
+       "Allow"
+      ]
+     },
+     {
+      "k": "q:what is a \"schedule\"?",
+      "q": "What is a \"schedule\"?",
+      "mean": "A plan of times",
+      "wrong": [
+       "A shopping list",
+       "A salary",
+       "A report card"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "q:what is a \"colleague\"?",
+      "q": "What is a \"colleague\"?",
+      "mean": "A person you work with",
+      "wrong": [
+       "A family member",
+       "A customer",
+       "A neighbour"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"hire\"?",
+      "q": "What is the opposite of \"hire\"?",
+      "mean": "Fire",
+      "wrong": [
+       "Employ",
+       "Train",
+       "Promote"
+      ]
+     },
+     {
+      "k": "q:what is an \"invoice\"?",
+      "q": "What is an \"invoice\"?",
+      "mean": "A bill for goods or services",
+      "wrong": [
+       "A thank-you note",
+       "A job offer",
+       "A salary slip"
+      ]
+     },
+     {
+      "k": "q:what is a \"promotion\" at work?",
+      "q": "What is a \"promotion\" at work?",
+      "mean": "A move to a higher job",
+      "wrong": [
+       "Losing a job",
+       "A pay cut",
+       "A day off"
+      ]
+     },
+     {
+      "k": "q:what is a \"goal\"?",
+      "q": "What is a \"goal\"?",
+      "mean": "Something you aim for",
+      "wrong": [
+       "Something you fear",
+       "A mistake",
+       "A rule"
+      ]
+     },
+     {
+      "k": "update",
+      "w": "update",
+      "mean": "Make something current",
+      "wrong": [
+       "Delete",
+       "Ignore",
+       "Copy"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"increase\"?",
+      "q": "What is the opposite of \"increase\"?",
+      "mean": "Decrease",
+      "wrong": [
+       "Grow",
+       "Raise",
+       "Add"
+      ]
+     },
+     {
+      "k": "q:what is a \"client\"?",
+      "q": "What is a \"client\"?",
+      "mean": "A customer",
+      "wrong": [
+       "A boss",
+       "A rival",
+       "A cleaner"
+      ]
+     },
+     {
+      "k": "brainstorm",
+      "w": "brainstorm",
+      "mean": "Share many ideas quickly",
+      "wrong": [
+       "Sleep at work",
+       "Argue loudly",
+       "Check emails"
+      ]
+     },
+     {
+      "k": "commute",
+      "w": "commute",
+      "mean": "Travel to and from work",
+      "wrong": [
+       "Work from bed",
+       "Take a holiday",
+       "Change jobs"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "q:what is a \"workload\"?",
+      "q": "What is a \"workload\"?",
+      "mean": "The amount of work to do",
+      "wrong": [
+       "A heavy bag",
+       "A lunch break",
+       "A job title"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"strength\"?",
+      "q": "What is the opposite of \"strength\"?",
+      "mean": "Weakness",
+      "wrong": [
+       "Power",
+       "Energy",
+       "Force"
+      ]
+     },
+     {
+      "k": "q:what is an \"interview\"?",
+      "q": "What is an \"interview\"?",
+      "mean": "A formal meeting to ask questions",
+      "wrong": [
+       "A party",
+       "A lunch break",
+       "A contract"
+      ]
+     },
+     {
+      "k": "achieve",
+      "w": "achieve",
+      "mean": "Succeed in doing",
+      "wrong": [
+       "Fail at",
+       "Avoid",
+       "Forget"
+      ]
+     },
+     {
+      "k": "confident",
+      "w": "confident",
+      "mean": "Sure of yourself",
+      "wrong": [
+       "Nervous",
+       "Lazy",
+       "Rude"
+      ]
+     },
+     {
+      "k": "q:what is a \"salary\"?",
+      "q": "What is a \"salary\"?",
+      "mean": "Fixed pay for work",
+      "wrong": [
+       "A bonus gift",
+       "A tax refund",
+       "A loan"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"expert\"?",
+      "q": "What is the opposite of \"expert\"?",
+      "mean": "Beginner",
+      "wrong": [
+       "Master",
+       "Professional",
+       "Specialist"
+      ]
+     },
+     {
+      "k": "q:what is a \"milestone\" in a project?",
+      "q": "What is a \"milestone\" in a project?",
+      "mean": "An important stage",
+      "wrong": [
+       "A small mistake",
+       "A road block",
+       "A daily task"
+      ]
+     },
+     {
+      "k": "assess",
+      "w": "assess",
+      "mean": "Judge or evaluate",
+      "wrong": [
+       "Ignore",
+       "Celebrate",
+       "Copy"
+      ]
+     },
+     {
+      "k": "resign",
+      "w": "resign",
+      "mean": "Leave your job by choice",
+      "wrong": [
+       "Get promoted",
+       "Start a job",
+       "Get a raise"
+      ]
+     }
+    ]
+   ],
+   "medium": [
+    [
+     {
+      "k": "mitigate",
+      "w": "mitigate",
+      "mean": "Make less severe",
+      "wrong": [
+       "Make worse",
+       "Ignore",
+       "Delay"
+      ]
+     },
+     {
+      "k": "comprehensive",
+      "w": "comprehensive",
+      "mean": "Including everything",
+      "wrong": [
+       "Very short",
+       "Hard to read",
+       "Unfinished"
+      ]
+     },
+     {
+      "k": "q:what is a \"discrepancy\"?",
+      "q": "What is a \"discrepancy\"?",
+      "mean": "A difference that shouldn't be there",
+      "wrong": [
+       "An agreement",
+       "A discount",
+       "A report"
+      ]
+     },
+     {
+      "k": "leverage",
+      "w": "leverage",
+      "mean": "Use something to your advantage",
+      "wrong": [
+       "Waste something",
+       "Avoid something",
+       "Borrow something"
+      ]
+     },
+     {
+      "k": "concise",
+      "w": "concise",
+      "mean": "Brief but complete",
+      "wrong": [
+       "Long and detailed",
+       "Confusing",
+       "Rude"
+      ]
+     },
+     {
+      "k": "redundant",
+      "w": "redundant",
+      "mean": "No longer needed",
+      "wrong": [
+       "Very important",
+       "Brand new",
+       "Hidden"
+      ]
+     },
+     {
+      "k": "facilitate",
+      "w": "facilitate",
+      "mean": "Make easier",
+      "wrong": [
+       "Make harder",
+       "Stop",
+       "Judge"
+      ]
+     },
+     {
+      "k": "tangible",
+      "w": "tangible",
+      "mean": "Real and touchable",
+      "wrong": [
+       "Imaginary",
+       "Expensive",
+       "Temporary"
+      ]
+     },
+     {
+      "k": "q:what is a \"consensus\"?",
+      "q": "What is a \"consensus\"?",
+      "mean": "General agreement",
+      "wrong": [
+       "A strong argument",
+       "A vote count",
+       "A single opinion"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"transparent\"?",
+      "q": "What is the opposite of \"transparent\"?",
+      "mean": "Opaque",
+      "wrong": [
+       "Clear",
+       "Open",
+       "Honest"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "q:what is the opposite of \"mitigate\"?",
+      "q": "What is the opposite of \"mitigate\"?",
+      "mean": "Worsen",
+      "wrong": [
+       "Reduce",
+       "Ease",
+       "Soften"
+      ]
+     },
+     {
+      "k": "scrutiny",
+      "w": "scrutiny",
+      "mean": "Close examination",
+      "wrong": [
+       "A quick glance",
+       "A big party",
+       "A small mistake"
+      ]
+     },
+     {
+      "k": "adhere",
+      "w": "adhere",
+      "mean": "Stick to a rule",
+      "wrong": [
+       "Break a rule",
+       "Make a rule",
+       "Forget a rule"
+      ]
+     },
+     {
+      "k": "q:what is a \"benchmark\"?",
+      "q": "What is a \"benchmark\"?",
+      "mean": "A standard to compare against",
+      "wrong": [
+       "A park bench",
+       "A type of tax",
+       "A final deadline"
+      ]
+     },
+     {
+      "k": "viable",
+      "w": "viable",
+      "mean": "Able to work successfully",
+      "wrong": [
+       "Impossible",
+       "Too costly",
+       "Finished"
+      ]
+     },
+     {
+      "k": "q:what is an \"incentive\"?",
+      "q": "What is an \"incentive\"?",
+      "mean": "Something that motivates",
+      "wrong": [
+       "A punishment",
+       "A delay",
+       "A complaint"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"tangible\"?",
+      "q": "What is the opposite of \"tangible\"?",
+      "mean": "Intangible",
+      "wrong": [
+       "Real",
+       "Solid",
+       "Physical"
+      ]
+     },
+     {
+      "k": "allocate",
+      "w": "allocate",
+      "mean": "Give out for a purpose",
+      "wrong": [
+       "Take away",
+       "Waste",
+       "Hide"
+      ]
+     },
+     {
+      "k": "feasible",
+      "w": "feasible",
+      "mean": "Possible to do",
+      "wrong": [
+       "Impossible",
+       "Illegal",
+       "Unfair"
+      ]
+     },
+     {
+      "k": "subsequent",
+      "w": "subsequent",
+      "mean": "Coming after",
+      "wrong": [
+       "Coming before",
+       "At the same time",
+       "Never happening"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "q:who is a \"stakeholder\"?",
+      "q": "Who is a \"stakeholder\"?",
+      "mean": "Anyone with an interest in a project",
+      "wrong": [
+       "A meat seller",
+       "A bank robber",
+       "A security guard"
+      ]
+     },
+     {
+      "k": "implement",
+      "w": "implement",
+      "mean": "Put into action",
+      "wrong": [
+       "Cancel",
+       "Discuss",
+       "Forget"
+      ]
+     },
+     {
+      "k": "proactive",
+      "w": "proactive",
+      "mean": "Acting ahead of time",
+      "wrong": [
+       "Waiting to react",
+       "Lazy",
+       "Angry"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"redundant\"?",
+      "q": "What is the opposite of \"redundant\"?",
+      "mean": "Essential",
+      "wrong": [
+       "Extra",
+       "Unneeded",
+       "Spare"
+      ]
+     },
+     {
+      "k": "scalable",
+      "w": "scalable",
+      "mean": "Able to grow easily",
+      "wrong": [
+       "Fixed in size",
+       "Very heavy",
+       "Broken"
+      ]
+     },
+     {
+      "k": "diplomatic",
+      "w": "diplomatic",
+      "mean": "Tactful with people",
+      "wrong": [
+       "Rude",
+       "Silent",
+       "Loud"
+      ]
+     },
+     {
+      "k": "q:what is a \"contingency\" plan?",
+      "q": "What is a \"contingency\" plan?",
+      "mean": "A backup plan",
+      "wrong": [
+       "The main plan",
+       "A final result",
+       "A salary plan"
+      ]
+     },
+     {
+      "k": "expedite",
+      "w": "expedite",
+      "mean": "Speed up",
+      "wrong": [
+       "Slow down",
+       "Stop",
+       "Cancel"
+      ]
+     },
+     {
+      "k": "q:what is \"jargon\"?",
+      "q": "What is \"jargon\"?",
+      "mean": "Special words used by a group",
+      "wrong": [
+       "A type of food",
+       "A spelling rule",
+       "Slang for money"
+      ]
+     },
+     {
+      "k": "prerequisite",
+      "w": "prerequisite",
+      "mean": "Something needed first",
+      "wrong": [
+       "An optional extra",
+       "A final step",
+       "A reward"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "q:what is the opposite of \"consensus\"?",
+      "q": "What is the opposite of \"consensus\"?",
+      "mean": "Disagreement",
+      "wrong": [
+       "Agreement",
+       "Unity",
+       "Harmony"
+      ]
+     },
+     {
+      "k": "acumen",
+      "w": "acumen",
+      "mean": "Sharp judgment",
+      "wrong": [
+       "Poor memory",
+       "Bad luck",
+       "Laziness"
+      ]
+     },
+     {
+      "k": "endorse",
+      "w": "endorse",
+      "mean": "Publicly support",
+      "wrong": [
+       "Oppose",
+       "Ignore",
+       "Hide"
+      ]
+     },
+     {
+      "k": "volatile",
+      "w": "volatile",
+      "mean": "Likely to change suddenly",
+      "wrong": [
+       "Very stable",
+       "Very slow",
+       "Very calm"
+      ]
+     },
+     {
+      "k": "q:in business, \"liquidity\" means...",
+      "q": "In business, \"liquidity\" means...",
+      "mean": "How quickly assets become cash",
+      "wrong": [
+       "How wet the office is",
+       "Number of staff",
+       "Total debt"
+      ]
+     },
+     {
+      "k": "unanimous",
+      "w": "unanimous",
+      "mean": "Agreed by everyone",
+      "wrong": [
+       "Agreed by a few",
+       "Rejected",
+       "Undecided"
+      ]
+     },
+     {
+      "k": "pivotal",
+      "w": "pivotal",
+      "mean": "Very important",
+      "wrong": [
+       "Minor",
+       "Optional",
+       "Outdated"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"expedite\"?",
+      "q": "What is the opposite of \"expedite\"?",
+      "mean": "Delay",
+      "wrong": [
+       "Rush",
+       "Speed up",
+       "Hurry"
+      ]
+     },
+     {
+      "k": "synergy",
+      "w": "synergy",
+      "mean": "Combined effort that gives more",
+      "wrong": [
+       "Working alone",
+       "A conflict",
+       "A shortage"
+      ]
+     },
+     {
+      "k": "streamline",
+      "w": "streamline",
+      "mean": "Make simpler and faster",
+      "wrong": [
+       "Make complicated",
+       "Slow down",
+       "Stop"
+      ]
+     }
+    ]
+   ],
+   "hard": [
+    [
+     {
+      "k": "obfuscate",
+      "w": "obfuscate",
+      "mean": "Make unclear",
+      "wrong": [
+       "Explain simply",
+       "Speed up",
+       "Repeat"
+      ]
+     },
+     {
+      "k": "magnanimous",
+      "w": "magnanimous",
+      "mean": "Generous and forgiving",
+      "wrong": [
+       "Petty",
+       "Fearful",
+       "Arrogant"
+      ]
+     },
+     {
+      "k": "perfunctory",
+      "w": "perfunctory",
+      "mean": "Done with little care",
+      "wrong": [
+       "Very thorough",
+       "Highly skilled",
+       "Done late"
+      ]
+     },
+     {
+      "k": "q:who is a \"sycophant\"?",
+      "q": "Who is a \"sycophant\"?",
+      "mean": "A person who flatters to gain favour",
+      "wrong": [
+       "A harsh critic",
+       "A team leader",
+       "A stranger"
+      ]
+     },
+     {
+      "k": "equivocate",
+      "w": "equivocate",
+      "mean": "Speak vaguely to avoid committing",
+      "wrong": [
+       "Speak clearly",
+       "Agree fully",
+       "Shout"
+      ]
+     },
+     {
+      "k": "quixotic",
+      "w": "quixotic",
+      "mean": "Idealistic but unrealistic",
+      "wrong": [
+       "Practical",
+       "Fast",
+       "Gloomy"
+      ]
+     },
+     {
+      "k": "intransigent",
+      "w": "intransigent",
+      "mean": "Unwilling to change views",
+      "wrong": [
+       "Flexible",
+       "Quiet",
+       "Forgetful"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"laconic\"?",
+      "q": "What is the opposite of \"laconic\"?",
+      "mean": "Talkative",
+      "wrong": [
+       "Brief",
+       "Silent",
+       "Calm"
+      ]
+     },
+     {
+      "k": "ameliorate",
+      "w": "ameliorate",
+      "mean": "Make better",
+      "wrong": [
+       "Make worse",
+       "Measure",
+       "Delay"
+      ]
+     },
+     {
+      "k": "esoteric",
+      "w": "esoteric",
+      "mean": "Understood by only a few",
+      "wrong": [
+       "Known by everyone",
+       "Very simple",
+       "Very loud"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "q:what is the opposite of \"obfuscate\"?",
+      "q": "What is the opposite of \"obfuscate\"?",
+      "mean": "Clarify",
+      "wrong": [
+       "Confuse",
+       "Hide",
+       "Blur"
+      ]
+     },
+     {
+      "k": "recalcitrant",
+      "w": "recalcitrant",
+      "mean": "Stubbornly uncooperative",
+      "wrong": [
+       "Very helpful",
+       "Very calm",
+       "Very quick"
+      ]
+     },
+     {
+      "k": "loquacious",
+      "w": "loquacious",
+      "mean": "Very talkative",
+      "wrong": [
+       "Very quiet",
+       "Very tired",
+       "Very rude"
+      ]
+     },
+     {
+      "k": "pernicious",
+      "w": "pernicious",
+      "mean": "Harmful in a hidden way",
+      "wrong": [
+       "Very helpful",
+       "Very obvious",
+       "Very loud"
+      ]
+     },
+     {
+      "k": "obsequious",
+      "w": "obsequious",
+      "mean": "Too eager to please",
+      "wrong": [
+       "Rude",
+       "Independent",
+       "Lazy"
+      ]
+     },
+     {
+      "k": "sanguine",
+      "w": "sanguine",
+      "mean": "Cheerfully optimistic",
+      "wrong": [
+       "Gloomy",
+       "Angry",
+       "Bored"
+      ]
+     },
+     {
+      "k": "vicarious",
+      "w": "vicarious",
+      "mean": "Felt through another person",
+      "wrong": [
+       "Felt directly",
+       "Never felt",
+       "Felt in a dream"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"magnanimous\"?",
+      "q": "What is the opposite of \"magnanimous\"?",
+      "mean": "Petty",
+      "wrong": [
+       "Generous",
+       "Forgiving",
+       "Noble"
+      ]
+     },
+     {
+      "k": "ineffable",
+      "w": "ineffable",
+      "mean": "Too great to put into words",
+      "wrong": [
+       "Easy to describe",
+       "Boring",
+       "Useless"
+      ]
+     },
+     {
+      "k": "capricious",
+      "w": "capricious",
+      "mean": "Changing mood suddenly",
+      "wrong": [
+       "Steady",
+       "Patient",
+       "Serious"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "pusillanimous",
+      "w": "pusillanimous",
+      "mean": "Lacking courage",
+      "wrong": [
+       "Very brave",
+       "Very strong",
+       "Very smart"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"esoteric\"?",
+      "q": "What is the opposite of \"esoteric\"?",
+      "mean": "Mainstream",
+      "wrong": [
+       "Mysterious",
+       "Obscure",
+       "Secret"
+      ]
+     },
+     {
+      "k": "acquiesce",
+      "w": "acquiesce",
+      "mean": "Accept without protest",
+      "wrong": [
+       "Refuse firmly",
+       "Argue",
+       "Run away"
+      ]
+     },
+     {
+      "k": "ebullient",
+      "w": "ebullient",
+      "mean": "Full of energy and excitement",
+      "wrong": [
+       "Tired",
+       "Gloomy",
+       "Calm"
+      ]
+     },
+     {
+      "k": "prevaricate",
+      "w": "prevaricate",
+      "mean": "Avoid telling the truth",
+      "wrong": [
+       "Speak honestly",
+       "Agree",
+       "Explain clearly"
+      ]
+     },
+     {
+      "k": "insidious",
+      "w": "insidious",
+      "mean": "Spreading harm slowly",
+      "wrong": [
+       "Harmless",
+       "Obvious",
+       "Helpful"
+      ]
+     },
+     {
+      "k": "perspicacious",
+      "w": "perspicacious",
+      "mean": "Quick to understand",
+      "wrong": [
+       "Slow to learn",
+       "Forgetful",
+       "Careless"
+      ]
+     },
+     {
+      "k": "q:what is an \"anachronism\"?",
+      "q": "What is an \"anachronism\"?",
+      "mean": "Something out of its time",
+      "wrong": [
+       "A future plan",
+       "A new invention",
+       "A daily routine"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"ameliorate\"?",
+      "q": "What is the opposite of \"ameliorate\"?",
+      "mean": "Worsen",
+      "wrong": [
+       "Improve",
+       "Fix",
+       "Heal"
+      ]
+     },
+     {
+      "k": "inveterate",
+      "w": "inveterate",
+      "mean": "Having a habit for a long time",
+      "wrong": [
+       "New to something",
+       "Very young",
+       "Easily changed"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "q:what is the opposite of \"intransigent\"?",
+      "q": "What is the opposite of \"intransigent\"?",
+      "mean": "Flexible",
+      "wrong": [
+       "Stubborn",
+       "Firm",
+       "Rigid"
+      ]
+     },
+     {
+      "k": "egregious",
+      "w": "egregious",
+      "mean": "Shockingly bad",
+      "wrong": [
+       "Very good",
+       "Slightly odd",
+       "Average"
+      ]
+     },
+     {
+      "k": "impetuous",
+      "w": "impetuous",
+      "mean": "Acting quickly without thinking",
+      "wrong": [
+       "Careful",
+       "Patient",
+       "Slow"
+      ]
+     },
+     {
+      "k": "salient",
+      "w": "salient",
+      "mean": "Most noticeable or important",
+      "wrong": [
+       "Hidden",
+       "Minor",
+       "Boring"
+      ]
+     },
+     {
+      "k": "obdurate",
+      "w": "obdurate",
+      "mean": "Stubbornly refusing to change",
+      "wrong": [
+       "Easily persuaded",
+       "Very kind",
+       "Very sad"
+      ]
+     },
+     {
+      "k": "garrulous",
+      "w": "garrulous",
+      "mean": "Very chatty",
+      "wrong": [
+       "Silent",
+       "Shy",
+       "Grumpy"
+      ]
+     },
+     {
+      "k": "q:what is \"ennui\"?",
+      "q": "What is \"ennui\"?",
+      "mean": "Boredom",
+      "wrong": [
+       "Excitement",
+       "Anger",
+       "Joy"
+      ]
+     },
+     {
+      "k": "q:what is the opposite of \"perfunctory\"?",
+      "q": "What is the opposite of \"perfunctory\"?",
+      "mean": "Thorough",
+      "wrong": [
+       "Careless",
+       "Quick",
+       "Hasty"
+      ]
+     },
+     {
+      "k": "munificent",
+      "w": "munificent",
+      "mean": "Very generous",
+      "wrong": [
+       "Very mean",
+       "Very poor",
+       "Very proud"
+      ]
+     },
+     {
+      "k": "truculent",
+      "w": "truculent",
+      "mean": "Eager to argue or fight",
+      "wrong": [
+       "Peaceful",
+       "Gentle",
+       "Shy"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "kn": {
+  "kids": {
+   "easy": [
+    [
+     {
+      "k": "ನೀರು",
+      "w": "ನೀರು",
+      "say": "neeru",
+      "mean": "Water"
+     },
+     {
+      "k": "ಹಾಲು",
+      "w": "ಹಾಲು",
+      "say": "haalu",
+      "mean": "Milk"
+     },
+     {
+      "k": "ನಾಯಿ",
+      "w": "ನಾಯಿ",
+      "say": "naayi",
+      "mean": "Dog"
+     },
+     {
+      "k": "ಬೆಕ್ಕು",
+      "w": "ಬೆಕ್ಕು",
+      "say": "bekku",
+      "mean": "Cat"
+     },
+     {
+      "k": "ಪುಸ್ತಕ",
+      "w": "ಪುಸ್ತಕ",
+      "say": "pustaka",
+      "mean": "Book"
+     },
+     {
+      "k": "ಕೈ",
+      "w": "ಕೈ",
+      "say": "kai",
+      "mean": "Hand"
+     },
+     {
+      "k": "ಕೆಂಪು",
+      "w": "ಕೆಂಪು",
+      "say": "kempu",
+      "mean": "Red"
+     },
+     {
+      "k": "ಒಂದು",
+      "w": "ಒಂದು",
+      "say": "ondu",
+      "mean": "One"
+     },
+     {
+      "k": "ತಾಯಿ",
+      "w": "ತಾಯಿ",
+      "say": "taayi",
+      "mean": "Mother"
+     },
+     {
+      "k": "ಅನ್ನ",
+      "w": "ಅನ್ನ",
+      "say": "anna",
+      "mean": "Rice"
+     }
+    ],
+    [
+     {
+      "k": "ಕಣ್ಣು",
+      "w": "ಕಣ್ಣು",
+      "say": "kannu",
+      "mean": "Eye"
+     },
+     {
+      "k": "ಹಸು",
+      "w": "ಹಸು",
+      "say": "hasu",
+      "mean": "Cow"
+     },
+     {
+      "k": "ಹಕ್ಕಿ",
+      "w": "ಹಕ್ಕಿ",
+      "say": "hakki",
+      "mean": "Bird"
+     },
+     {
+      "k": "ನೀಲಿ",
+      "w": "ನೀಲಿ",
+      "say": "neeli",
+      "mean": "Blue"
+     },
+     {
+      "k": "ಎರಡು",
+      "w": "ಎರಡು",
+      "say": "eradu",
+      "mean": "Two"
+     },
+     {
+      "k": "ತಂದೆ",
+      "w": "ತಂದೆ",
+      "say": "tande",
+      "mean": "Father"
+     },
+     {
+      "k": "ಹೂವು",
+      "w": "ಹೂವು",
+      "say": "hoovu",
+      "mean": "Flower"
+     },
+     {
+      "k": "ಚೆಂಡು",
+      "w": "ಚೆಂಡು",
+      "say": "chendu",
+      "mean": "Ball"
+     },
+     {
+      "k": "ಮೊಟ್ಟೆ",
+      "w": "ಮೊಟ್ಟೆ",
+      "say": "motte",
+      "mean": "Egg"
+     },
+     {
+      "k": "ಬಾಗಿಲು",
+      "w": "ಬಾಗಿಲು",
+      "say": "baagilu",
+      "mean": "Door"
+     }
+    ],
+    [
+     {
+      "k": "ಮೂಗು",
+      "w": "ಮೂಗು",
+      "say": "moogu",
+      "mean": "Nose"
+     },
+     {
+      "k": "ಕುದುರೆ",
+      "w": "ಕುದುರೆ",
+      "say": "kudure",
+      "mean": "Horse"
+     },
+     {
+      "k": "ಹಸಿರು",
+      "w": "ಹಸಿರು",
+      "say": "hasiru",
+      "mean": "Green"
+     },
+     {
+      "k": "ಮೂರು",
+      "w": "ಮೂರು",
+      "say": "mooru",
+      "mean": "Three"
+     },
+     {
+      "k": "ಸಹೋದರ",
+      "w": "ಸಹೋದರ",
+      "say": "sahodara",
+      "mean": "Brother"
+     },
+     {
+      "k": "ಬಾಳೆಹಣ್ಣು",
+      "w": "ಬಾಳೆಹಣ್ಣು",
+      "say": "baalehannu",
+      "mean": "Banana"
+     },
+     {
+      "k": "ಕುರ್ಚಿ",
+      "w": "ಕುರ್ಚಿ",
+      "say": "kurchi",
+      "mean": "Chair"
+     },
+     {
+      "k": "ಉಪ್ಪು",
+      "w": "ಉಪ್ಪು",
+      "say": "uppu",
+      "mean": "Salt"
+     },
+     {
+      "k": "ಕೋತಿ",
+      "w": "ಕೋತಿ",
+      "say": "koti",
+      "mean": "Monkey"
+     },
+     {
+      "k": "ಶಾಲೆ",
+      "w": "ಶಾಲೆ",
+      "say": "shaale",
+      "mean": "School"
+     }
+    ],
+    [
+     {
+      "k": "ಕಿವಿ",
+      "w": "ಕಿವಿ",
+      "say": "kivi",
+      "mean": "Ear"
+     },
+     {
+      "k": "ಆನೆ",
+      "w": "ಆನೆ",
+      "say": "aane",
+      "mean": "Elephant"
+     },
+     {
+      "k": "ಹಳದಿ",
+      "w": "ಹಳದಿ",
+      "say": "haladi",
+      "mean": "Yellow"
+     },
+     {
+      "k": "ನಾಲ್ಕು",
+      "w": "ನಾಲ್ಕು",
+      "say": "naalku",
+      "mean": "Four"
+     },
+     {
+      "k": "ಸಹೋದರಿ",
+      "w": "ಸಹೋದರಿ",
+      "say": "sahodari",
+      "mean": "Sister"
+     },
+     {
+      "k": "ಮಾವಿನಹಣ್ಣು",
+      "w": "ಮಾವಿನಹಣ್ಣು",
+      "say": "maavinahannu",
+      "mean": "Mango"
+     },
+     {
+      "k": "ಮೇಜು",
+      "w": "ಮೇಜು",
+      "say": "meju",
+      "mean": "Table"
+     },
+     {
+      "k": "ಸಕ್ಕರೆ",
+      "w": "ಸಕ್ಕರೆ",
+      "say": "sakkare",
+      "mean": "Sugar"
+     },
+     {
+      "k": "ಸ್ನೇಹಿತ",
+      "w": "ಸ್ನೇಹಿತ",
+      "say": "snehita",
+      "mean": "Friend"
+     },
+     {
+      "k": "ಬಸ್",
+      "w": "ಬಸ್",
+      "say": "bas",
+      "mean": "Bus"
+     }
+    ]
+   ],
+   "medium": [
+    [
+     {
+      "k": "ತಲೆ",
+      "w": "ತಲೆ",
+      "say": "tale",
+      "mean": "Head"
+     },
+     {
+      "k": "ಸಿಂಹ",
+      "w": "ಸಿಂಹ",
+      "say": "simha",
+      "mean": "Lion"
+     },
+     {
+      "k": "ಕಪ್ಪು",
+      "w": "ಕಪ್ಪು",
+      "say": "kappu",
+      "mean": "Black"
+     },
+     {
+      "k": "ಐದು",
+      "w": "ಐದು",
+      "say": "aidu",
+      "mean": "Five"
+     },
+     {
+      "k": "ಅಜ್ಜಿ",
+      "w": "ಅಜ್ಜಿ",
+      "say": "ajji",
+      "mean": "Grandmother"
+     },
+     {
+      "k": "ದ್ರಾಕ್ಷಿ",
+      "w": "ದ್ರಾಕ್ಷಿ",
+      "say": "draakshi",
+      "mean": "Grapes"
+     },
+     {
+      "k": "ಹಾಸಿಗೆ",
+      "w": "ಹಾಸಿಗೆ",
+      "say": "haasige",
+      "mean": "Bed"
+     },
+     {
+      "k": "ಶಿಕ್ಷಕ",
+      "w": "ಶಿಕ್ಷಕ",
+      "say": "shikshaka",
+      "mean": "Teacher"
+     },
+     {
+      "k": "ಬಟ್ಟೆ",
+      "w": "ಬಟ್ಟೆ",
+      "say": "batte",
+      "mean": "Clothes"
+     },
+     {
+      "k": "ರಸ್ತೆ",
+      "w": "ರಸ್ತೆ",
+      "say": "raste",
+      "mean": "Road"
+     }
+    ],
+    [
+     {
+      "k": "ಬಾಯಿ",
+      "w": "ಬಾಯಿ",
+      "say": "baayi",
+      "mean": "Mouth"
+     },
+     {
+      "k": "ಹುಲಿ",
+      "w": "ಹುಲಿ",
+      "say": "huli",
+      "mean": "Tiger"
+     },
+     {
+      "k": "ಬಿಳಿ",
+      "w": "ಬಿಳಿ",
+      "say": "bili",
+      "mean": "White"
+     },
+     {
+      "k": "ಆರು",
+      "w": "ಆರು",
+      "say": "aaru",
+      "mean": "Six"
+     },
+     {
+      "k": "ಅಜ್ಜ",
+      "w": "ಅಜ್ಜ",
+      "say": "ajja",
+      "mean": "Grandfather"
+     },
+     {
+      "k": "ಕಿತ್ತಳೆ",
+      "w": "ಕಿತ್ತಳೆ",
+      "say": "kittale",
+      "mean": "Orange (fruit)"
+     },
+     {
+      "k": "ಕಿಟಕಿ",
+      "w": "ಕಿಟಕಿ",
+      "say": "kitaki",
+      "mean": "Window"
+     },
+     {
+      "k": "ವೈದ್ಯ",
+      "w": "ವೈದ್ಯ",
+      "say": "vaidya",
+      "mean": "Doctor"
+     },
+     {
+      "k": "ಲೇಖನಿ",
+      "w": "ಲೇಖನಿ",
+      "say": "lekhani",
+      "mean": "Pen"
+     },
+     {
+      "k": "ಹಳ್ಳಿ",
+      "w": "ಹಳ್ಳಿ",
+      "say": "halli",
+      "mean": "Village"
+     }
+    ],
+    [
+     {
+      "k": "ಕಾಲು",
+      "w": "ಕಾಲು",
+      "say": "kaalu",
+      "mean": "Leg"
+     },
+     {
+      "k": "ಹಾವು",
+      "w": "ಹಾವು",
+      "say": "haavu",
+      "mean": "Snake"
+     },
+     {
+      "k": "ಗುಲಾಬಿ",
+      "w": "ಗುಲಾಬಿ",
+      "say": "gulaabi",
+      "mean": "Pink"
+     },
+     {
+      "k": "ಏಳು",
+      "w": "ಏಳು",
+      "say": "elu",
+      "mean": "Seven"
+     },
+     {
+      "k": "ಮಗು",
+      "w": "ಮಗು",
+      "say": "magu",
+      "mean": "Baby"
+     },
+     {
+      "k": "ತೆಂಗಿನಕಾಯಿ",
+      "w": "ತೆಂಗಿನಕಾಯಿ",
+      "say": "tenginakaayi",
+      "mean": "Coconut"
+     },
+     {
+      "k": "ಅಡುಗೆಮನೆ",
+      "w": "ಅಡುಗೆಮನೆ",
+      "say": "adugemane",
+      "mean": "Kitchen"
+     },
+     {
+      "k": "ರೈತ",
+      "w": "ರೈತ",
+      "say": "raita",
+      "mean": "Farmer"
+     },
+     {
+      "k": "ಚೀಲ",
+      "w": "ಚೀಲ",
+      "say": "cheela",
+      "mean": "Bag"
+     },
+     {
+      "k": "ಅಂಗಡಿ",
+      "w": "ಅಂಗಡಿ",
+      "say": "angadi",
+      "mean": "Shop"
+     }
+    ],
+    [
+     {
+      "k": "ಹಲ್ಲು",
+      "w": "ಹಲ್ಲು",
+      "say": "hallu",
+      "mean": "Tooth"
+     },
+     {
+      "k": "ಮೊಲ",
+      "w": "ಮೊಲ",
+      "say": "mola",
+      "mean": "Rabbit"
+     },
+     {
+      "k": "ಎಂಟು",
+      "w": "ಎಂಟು",
+      "say": "entu",
+      "mean": "Eight"
+     },
+     {
+      "k": "ಹುಡುಗ",
+      "w": "ಹುಡುಗ",
+      "say": "huduga",
+      "mean": "Boy"
+     },
+     {
+      "k": "ಹುಡುಗಿ",
+      "w": "ಹುಡುಗಿ",
+      "say": "hudugi",
+      "mean": "Girl"
+     },
+     {
+      "k": "ಈರುಳ್ಳಿ",
+      "w": "ಈರುಳ್ಳಿ",
+      "say": "eerulli",
+      "mean": "Onion"
+     },
+     {
+      "k": "ತೋಟ",
+      "w": "ತೋಟ",
+      "say": "tota",
+      "mean": "Garden"
+     },
+     {
+      "k": "ಹಾಡು",
+      "w": "ಹಾಡು",
+      "say": "haadu",
+      "mean": "Song"
+     },
+     {
+      "k": "ಗಡಿಯಾರ",
+      "w": "ಗಡಿಯಾರ",
+      "say": "gadiyaara",
+      "mean": "Clock"
+     },
+     {
+      "k": "ಆಕಾಶ",
+      "w": "ಆಕಾಶ",
+      "say": "aakaasha",
+      "mean": "Sky"
+     }
+    ]
+   ],
+   "hard": [
+    [
+     {
+      "k": "ತಿನ್ನು",
+      "w": "ತಿನ್ನು",
+      "say": "tinnu",
+      "mean": "To eat"
+     },
+     {
+      "k": "ಕುಡಿ",
+      "w": "ಕುಡಿ",
+      "say": "kudi",
+      "mean": "To drink"
+     },
+     {
+      "k": "ಮಲಗು",
+      "w": "ಮಲಗು",
+      "say": "malagu",
+      "mean": "To sleep"
+     },
+     {
+      "k": "ದೊಡ್ಡ",
+      "w": "ದೊಡ್ಡ",
+      "say": "dodda",
+      "mean": "Big"
+     },
+     {
+      "k": "ಸಣ್ಣ",
+      "w": "ಸಣ್ಣ",
+      "say": "sanna",
+      "mean": "Small"
+     },
+     {
+      "k": "ಬಿಸಿ",
+      "w": "ಬಿಸಿ",
+      "say": "bisi",
+      "mean": "Hot"
+     },
+     {
+      "k": "ತಣ್ಣಗೆ",
+      "w": "ತಣ್ಣಗೆ",
+      "say": "tannage",
+      "mean": "Cold"
+     },
+     {
+      "k": "ನಡೆ",
+      "w": "ನಡೆ",
+      "say": "nade",
+      "mean": "To walk"
+     },
+     {
+      "k": "ಖುಷಿ",
+      "w": "ಖುಷಿ",
+      "say": "khushi",
+      "mean": "Happy"
+     },
+     {
+      "k": "ಓದು",
+      "w": "ಓದು",
+      "say": "oodu",
+      "mean": "To read"
+     }
+    ],
+    [
+     {
+      "k": "ಬರೆ",
+      "w": "ಬರೆ",
+      "say": "bare",
+      "mean": "To write"
+     },
+     {
+      "k": "ಹಾಡು",
+      "w": "ಹಾಡು",
+      "say": "haadu",
+      "mean": "To sing"
+     },
+     {
+      "k": "ನೋಡು",
+      "w": "ನೋಡು",
+      "say": "nodu",
+      "mean": "To see"
+     },
+     {
+      "k": "ಬಾ",
+      "w": "ಬಾ",
+      "say": "baa",
+      "mean": "To come"
+     },
+     {
+      "k": "ಹೋಗು",
+      "w": "ಹೋಗು",
+      "say": "hogu",
+      "mean": "To go"
+     },
+     {
+      "k": "ಒಳ್ಳೆಯ",
+      "w": "ಒಳ್ಳೆಯ",
+      "say": "olleya",
+      "mean": "Good"
+     },
+     {
+      "k": "ಹೊಸ",
+      "w": "ಹೊಸ",
+      "say": "hosa",
+      "mean": "New"
+     },
+     {
+      "k": "ಹಳೆಯ",
+      "w": "ಹಳೆಯ",
+      "say": "haleya",
+      "mean": "Old"
+     },
+     {
+      "k": "ವೇಗವಾದ",
+      "w": "ವೇಗವಾದ",
+      "say": "vegavaada",
+      "mean": "Fast"
+     },
+     {
+      "k": "ಎತ್ತರ",
+      "w": "ಎತ್ತರ",
+      "say": "ettara",
+      "mean": "Tall"
+     }
+    ],
+    [
+     {
+      "k": "ಆಡು",
+      "w": "ಆಡು",
+      "say": "aadu",
+      "mean": "To play"
+     },
+     {
+      "k": "ನಗು",
+      "w": "ನಗು",
+      "say": "nagu",
+      "mean": "To laugh"
+     },
+     {
+      "k": "ಅಳು",
+      "w": "ಅಳು",
+      "say": "alu",
+      "mean": "To cry"
+     },
+     {
+      "k": "ಕೊಡು",
+      "w": "ಕೊಡು",
+      "say": "kodu",
+      "mean": "To give"
+     },
+     {
+      "k": "ಕುಳಿತುಕೊ",
+      "w": "ಕುಳಿತುಕೊ",
+      "say": "kulituko",
+      "mean": "To sit"
+     },
+     {
+      "k": "ಸಿಹಿ",
+      "w": "ಸಿಹಿ",
+      "say": "sihi",
+      "mean": "Sweet"
+     },
+     {
+      "k": "ಸ್ವಚ್ಛ",
+      "w": "ಸ್ವಚ್ಛ",
+      "say": "swachchha",
+      "mean": "Clean"
+     },
+     {
+      "k": "ಸುಂದರ",
+      "w": "ಸುಂದರ",
+      "say": "sundara",
+      "mean": "Beautiful"
+     },
+     {
+      "k": "ಬಲಶಾಲಿ",
+      "w": "ಬಲಶಾಲಿ",
+      "say": "balashaali",
+      "mean": "Strong"
+     },
+     {
+      "k": "ಹಸಿವು",
+      "w": "ಹಸಿವು",
+      "say": "hasivu",
+      "mean": "Hunger"
+     }
+    ],
+    [
+     {
+      "k": "ಜಿಗಿ",
+      "w": "ಜಿಗಿ",
+      "say": "jigi",
+      "mean": "To jump"
+     },
+     {
+      "k": "ತೆರೆ",
+      "w": "ತೆರೆ",
+      "say": "tere",
+      "mean": "To open"
+     },
+     {
+      "k": "ಮುಚ್ಚು",
+      "w": "ಮುಚ್ಚು",
+      "say": "muchchu",
+      "mean": "To close"
+     },
+     {
+      "k": "ಕೊಳ್ಳು",
+      "w": "ಕೊಳ್ಳು",
+      "say": "kollu",
+      "mean": "To buy"
+     },
+     {
+      "k": "ತಿಳಿ",
+      "w": "ತಿಳಿ",
+      "say": "tili",
+      "mean": "To know"
+     },
+     {
+      "k": "ನಿಧಾನ",
+      "w": "ನಿಧಾನ",
+      "say": "nidhaana",
+      "mean": "Slow"
+     },
+     {
+      "k": "ಕತ್ತಲೆ",
+      "w": "ಕತ್ತಲೆ",
+      "say": "kattale",
+      "mean": "Darkness"
+     },
+     {
+      "k": "ಬೆಳಕು",
+      "w": "ಬೆಳಕು",
+      "say": "belaku",
+      "mean": "Light"
+     },
+     {
+      "k": "ಭಾರ",
+      "w": "ಭಾರ",
+      "say": "bhaara",
+      "mean": "Heavy"
+     },
+     {
+      "k": "ಧೈರ್ಯಶಾಲಿ",
+      "w": "ಧೈರ್ಯಶಾಲಿ",
+      "say": "dhairyashaali",
+      "mean": "Brave"
+     }
+    ]
+   ]
+  },
+  "teens": {
+   "easy": [
+    [
+     {
+      "k": "ಸ್ನೇಹ",
+      "w": "ಸ್ನೇಹ",
+      "say": "sneha",
+      "mean": "Friendship"
+     },
+     {
+      "k": "ಪರೀಕ್ಷೆ",
+      "w": "ಪರೀಕ್ಷೆ",
+      "say": "pareekshe",
+      "mean": "Exam"
+     },
+     {
+      "k": "ಪ್ರಶ್ನೆ",
+      "w": "ಪ್ರಶ್ನೆ",
+      "say": "prashne",
+      "mean": "Question"
+     },
+     {
+      "k": "ಉತ್ತರ",
+      "w": "ಉತ್ತರ",
+      "say": "uttara",
+      "mean": "Answer"
+     },
+     {
+      "k": "ಗ್ರಂಥಾಲಯ",
+      "w": "ಗ್ರಂಥಾಲಯ",
+      "say": "granthaalaya",
+      "mean": "Library"
+     },
+     {
+      "k": "ವಿಜ್ಞಾನ",
+      "w": "ವಿಜ್ಞಾನ",
+      "say": "vijnaana",
+      "mean": "Science"
+     },
+     {
+      "k": "ಆಟ",
+      "w": "ಆಟ",
+      "say": "aata",
+      "mean": "Game"
+     },
+     {
+      "k": "ಹಣ",
+      "w": "ಹಣ",
+      "say": "hana",
+      "mean": "Money"
+     },
+     {
+      "k": "ಸಮಯ",
+      "w": "ಸಮಯ",
+      "say": "samaya",
+      "mean": "Time"
+     },
+     {
+      "k": "ದೇಶ",
+      "w": "ದೇಶ",
+      "say": "desha",
+      "mean": "Country"
+     }
+    ],
+    [
+     {
+      "k": "ಭಾಷೆ",
+      "w": "ಭಾಷೆ",
+      "say": "bhaashe",
+      "mean": "Language"
+     },
+     {
+      "k": "ಇತಿಹಾಸ",
+      "w": "ಇತಿಹಾಸ",
+      "say": "itihaasa",
+      "mean": "History"
+     },
+     {
+      "k": "ಗಣಿತ",
+      "w": "ಗಣಿತ",
+      "say": "ganita",
+      "mean": "Mathematics"
+     },
+     {
+      "k": "ರಜೆ",
+      "w": "ರಜೆ",
+      "say": "raje",
+      "mean": "Holiday"
+     },
+     {
+      "k": "ಸಂಗೀತ",
+      "w": "ಸಂಗೀತ",
+      "say": "sangeeta",
+      "mean": "Music"
+     },
+     {
+      "k": "ನಗರ",
+      "w": "ನಗರ",
+      "say": "nagara",
+      "mean": "City"
+     },
+     {
+      "k": "ಆರೋಗ್ಯ",
+      "w": "ಆರೋಗ್ಯ",
+      "say": "aarogya",
+      "mean": "Health"
+     },
+     {
+      "k": "ಕನಸು",
+      "w": "ಕನಸು",
+      "say": "kanasu",
+      "mean": "Dream"
+     },
+     {
+      "k": "ಕಥೆ",
+      "w": "ಕಥೆ",
+      "say": "kathe",
+      "mean": "Story"
+     },
+     {
+      "k": "ಬಣ್ಣ",
+      "w": "ಬಣ್ಣ",
+      "say": "banna",
+      "mean": "Colour"
+     }
+    ],
+    [
+     {
+      "k": "ಜ್ಞಾನ",
+      "w": "ಜ್ಞಾನ",
+      "say": "jnaana",
+      "mean": "Knowledge"
+     },
+     {
+      "k": "ತರಗತಿ",
+      "w": "ತರಗತಿ",
+      "say": "taragati",
+      "mean": "Class"
+     },
+     {
+      "k": "ಮನೆಗೆಲಸ",
+      "w": "ಮನೆಗೆಲಸ",
+      "say": "manegelasa",
+      "mean": "Homework"
+     },
+     {
+      "k": "ಕ್ರೀಡೆ",
+      "w": "ಕ್ರೀಡೆ",
+      "say": "kreede",
+      "mean": "Sport"
+     },
+     {
+      "k": "ಧೈರ್ಯ",
+      "w": "ಧೈರ್ಯ",
+      "say": "dhairya",
+      "mean": "Courage"
+     },
+     {
+      "k": "ಸತ್ಯ",
+      "w": "ಸತ್ಯ",
+      "say": "satya",
+      "mean": "Truth"
+     },
+     {
+      "k": "ಹಬ್ಬ",
+      "w": "ಹಬ್ಬ",
+      "say": "habba",
+      "mean": "Festival"
+     },
+     {
+      "k": "ಹವಾಮಾನ",
+      "w": "ಹವಾಮಾನ",
+      "say": "havaamaana",
+      "mean": "Weather"
+     },
+     {
+      "k": "ಮಾರುಕಟ್ಟೆ",
+      "w": "ಮಾರುಕಟ್ಟೆ",
+      "say": "maarukatte",
+      "mean": "Market"
+     },
+     {
+      "k": "ದಿನಪತ್ರಿಕೆ",
+      "w": "ದಿನಪತ್ರಿಕೆ",
+      "say": "dinapatrike",
+      "mean": "Newspaper"
+     }
+    ],
+    [
+     {
+      "k": "ಅಭ್ಯಾಸ",
+      "w": "ಅಭ್ಯಾಸ",
+      "say": "abhyaasa",
+      "mean": "Practice"
+     },
+     {
+      "k": "ಚಿತ್ರ",
+      "w": "ಚಿತ್ರ",
+      "say": "chitra",
+      "mean": "Picture"
+     },
+     {
+      "k": "ಸಹಾಯ",
+      "w": "ಸಹಾಯ",
+      "say": "sahaaya",
+      "mean": "Help"
+     },
+     {
+      "k": "ಭಯ",
+      "w": "ಭಯ",
+      "say": "bhaya",
+      "mean": "Fear"
+     },
+     {
+      "k": "ಕೋಪ",
+      "w": "ಕೋಪ",
+      "say": "kopa",
+      "mean": "Anger"
+     },
+     {
+      "k": "ಪ್ರಯಾಣ",
+      "w": "ಪ್ರಯಾಣ",
+      "say": "prayaana",
+      "mean": "Journey"
+     },
+     {
+      "k": "ಪ್ರಾಣಿ",
+      "w": "ಪ್ರಾಣಿ",
+      "say": "praani",
+      "mean": "Animal"
+     },
+     {
+      "k": "ಭೂಮಿ",
+      "w": "ಭೂಮಿ",
+      "say": "bhoomi",
+      "mean": "Earth"
+     },
+     {
+      "k": "ನದಿ",
+      "w": "ನದಿ",
+      "say": "nadi",
+      "mean": "River"
+     },
+     {
+      "k": "ಪದ",
+      "w": "ಪದ",
+      "say": "pada",
+      "mean": "Word"
+     }
+    ]
+   ],
+   "medium": [
+    [
+     {
+      "k": "ಯಶಸ್ಸು",
+      "w": "ಯಶಸ್ಸು",
+      "say": "yashassu",
+      "mean": "Success"
+     },
+     {
+      "k": "ಸೋಲು",
+      "w": "ಸೋಲು",
+      "say": "solu",
+      "mean": "Failure"
+     },
+     {
+      "k": "ಪ್ರಯತ್ನ",
+      "w": "ಪ್ರಯತ್ನ",
+      "say": "prayatna",
+      "mean": "Effort"
+     },
+     {
+      "k": "ಗುರಿ",
+      "w": "ಗುರಿ",
+      "say": "guri",
+      "mean": "Goal"
+     },
+     {
+      "k": "ಗೌರವ",
+      "w": "ಗೌರವ",
+      "say": "gaurava",
+      "mean": "Respect"
+     },
+     {
+      "k": "ಸ್ವಾತಂತ್ರ್ಯ",
+      "w": "ಸ್ವಾತಂತ್ರ್ಯ",
+      "say": "swaatantrya",
+      "mean": "Freedom"
+     },
+     {
+      "k": "ಅಭಿಪ್ರಾಯ",
+      "w": "ಅಭಿಪ್ರಾಯ",
+      "say": "abhipraaya",
+      "mean": "Opinion"
+     },
+     {
+      "k": "ಪರಿಸರ",
+      "w": "ಪರಿಸರ",
+      "say": "parisara",
+      "mean": "Environment"
+     },
+     {
+      "k": "ಅನುಭವ",
+      "w": "ಅನುಭವ",
+      "say": "anubhava",
+      "mean": "Experience"
+     },
+     {
+      "k": "ತಾಳ್ಮೆ",
+      "w": "ತಾಳ್ಮೆ",
+      "say": "taalme",
+      "mean": "Patience"
+     }
+    ],
+    [
+     {
+      "k": "ಕಲ್ಪನೆ",
+      "w": "ಕಲ್ಪನೆ",
+      "say": "kalpane",
+      "mean": "Idea"
+     },
+     {
+      "k": "ಸಮಸ್ಯೆ",
+      "w": "ಸಮಸ್ಯೆ",
+      "say": "samasye",
+      "mean": "Problem"
+     },
+     {
+      "k": "ಪರಿಹಾರ",
+      "w": "ಪರಿಹಾರ",
+      "say": "parihaara",
+      "mean": "Solution"
+     },
+     {
+      "k": "ನೆನಪು",
+      "w": "ನೆನಪು",
+      "say": "nenapu",
+      "mean": "Memory"
+     },
+     {
+      "k": "ಕರ್ತವ್ಯ",
+      "w": "ಕರ್ತವ್ಯ",
+      "say": "kartavya",
+      "mean": "Duty"
+     },
+     {
+      "k": "ನಂಬಿಕೆ",
+      "w": "ನಂಬಿಕೆ",
+      "say": "nambike",
+      "mean": "Trust"
+     },
+     {
+      "k": "ಗೆಲುವು",
+      "w": "ಗೆಲುವು",
+      "say": "geluvu",
+      "mean": "Victory"
+     },
+     {
+      "k": "ಬದಲಾವಣೆ",
+      "w": "ಬದಲಾವಣೆ",
+      "say": "badalaavane",
+      "mean": "Change"
+     },
+     {
+      "k": "ಸಮಾಜ",
+      "w": "ಸಮಾಜ",
+      "say": "samaaja",
+      "mean": "Society"
+     },
+     {
+      "k": "ಪ್ರಕೃತಿ",
+      "w": "ಪ್ರಕೃತಿ",
+      "say": "prakruti",
+      "mean": "Nature"
+     }
+    ],
+    [
+     {
+      "k": "ಶಿಸ್ತು",
+      "w": "ಶಿಸ್ತು",
+      "say": "shistu",
+      "mean": "Discipline"
+     },
+     {
+      "k": "ದಯೆ",
+      "w": "ದಯೆ",
+      "say": "daye",
+      "mean": "Kindness"
+     },
+     {
+      "k": "ಸಲಹೆ",
+      "w": "ಸಲಹೆ",
+      "say": "salahe",
+      "mean": "Advice"
+     },
+     {
+      "k": "ಕಾರಣ",
+      "w": "ಕಾರಣ",
+      "say": "kaarana",
+      "mean": "Reason"
+     },
+     {
+      "k": "ಫಲಿತಾಂಶ",
+      "w": "ಫಲಿತಾಂಶ",
+      "say": "phalitaamsha",
+      "mean": "Result"
+     },
+     {
+      "k": "ಅಪಾಯ",
+      "w": "ಅಪಾಯ",
+      "say": "apaaya",
+      "mean": "Danger"
+     },
+     {
+      "k": "ಶಾಂತಿ",
+      "w": "ಶಾಂತಿ",
+      "say": "shaanti",
+      "mean": "Peace"
+     },
+     {
+      "k": "ಭರವಸೆ",
+      "w": "ಭರವಸೆ",
+      "say": "bharavase",
+      "mean": "Hope"
+     },
+     {
+      "k": "ಆಯ್ಕೆ",
+      "w": "ಆಯ್ಕೆ",
+      "say": "aayke",
+      "mean": "Choice"
+     },
+     {
+      "k": "ಪ್ರತಿಭೆ",
+      "w": "ಪ್ರತಿಭೆ",
+      "say": "pratibhe",
+      "mean": "Talent"
+     }
+    ],
+    [
+     {
+      "k": "ಕುತೂಹಲ",
+      "w": "ಕುತೂಹಲ",
+      "say": "kutoohala",
+      "mean": "Curiosity"
+     },
+     {
+      "k": "ಪ್ರಾಮಾಣಿಕತೆ",
+      "w": "ಪ್ರಾಮಾಣಿಕತೆ",
+      "say": "praamaanikate",
+      "mean": "Honesty"
+     },
+     {
+      "k": "ತಪ್ಪು",
+      "w": "ತಪ್ಪು",
+      "say": "tappu",
+      "mean": "Mistake"
+     },
+     {
+      "k": "ಆವಿಷ್ಕಾರ",
+      "w": "ಆವಿಷ್ಕಾರ",
+      "say": "aavishkaara",
+      "mean": "Invention"
+     },
+     {
+      "k": "ಹೆಮ್ಮೆ",
+      "w": "ಹೆಮ್ಮೆ",
+      "say": "hemme",
+      "mean": "Pride"
+     },
+     {
+      "k": "ಆಶ್ಚರ್ಯ",
+      "w": "ಆಶ್ಚರ್ಯ",
+      "say": "aashcharya",
+      "mean": "Surprise"
+     },
+     {
+      "k": "ಸ್ಪರ್ಧೆ",
+      "w": "ಸ್ಪರ್ಧೆ",
+      "say": "spardhe",
+      "mean": "Competition"
+     },
+     {
+      "k": "ಗ್ರಹ",
+      "w": "ಗ್ರಹ",
+      "say": "graha",
+      "mean": "Planet"
+     },
+     {
+      "k": "ಶಕ್ತಿ",
+      "w": "ಶಕ್ತಿ",
+      "say": "shakti",
+      "mean": "Energy"
+     },
+     {
+      "k": "ನಿಯಮ",
+      "w": "ನಿಯಮ",
+      "say": "niyama",
+      "mean": "Rule"
+     }
+    ]
+   ],
+   "hard": [
+    [
+     {
+      "k": "ಕಲ್ಪನಾಶಕ್ತಿ",
+      "w": "ಕಲ್ಪನಾಶಕ್ತಿ",
+      "say": "kalpanaashakti",
+      "mean": "Imagination"
+     },
+     {
+      "k": "ಜವಾಬ್ದಾರಿ",
+      "w": "ಜವಾಬ್ದಾರಿ",
+      "say": "javaabdaari",
+      "mean": "Responsibility"
+     },
+     {
+      "k": "ಆತ್ಮವಿಶ್ವಾಸ",
+      "w": "ಆತ್ಮವಿಶ್ವಾಸ",
+      "say": "aatmavishwaasa",
+      "mean": "Self-confidence"
+     },
+     {
+      "k": "ಸಮಾನತೆ",
+      "w": "ಸಮಾನತೆ",
+      "say": "samaanate",
+      "mean": "Equality"
+     },
+     {
+      "k": "ಸಂಪ್ರದಾಯ",
+      "w": "ಸಂಪ್ರದಾಯ",
+      "say": "sampradaaya",
+      "mean": "Tradition"
+     },
+     {
+      "k": "ಮಾಲಿನ್ಯ",
+      "w": "ಮಾಲಿನ್ಯ",
+      "say": "maalinya",
+      "mean": "Pollution"
+     },
+     {
+      "k": "ಸಂಸ್ಕೃತಿ",
+      "w": "ಸಂಸ್ಕೃತಿ",
+      "say": "samskruti",
+      "mean": "Culture"
+     },
+     {
+      "k": "ಕೃತಜ್ಞತೆ",
+      "w": "ಕೃತಜ್ಞತೆ",
+      "say": "krutajnate",
+      "mean": "Gratitude"
+     },
+     {
+      "k": "ಜನಸಂಖ್ಯೆ",
+      "w": "ಜನಸಂಖ್ಯೆ",
+      "say": "janasankhye",
+      "mean": "Population"
+     },
+     {
+      "k": "ನ್ಯಾಯ",
+      "w": "ನ್ಯಾಯ",
+      "say": "nyaaya",
+      "mean": "Justice"
+     }
+    ],
+    [
+     {
+      "k": "ದೃಢನಿಶ್ಚಯ",
+      "w": "ದೃಢನಿಶ್ಚಯ",
+      "say": "drudhanishchaya",
+      "mean": "Determination"
+     },
+     {
+      "k": "ಸ್ಫೂರ್ತಿ",
+      "w": "ಸ್ಫೂರ್ತಿ",
+      "say": "sphoorti",
+      "mean": "Inspiration"
+     },
+     {
+      "k": "ಸ್ವಾವಲಂಬನೆ",
+      "w": "ಸ್ವಾವಲಂಬನೆ",
+      "say": "swaavalambane",
+      "mean": "Self-reliance"
+     },
+     {
+      "k": "ವಿವೇಕ",
+      "w": "ವಿವೇಕ",
+      "say": "viveka",
+      "mean": "Wisdom"
+     },
+     {
+      "k": "ತ್ಯಾಗ",
+      "w": "ತ್ಯಾಗ",
+      "say": "tyaaga",
+      "mean": "Sacrifice"
+     },
+     {
+      "k": "ಸಾಕ್ಷಿ",
+      "w": "ಸಾಕ್ಷಿ",
+      "say": "saakshi",
+      "mean": "Evidence"
+     },
+     {
+      "k": "ವಿಶ್ವ",
+      "w": "ವಿಶ್ವ",
+      "say": "vishwa",
+      "mean": "Universe"
+     },
+     {
+      "k": "ಕ್ರಾಂತಿ",
+      "w": "ಕ್ರಾಂತಿ",
+      "say": "kraanti",
+      "mean": "Revolution"
+     },
+     {
+      "k": "ಸಾಹಿತ್ಯ",
+      "w": "ಸಾಹಿತ್ಯ",
+      "say": "saahitya",
+      "mean": "Literature"
+     },
+     {
+      "k": "ಮಹತ್ವಾಕಾಂಕ್ಷೆ",
+      "w": "ಮಹತ್ವಾಕಾಂಕ್ಷೆ",
+      "say": "mahatvaakaankshe",
+      "mean": "Ambition"
+     }
+    ],
+    [
+     {
+      "k": "ಅವಕಾಶ",
+      "w": "ಅವಕಾಶ",
+      "say": "avakaasha",
+      "mean": "Opportunity"
+     },
+     {
+      "k": "ಸಾಧನೆ",
+      "w": "ಸಾಧನೆ",
+      "say": "saadhane",
+      "mean": "Achievement"
+     },
+     {
+      "k": "ಗಮನ",
+      "w": "ಗಮನ",
+      "say": "gamana",
+      "mean": "Attention"
+     },
+     {
+      "k": "ಮಾಹಿತಿ",
+      "w": "ಮಾಹಿತಿ",
+      "say": "maahiti",
+      "mean": "Information"
+     },
+     {
+      "k": "ತಂತ್ರಜ್ಞಾನ",
+      "w": "ತಂತ್ರಜ್ಞಾನ",
+      "say": "tantrajnaana",
+      "mean": "Technology"
+     },
+     {
+      "k": "ತತ್ತ್ವಶಾಸ್ತ್ರ",
+      "w": "ತತ್ತ್ವಶಾಸ್ತ್ರ",
+      "say": "tattvashaastra",
+      "mean": "Philosophy"
+     },
+     {
+      "k": "ಕೃಷಿ",
+      "w": "ಕೃಷಿ",
+      "say": "krushi",
+      "mean": "Agriculture"
+     },
+     {
+      "k": "ಆಚರಣೆ",
+      "w": "ಆಚರಣೆ",
+      "say": "aacharane",
+      "mean": "Celebration"
+     },
+     {
+      "k": "ನಡವಳಿಕೆ",
+      "w": "ನಡವಳಿಕೆ",
+      "say": "nadavalike",
+      "mean": "Behaviour"
+     },
+     {
+      "k": "ಏಕತೆ",
+      "w": "ಏಕತೆ",
+      "say": "ekate",
+      "mean": "Unity"
+     }
+    ],
+    [
+     {
+      "k": "ಭಾವನೆ",
+      "w": "ಭಾವನೆ",
+      "say": "bhaavane",
+      "mean": "Emotion"
+     },
+     {
+      "k": "ಸೃಜನಶೀಲತೆ",
+      "w": "ಸೃಜನಶೀಲತೆ",
+      "say": "srujanasheelate",
+      "mean": "Creativity"
+     },
+     {
+      "k": "ಒಂಟಿತನ",
+      "w": "ಒಂಟಿತನ",
+      "say": "ontitana",
+      "mean": "Loneliness"
+     },
+     {
+      "k": "ಉದಾರತೆ",
+      "w": "ಉದಾರತೆ",
+      "say": "udaarate",
+      "mean": "Generosity"
+     },
+     {
+      "k": "ಪ್ರಯೋಗ",
+      "w": "ಪ್ರಯೋಗ",
+      "say": "prayoga",
+      "mean": "Experiment"
+     },
+     {
+      "k": "ಪೂರ್ವಜ",
+      "w": "ಪೂರ್ವಜ",
+      "say": "poorvaja",
+      "mean": "Ancestor"
+     },
+     {
+      "k": "ವಿಧಿ",
+      "w": "ವಿಧಿ",
+      "say": "vidhi",
+      "mean": "Destiny"
+     },
+     {
+      "k": "ವಿನಯ",
+      "w": "ವಿನಯ",
+      "say": "vinaya",
+      "mean": "Humility"
+     },
+     {
+      "k": "ವಿದ್ಯುತ್",
+      "w": "ವಿದ್ಯುತ್",
+      "say": "vidyut",
+      "mean": "Electricity"
+     },
+     {
+      "k": "ಆತ್ಮಕಥೆ",
+      "w": "ಆತ್ಮಕಥೆ",
+      "say": "aatmakathe",
+      "mean": "Autobiography"
+     }
+    ]
+   ]
+  },
+  "pros": {
+   "easy": [
+    [
+     {
+      "k": "ಕಚೇರಿ",
+      "w": "ಕಚೇರಿ",
+      "say": "kacheri",
+      "mean": "Office"
+     },
+     {
+      "k": "ಸಂಬಳ",
+      "w": "ಸಂಬಳ",
+      "say": "sambala",
+      "mean": "Salary"
+     },
+     {
+      "k": "ಸಭೆ",
+      "w": "ಸಭೆ",
+      "say": "sabhe",
+      "mean": "Meeting"
+     },
+     {
+      "k": "ಗ್ರಾಹಕ",
+      "w": "ಗ್ರಾಹಕ",
+      "say": "graahaka",
+      "mean": "Customer"
+     },
+     {
+      "k": "ಕಂಪನಿ",
+      "w": "ಕಂಪನಿ",
+      "say": "kampani",
+      "mean": "Company"
+     },
+     {
+      "k": "ಕೆಲಸ",
+      "w": "ಕೆಲಸ",
+      "say": "kelasa",
+      "mean": "Work"
+     },
+     {
+      "k": "ಬ್ಯಾಂಕ್",
+      "w": "ಬ್ಯಾಂಕ್",
+      "say": "byaank",
+      "mean": "Bank"
+     },
+     {
+      "k": "ಬೆಲೆ",
+      "w": "ಬೆಲೆ",
+      "say": "bele",
+      "mean": "Price"
+     },
+     {
+      "k": "ಮಾಲೀಕ",
+      "w": "ಮಾಲೀಕ",
+      "say": "maaleeka",
+      "mean": "Owner"
+     },
+     {
+      "k": "ಪತ್ರ",
+      "w": "ಪತ್ರ",
+      "say": "patra",
+      "mean": "Letter"
+     }
+    ],
+    [
+     {
+      "k": "ವ್ಯಾಪಾರ",
+      "w": "ವ್ಯಾಪಾರ",
+      "say": "vyaapaara",
+      "mean": "Business"
+     },
+     {
+      "k": "ಲಾಭ",
+      "w": "ಲಾಭ",
+      "say": "laabha",
+      "mean": "Profit"
+     },
+     {
+      "k": "ನಷ್ಟ",
+      "w": "ನಷ್ಟ",
+      "say": "nashta",
+      "mean": "Loss"
+     },
+     {
+      "k": "ತೆರಿಗೆ",
+      "w": "ತೆರಿಗೆ",
+      "say": "terige",
+      "mean": "Tax"
+     },
+     {
+      "k": "ಸಾಲ",
+      "w": "ಸಾಲ",
+      "say": "saala",
+      "mean": "Loan"
+     },
+     {
+      "k": "ನೌಕರ",
+      "w": "ನೌಕರ",
+      "say": "naukara",
+      "mean": "Employee"
+     },
+     {
+      "k": "ಒಪ್ಪಂದ",
+      "w": "ಒಪ್ಪಂದ",
+      "say": "oppanda",
+      "mean": "Contract"
+     },
+     {
+      "k": "ರಶೀದಿ",
+      "w": "ರಶೀದಿ",
+      "say": "rasheedi",
+      "mean": "Receipt"
+     },
+     {
+      "k": "ಸಹಿ",
+      "w": "ಸಹಿ",
+      "say": "sahi",
+      "mean": "Signature"
+     },
+     {
+      "k": "ಇಲಾಖೆ",
+      "w": "ಇಲಾಖೆ",
+      "say": "ilaakhe",
+      "mean": "Department"
+     }
+    ],
+    [
+     {
+      "k": "ಯೋಜನೆ",
+      "w": "ಯೋಜನೆ",
+      "say": "yojane",
+      "mean": "Plan"
+     },
+     {
+      "k": "ವರದಿ",
+      "w": "ವರದಿ",
+      "say": "varadi",
+      "mean": "Report"
+     },
+     {
+      "k": "ತರಬೇತಿ",
+      "w": "ತರಬೇತಿ",
+      "say": "tarabeti",
+      "mean": "Training"
+     },
+     {
+      "k": "ತಂಡ",
+      "w": "ತಂಡ",
+      "say": "tanda",
+      "mean": "Team"
+     },
+     {
+      "k": "ನಾಯಕ",
+      "w": "ನಾಯಕ",
+      "say": "naayaka",
+      "mean": "Leader"
+     },
+     {
+      "k": "ಸಂದರ್ಶನ",
+      "w": "ಸಂದರ್ಶನ",
+      "say": "sandarshana",
+      "mean": "Interview"
+     },
+     {
+      "k": "ವಿಳಾಸ",
+      "w": "ವಿಳಾಸ",
+      "say": "vilaasa",
+      "mean": "Address"
+     },
+     {
+      "k": "ರಿಯಾಯಿತಿ",
+      "w": "ರಿಯಾಯಿತಿ",
+      "say": "riyaayiti",
+      "mean": "Discount"
+     },
+     {
+      "k": "ಉಳಿತಾಯ",
+      "w": "ಉಳಿತಾಯ",
+      "say": "ulitaaya",
+      "mean": "Savings"
+     },
+     {
+      "k": "ಬಾಡಿಗೆ",
+      "w": "ಬಾಡಿಗೆ",
+      "say": "baadige",
+      "mean": "Rent"
+     }
+    ],
+    [
+     {
+      "k": "ಗಡುವು",
+      "w": "ಗಡುವು",
+      "say": "gaduvu",
+      "mean": "Deadline"
+     },
+     {
+      "k": "ಖರ್ಚು",
+      "w": "ಖರ್ಚು",
+      "say": "kharchu",
+      "mean": "Expense"
+     },
+     {
+      "k": "ಆದಾಯ",
+      "w": "ಆದಾಯ",
+      "say": "aadaaya",
+      "mean": "Income"
+     },
+     {
+      "k": "ಕಾರ್ಖಾನೆ",
+      "w": "ಕಾರ್ಖಾನೆ",
+      "say": "kaarkhaane",
+      "mean": "Factory"
+     },
+     {
+      "k": "ಉತ್ಪನ್ನ",
+      "w": "ಉತ್ಪನ್ನ",
+      "say": "utpanna",
+      "mean": "Product"
+     },
+     {
+      "k": "ಪಾಲುದಾರ",
+      "w": "ಪಾಲುದಾರ",
+      "say": "paaludaara",
+      "mean": "Partner"
+     },
+     {
+      "k": "ಗುಣಮಟ್ಟ",
+      "w": "ಗುಣಮಟ್ಟ",
+      "say": "gunamatta",
+      "mean": "Quality"
+     },
+     {
+      "k": "ಬಡ್ತಿ",
+      "w": "ಬಡ್ತಿ",
+      "say": "badti",
+      "mean": "Promotion"
+     },
+     {
+      "k": "ಅನುಮತಿ",
+      "w": "ಅನುಮತಿ",
+      "say": "anumati",
+      "mean": "Permission"
+     },
+     {
+      "k": "ಸೂಚನೆ",
+      "w": "ಸೂಚನೆ",
+      "say": "soochane",
+      "mean": "Notice"
+     }
+    ]
+   ],
+   "medium": [
+    [
+     {
+      "k": "ಸಮ್ಮತಿ",
+      "w": "ಸಮ್ಮತಿ",
+      "say": "sammati",
+      "mean": "Agreement"
+     },
+     {
+      "k": "ಹೂಡಿಕೆ",
+      "w": "ಹೂಡಿಕೆ",
+      "say": "hoodike",
+      "mean": "Investment"
+     },
+     {
+      "k": "ಆರ್ಥಿಕತೆ",
+      "w": "ಆರ್ಥಿಕತೆ",
+      "say": "aarthikate",
+      "mean": "Economy"
+     },
+     {
+      "k": "ಉದ್ಯಮ",
+      "w": "ಉದ್ಯಮ",
+      "say": "udyama",
+      "mean": "Industry"
+     },
+     {
+      "k": "ಆಯವ್ಯಯ",
+      "w": "ಆಯವ್ಯಯ",
+      "say": "aayavyaya",
+      "mean": "Budget"
+     },
+     {
+      "k": "ನೀತಿ",
+      "w": "ನೀತಿ",
+      "say": "neeti",
+      "mean": "Policy"
+     },
+     {
+      "k": "ಬೆಳವಣಿಗೆ",
+      "w": "ಬೆಳವಣಿಗೆ",
+      "say": "belavanige",
+      "mean": "Growth"
+     },
+     {
+      "k": "ಬೇಡಿಕೆ",
+      "w": "ಬೇಡಿಕೆ",
+      "say": "bedike",
+      "mean": "Demand"
+     },
+     {
+      "k": "ಪೂರೈಕೆ",
+      "w": "ಪೂರೈಕೆ",
+      "say": "pooraike",
+      "mean": "Supply"
+     },
+     {
+      "k": "ನಿರ್ವಹಣೆ",
+      "w": "ನಿರ್ವಹಣೆ",
+      "say": "nirvahane",
+      "mean": "Management"
+     }
+    ],
+    [
+     {
+      "k": "ಅಭಿವೃದ್ಧಿ",
+      "w": "ಅಭಿವೃದ್ಧಿ",
+      "say": "abhivruddhi",
+      "mean": "Development"
+     },
+     {
+      "k": "ಸಂಶೋಧನೆ",
+      "w": "ಸಂಶೋಧನೆ",
+      "say": "samshodhane",
+      "mean": "Research"
+     },
+     {
+      "k": "ಜಾಹೀರಾತು",
+      "w": "ಜಾಹೀರಾತು",
+      "say": "jaaheeraatu",
+      "mean": "Advertisement"
+     },
+     {
+      "k": "ಉತ್ಪಾದನೆ",
+      "w": "ಉತ್ಪಾದನೆ",
+      "say": "utpaadane",
+      "mean": "Production"
+     },
+     {
+      "k": "ವಹಿವಾಟು",
+      "w": "ವಹಿವಾಟು",
+      "say": "vahivaatu",
+      "mean": "Trade"
+     },
+     {
+      "k": "ಬಂಡವಾಳ",
+      "w": "ಬಂಡವಾಳ",
+      "say": "bandavaala",
+      "mean": "Capital"
+     },
+     {
+      "k": "ಋಣ",
+      "w": "ಋಣ",
+      "say": "runa",
+      "mean": "Debt"
+     },
+     {
+      "k": "ಉದ್ಯೋಗ",
+      "w": "ಉದ್ಯೋಗ",
+      "say": "udyoga",
+      "mean": "Employment"
+     },
+     {
+      "k": "ವಿಮೆ",
+      "w": "ವಿಮೆ",
+      "say": "vime",
+      "mean": "Insurance"
+     },
+     {
+      "k": "ತಂತ್ರ",
+      "w": "ತಂತ್ರ",
+      "say": "tantra",
+      "mean": "Strategy"
+     }
+    ],
+    [
+     {
+      "k": "ಮಾತುಕತೆ",
+      "w": "ಮಾತುಕತೆ",
+      "say": "maatukate",
+      "mean": "Negotiation"
+     },
+     {
+      "k": "ದಕ್ಷತೆ",
+      "w": "ದಕ್ಷತೆ",
+      "say": "dakshate",
+      "mean": "Efficiency"
+     },
+     {
+      "k": "ಅಧಿಕಾರ",
+      "w": "ಅಧಿಕಾರ",
+      "say": "adhikaara",
+      "mean": "Authority"
+     },
+     {
+      "k": "ಸಮಿತಿ",
+      "w": "ಸಮಿತಿ",
+      "say": "samiti",
+      "mean": "Committee"
+     },
+     {
+      "k": "ಮೌಲ್ಯಮಾಪನ",
+      "w": "ಮೌಲ್ಯಮಾಪನ",
+      "say": "maulyamaapana",
+      "mean": "Evaluation"
+     },
+     {
+      "k": "ಸಾರಿಗೆ",
+      "w": "ಸಾರಿಗೆ",
+      "say": "saarige",
+      "mean": "Transport"
+     },
+     {
+      "k": "ಲೆಕ್ಕ",
+      "w": "ಲೆಕ್ಕ",
+      "say": "lekka",
+      "mean": "Accounts"
+     },
+     {
+      "k": "ಪ್ರಸ್ತಾವನೆ",
+      "w": "ಪ್ರಸ್ತಾವನೆ",
+      "say": "prastaavane",
+      "mean": "Proposal"
+     },
+     {
+      "k": "ಘೋಷಣೆ",
+      "w": "ಘೋಷಣೆ",
+      "say": "ghoshane",
+      "mean": "Announcement"
+     },
+     {
+      "k": "ಜಾಲ",
+      "w": "ಜಾಲ",
+      "say": "jaala",
+      "mean": "Network"
+     }
+    ],
+    [
+     {
+      "k": "ತಜ್ಞ",
+      "w": "ತಜ್ಞ",
+      "say": "tajna",
+      "mean": "Expert"
+     },
+     {
+      "k": "ಸವಾಲು",
+      "w": "ಸವಾಲು",
+      "say": "savaalu",
+      "mean": "Challenge"
+     },
+     {
+      "k": "ಪ್ರಗತಿ",
+      "w": "ಪ್ರಗತಿ",
+      "say": "pragati",
+      "mean": "Progress"
+     },
+     {
+      "k": "ಸಂಪನ್ಮೂಲ",
+      "w": "ಸಂಪನ್ಮೂಲ",
+      "say": "sampanmoola",
+      "mean": "Resource"
+     },
+     {
+      "k": "ಲಕ್ಷ್ಯ",
+      "w": "ಲಕ್ಷ್ಯ",
+      "say": "lakshya",
+      "mean": "Target"
+     },
+     {
+      "k": "ಉದ್ದೇಶ",
+      "w": "ಉದ್ದೇಶ",
+      "say": "uddesha",
+      "mean": "Purpose"
+     },
+     {
+      "k": "ಸೇವೆ",
+      "w": "ಸೇವೆ",
+      "say": "seve",
+      "mean": "Service"
+     },
+     {
+      "k": "ಭದ್ರತೆ",
+      "w": "ಭದ್ರತೆ",
+      "say": "bhadrate",
+      "mean": "Security"
+     },
+     {
+      "k": "ಮೌಲ್ಯ",
+      "w": "ಮೌಲ್ಯ",
+      "say": "maulya",
+      "mean": "Value"
+     },
+     {
+      "k": "ಹೇಳಿಕೆ",
+      "w": "ಹೇಳಿಕೆ",
+      "say": "helike",
+      "mean": "Statement"
+     }
+    ]
+   ],
+   "hard": [
+    [
+     {
+      "k": "ಪಾರದರ್ಶಕತೆ",
+      "w": "ಪಾರದರ್ಶಕತೆ",
+      "say": "paaradarshakate",
+      "mean": "Transparency"
+     },
+     {
+      "k": "ಹೊಣೆಗಾರಿಕೆ",
+      "w": "ಹೊಣೆಗಾರಿಕೆ",
+      "say": "honegaarike",
+      "mean": "Accountability"
+     },
+     {
+      "k": "ಸುಸ್ಥಿರತೆ",
+      "w": "ಸುಸ್ಥಿರತೆ",
+      "say": "susthirate",
+      "mean": "Sustainability"
+     },
+     {
+      "k": "ಹಣದುಬ್ಬರ",
+      "w": "ಹಣದುಬ್ಬರ",
+      "say": "hanadubbara",
+      "mean": "Inflation"
+     },
+     {
+      "k": "ನಾವೀನ್ಯತೆ",
+      "w": "ನಾವೀನ್ಯತೆ",
+      "say": "naaveenyate",
+      "mean": "Innovation"
+     },
+     {
+      "k": "ಭ್ರಷ್ಟಾಚಾರ",
+      "w": "ಭ್ರಷ್ಟಾಚಾರ",
+      "say": "bhrashtaachaara",
+      "mean": "Corruption"
+     },
+     {
+      "k": "ಮೂಲಸೌಕರ್ಯ",
+      "w": "ಮೂಲಸೌಕರ್ಯ",
+      "say": "moolasaukarya",
+      "mean": "Infrastructure"
+     },
+     {
+      "k": "ಶಾಸನ",
+      "w": "ಶಾಸನ",
+      "say": "shaasana",
+      "mean": "Legislation"
+     },
+     {
+      "k": "ಪರಿಹಾರಧನ",
+      "w": "ಪರಿಹಾರಧನ",
+      "say": "parihaaradhana",
+      "mean": "Compensation"
+     },
+     {
+      "k": "ವಿಲೀನ",
+      "w": "ವಿಲೀನ",
+      "say": "vileena",
+      "mean": "Merger"
+     }
+    ],
+    [
+     {
+      "k": "ದಿವಾಳಿತನ",
+      "w": "ದಿವಾಳಿತನ",
+      "say": "divaalitana",
+      "mean": "Bankruptcy"
+     },
+     {
+      "k": "ಆರ್ಥಿಕ ಹಿಂಜರಿತ",
+      "w": "ಆರ್ಥಿಕ ಹಿಂಜರಿತ",
+      "say": "aarthika hinjarita",
+      "mean": "Recession"
+     },
+     {
+      "k": "ಸಹಾಯಧನ",
+      "w": "ಸಹಾಯಧನ",
+      "say": "sahaayadhana",
+      "mean": "Subsidy"
+     },
+     {
+      "k": "ಲೆಕ್ಕಪರಿಶೋಧನೆ",
+      "w": "ಲೆಕ್ಕಪರಿಶೋಧನೆ",
+      "say": "lekkaparishodhane",
+      "mean": "Audit"
+     },
+     {
+      "k": "ವರಮಾನ",
+      "w": "ವರಮಾನ",
+      "say": "varamaana",
+      "mean": "Revenue"
+     },
+     {
+      "k": "ಆಸ್ತಿ",
+      "w": "ಆಸ್ತಿ",
+      "say": "aasti",
+      "mean": "Asset"
+     },
+     {
+      "k": "ಬಾಧ್ಯತೆ",
+      "w": "ಬಾಧ್ಯತೆ",
+      "say": "baadhyate",
+      "mean": "Obligation"
+     },
+     {
+      "k": "ಒಮ್ಮತ",
+      "w": "ಒಮ್ಮತ",
+      "say": "ommata",
+      "mean": "Consensus"
+     },
+     {
+      "k": "ರಾಜತಾಂತ್ರಿಕತೆ",
+      "w": "ರಾಜತಾಂತ್ರಿಕತೆ",
+      "say": "raajataantrikate",
+      "mean": "Diplomacy"
+     },
+     {
+      "k": "ಅಧಿಕಾರವ್ಯಾಪ್ತಿ",
+      "w": "ಅಧಿಕಾರವ್ಯಾಪ್ತಿ",
+      "say": "adhikaaravyaapti",
+      "mean": "Jurisdiction"
+     }
+    ],
+    [
+     {
+      "k": "ಉದ್ಯಮಿ",
+      "w": "ಉದ್ಯಮಿ",
+      "say": "udyami",
+      "mean": "Entrepreneur"
+     },
+     {
+      "k": "ಕಾರ್ಯಸಾಧ್ಯತೆ",
+      "w": "ಕಾರ್ಯಸಾಧ್ಯತೆ",
+      "say": "kaaryasaadhyate",
+      "mean": "Feasibility"
+     },
+     {
+      "k": "ನಿಯಂತ್ರಣ",
+      "w": "ನಿಯಂತ್ರಣ",
+      "say": "niyantrana",
+      "mean": "Regulation"
+     },
+     {
+      "k": "ಮಧ್ಯಸ್ಥಿಕೆ",
+      "w": "ಮಧ್ಯಸ್ಥಿಕೆ",
+      "say": "madhyasthike",
+      "mean": "Arbitration"
+     },
+     {
+      "k": "ಸವಕಳಿ",
+      "w": "ಸವಕಳಿ",
+      "say": "savakali",
+      "mean": "Depreciation"
+     },
+     {
+      "k": "ಖರೀದಿ",
+      "w": "ಖರೀದಿ",
+      "say": "khareedi",
+      "mean": "Procurement"
+     },
+     {
+      "k": "ಸಮೃದ್ಧಿ",
+      "w": "ಸಮೃದ್ಧಿ",
+      "say": "samruddhi",
+      "mean": "Prosperity"
+     },
+     {
+      "k": "ಶ್ರೇಣಿ",
+      "w": "ಶ್ರೇಣಿ",
+      "say": "shreni",
+      "mean": "Hierarchy"
+     },
+     {
+      "k": "ಪ್ರೋತ್ಸಾಹಧನ",
+      "w": "ಪ್ರೋತ್ಸಾಹಧನ",
+      "say": "protsaahadhana",
+      "mean": "Incentive"
+     },
+     {
+      "k": "ಸಮಗ್ರತೆ",
+      "w": "ಸಮಗ್ರತೆ",
+      "say": "samagrate",
+      "mean": "Integrity"
+     }
+    ],
+    [
+     {
+      "k": "ಜಾಗತೀಕರಣ",
+      "w": "ಜಾಗತೀಕರಣ",
+      "say": "jaagateekarana",
+      "mean": "Globalization"
+     },
+     {
+      "k": "ಖಾಸಗೀಕರಣ",
+      "w": "ಖಾಸಗೀಕರಣ",
+      "say": "khaasageekarana",
+      "mean": "Privatization"
+     },
+     {
+      "k": "ಏಕಸ್ವಾಮ್ಯ",
+      "w": "ಏಕಸ್ವಾಮ್ಯ",
+      "say": "ekaswaamya",
+      "mean": "Monopoly"
+     },
+     {
+      "k": "ಸಂವಿಧಾನ",
+      "w": "ಸಂವಿಧಾನ",
+      "say": "samvidhaana",
+      "mean": "Constitution"
+     },
+     {
+      "k": "ಜನಗಣತಿ",
+      "w": "ಜನಗಣತಿ",
+      "say": "janaganati",
+      "mean": "Census"
+     },
+     {
+      "k": "ಅಧಿಕಾರಶಾಹಿ",
+      "w": "ಅಧಿಕಾರಶಾಹಿ",
+      "say": "adhikaarashaahi",
+      "mean": "Bureaucracy"
+     },
+     {
+      "k": "ಕೊರತೆ",
+      "w": "ಕೊರತೆ",
+      "say": "korate",
+      "mean": "Deficit"
+     },
+     {
+      "k": "ಹಕ್ಕುಸ್ವಾಮ್ಯ",
+      "w": "ಹಕ್ಕುಸ್ವಾಮ್ಯ",
+      "say": "hakkuswaamya",
+      "mean": "Copyright"
+     },
+     {
+      "k": "ನಿಯೋಗ",
+      "w": "ನಿಯೋಗ",
+      "say": "niyoga",
+      "mean": "Delegation"
+     },
+     {
+      "k": "ಖ್ಯಾತಿ",
+      "w": "ಖ್ಯಾತಿ",
+      "say": "khyaati",
+      "mean": "Reputation"
+     }
+    ]
+   ]
+  }
+ },
+ "es": {
+  "kids": {
+   "easy": [
+    [
+     {
+      "k": "agua",
+      "w": "agua",
+      "mean": "Water"
+     },
+     {
+      "k": "leche",
+      "w": "leche",
+      "mean": "Milk"
+     },
+     {
+      "k": "perro",
+      "w": "perro",
+      "mean": "Dog"
+     },
+     {
+      "k": "gato",
+      "w": "gato",
+      "mean": "Cat"
+     },
+     {
+      "k": "libro",
+      "w": "libro",
+      "mean": "Book"
+     },
+     {
+      "k": "mano",
+      "w": "mano",
+      "mean": "Hand"
+     },
+     {
+      "k": "rojo",
+      "w": "rojo",
+      "mean": "Red"
+     },
+     {
+      "k": "uno",
+      "w": "uno",
+      "mean": "One"
+     },
+     {
+      "k": "madre",
+      "w": "madre",
+      "mean": "Mother"
+     },
+     {
+      "k": "arroz",
+      "w": "arroz",
+      "mean": "Rice"
+     }
+    ],
+    [
+     {
+      "k": "ojo",
+      "w": "ojo",
+      "mean": "Eye"
+     },
+     {
+      "k": "vaca",
+      "w": "vaca",
+      "mean": "Cow"
+     },
+     {
+      "k": "pájaro",
+      "w": "pájaro",
+      "mean": "Bird"
+     },
+     {
+      "k": "azul",
+      "w": "azul",
+      "mean": "Blue"
+     },
+     {
+      "k": "dos",
+      "w": "dos",
+      "mean": "Two"
+     },
+     {
+      "k": "padre",
+      "w": "padre",
+      "mean": "Father"
+     },
+     {
+      "k": "flor",
+      "w": "flor",
+      "mean": "Flower"
+     },
+     {
+      "k": "pelota",
+      "w": "pelota",
+      "mean": "Ball"
+     },
+     {
+      "k": "huevo",
+      "w": "huevo",
+      "mean": "Egg"
+     },
+     {
+      "k": "puerta",
+      "w": "puerta",
+      "mean": "Door"
+     }
+    ],
+    [
+     {
+      "k": "nariz",
+      "w": "nariz",
+      "mean": "Nose"
+     },
+     {
+      "k": "caballo",
+      "w": "caballo",
+      "mean": "Horse"
+     },
+     {
+      "k": "verde",
+      "w": "verde",
+      "mean": "Green"
+     },
+     {
+      "k": "tres",
+      "w": "tres",
+      "mean": "Three"
+     },
+     {
+      "k": "hermano",
+      "w": "hermano",
+      "mean": "Brother"
+     },
+     {
+      "k": "plátano",
+      "w": "plátano",
+      "mean": "Banana"
+     },
+     {
+      "k": "silla",
+      "w": "silla",
+      "mean": "Chair"
+     },
+     {
+      "k": "sal",
+      "w": "sal",
+      "mean": "Salt"
+     },
+     {
+      "k": "mono",
+      "w": "mono",
+      "mean": "Monkey"
+     },
+     {
+      "k": "escuela",
+      "w": "escuela",
+      "mean": "School"
+     }
+    ],
+    [
+     {
+      "k": "oreja",
+      "w": "oreja",
+      "mean": "Ear"
+     },
+     {
+      "k": "elefante",
+      "w": "elefante",
+      "mean": "Elephant"
+     },
+     {
+      "k": "amarillo",
+      "w": "amarillo",
+      "mean": "Yellow"
+     },
+     {
+      "k": "cuatro",
+      "w": "cuatro",
+      "mean": "Four"
+     },
+     {
+      "k": "hermana",
+      "w": "hermana",
+      "mean": "Sister"
+     },
+     {
+      "k": "mango",
+      "w": "mango",
+      "mean": "Mango"
+     },
+     {
+      "k": "mesa",
+      "w": "mesa",
+      "mean": "Table"
+     },
+     {
+      "k": "azúcar",
+      "w": "azúcar",
+      "mean": "Sugar"
+     },
+     {
+      "k": "amigo",
+      "w": "amigo",
+      "mean": "Friend"
+     },
+     {
+      "k": "autobús",
+      "w": "autobús",
+      "mean": "Bus"
+     }
+    ]
+   ],
+   "medium": [
+    [
+     {
+      "k": "cabeza",
+      "w": "cabeza",
+      "mean": "Head"
+     },
+     {
+      "k": "león",
+      "w": "león",
+      "mean": "Lion"
+     },
+     {
+      "k": "negro",
+      "w": "negro",
+      "mean": "Black"
+     },
+     {
+      "k": "cinco",
+      "w": "cinco",
+      "mean": "Five"
+     },
+     {
+      "k": "abuela",
+      "w": "abuela",
+      "mean": "Grandmother"
+     },
+     {
+      "k": "uvas",
+      "w": "uvas",
+      "mean": "Grapes"
+     },
+     {
+      "k": "cama",
+      "w": "cama",
+      "mean": "Bed"
+     },
+     {
+      "k": "maestro",
+      "w": "maestro",
+      "mean": "Teacher"
+     },
+     {
+      "k": "ropa",
+      "w": "ropa",
+      "mean": "Clothes"
+     },
+     {
+      "k": "camino",
+      "w": "camino",
+      "mean": "Road"
+     }
+    ],
+    [
+     {
+      "k": "boca",
+      "w": "boca",
+      "mean": "Mouth"
+     },
+     {
+      "k": "tigre",
+      "w": "tigre",
+      "mean": "Tiger"
+     },
+     {
+      "k": "blanco",
+      "w": "blanco",
+      "mean": "White"
+     },
+     {
+      "k": "seis",
+      "w": "seis",
+      "mean": "Six"
+     },
+     {
+      "k": "abuelo",
+      "w": "abuelo",
+      "mean": "Grandfather"
+     },
+     {
+      "k": "naranja",
+      "w": "naranja",
+      "mean": "Orange (fruit)"
+     },
+     {
+      "k": "ventana",
+      "w": "ventana",
+      "mean": "Window"
+     },
+     {
+      "k": "médico",
+      "w": "médico",
+      "mean": "Doctor"
+     },
+     {
+      "k": "bolígrafo",
+      "w": "bolígrafo",
+      "mean": "Pen"
+     },
+     {
+      "k": "pueblo",
+      "w": "pueblo",
+      "mean": "Village"
+     }
+    ],
+    [
+     {
+      "k": "pierna",
+      "w": "pierna",
+      "mean": "Leg"
+     },
+     {
+      "k": "serpiente",
+      "w": "serpiente",
+      "mean": "Snake"
+     },
+     {
+      "k": "rosa",
+      "w": "rosa",
+      "mean": "Pink"
+     },
+     {
+      "k": "siete",
+      "w": "siete",
+      "mean": "Seven"
+     },
+     {
+      "k": "bebé",
+      "w": "bebé",
+      "mean": "Baby"
+     },
+     {
+      "k": "coco",
+      "w": "coco",
+      "mean": "Coconut"
+     },
+     {
+      "k": "cocina",
+      "w": "cocina",
+      "mean": "Kitchen"
+     },
+     {
+      "k": "granjero",
+      "w": "granjero",
+      "mean": "Farmer"
+     },
+     {
+      "k": "bolsa",
+      "w": "bolsa",
+      "mean": "Bag"
+     },
+     {
+      "k": "tienda",
+      "w": "tienda",
+      "mean": "Shop"
+     }
+    ],
+    [
+     {
+      "k": "diente",
+      "w": "diente",
+      "mean": "Tooth"
+     },
+     {
+      "k": "conejo",
+      "w": "conejo",
+      "mean": "Rabbit"
+     },
+     {
+      "k": "ocho",
+      "w": "ocho",
+      "mean": "Eight"
+     },
+     {
+      "k": "niño",
+      "w": "niño",
+      "mean": "Boy"
+     },
+     {
+      "k": "niña",
+      "w": "niña",
+      "mean": "Girl"
+     },
+     {
+      "k": "cebolla",
+      "w": "cebolla",
+      "mean": "Onion"
+     },
+     {
+      "k": "jardín",
+      "w": "jardín",
+      "mean": "Garden"
+     },
+     {
+      "k": "canción",
+      "w": "canción",
+      "mean": "Song"
+     },
+     {
+      "k": "reloj",
+      "w": "reloj",
+      "mean": "Clock"
+     },
+     {
+      "k": "cielo",
+      "w": "cielo",
+      "mean": "Sky"
+     }
+    ]
+   ],
+   "hard": [
+    [
+     {
+      "k": "comer",
+      "w": "comer",
+      "mean": "To eat"
+     },
+     {
+      "k": "beber",
+      "w": "beber",
+      "mean": "To drink"
+     },
+     {
+      "k": "dormir",
+      "w": "dormir",
+      "mean": "To sleep"
+     },
+     {
+      "k": "grande",
+      "w": "grande",
+      "mean": "Big"
+     },
+     {
+      "k": "pequeño",
+      "w": "pequeño",
+      "mean": "Small"
+     },
+     {
+      "k": "caliente",
+      "w": "caliente",
+      "mean": "Hot"
+     },
+     {
+      "k": "frío",
+      "w": "frío",
+      "mean": "Cold"
+     },
+     {
+      "k": "caminar",
+      "w": "caminar",
+      "mean": "To walk"
+     },
+     {
+      "k": "feliz",
+      "w": "feliz",
+      "mean": "Happy"
+     },
+     {
+      "k": "leer",
+      "w": "leer",
+      "mean": "To read"
+     }
+    ],
+    [
+     {
+      "k": "escribir",
+      "w": "escribir",
+      "mean": "To write"
+     },
+     {
+      "k": "cantar",
+      "w": "cantar",
+      "mean": "To sing"
+     },
+     {
+      "k": "ver",
+      "w": "ver",
+      "mean": "To see"
+     },
+     {
+      "k": "venir",
+      "w": "venir",
+      "mean": "To come"
+     },
+     {
+      "k": "ir",
+      "w": "ir",
+      "mean": "To go"
+     },
+     {
+      "k": "bueno",
+      "w": "bueno",
+      "mean": "Good"
+     },
+     {
+      "k": "nuevo",
+      "w": "nuevo",
+      "mean": "New"
+     },
+     {
+      "k": "viejo",
+      "w": "viejo",
+      "mean": "Old"
+     },
+     {
+      "k": "rápido",
+      "w": "rápido",
+      "mean": "Fast"
+     },
+     {
+      "k": "alto",
+      "w": "alto",
+      "mean": "Tall"
+     }
+    ],
+    [
+     {
+      "k": "jugar",
+      "w": "jugar",
+      "mean": "To play"
+     },
+     {
+      "k": "reír",
+      "w": "reír",
+      "mean": "To laugh"
+     },
+     {
+      "k": "llorar",
+      "w": "llorar",
+      "mean": "To cry"
+     },
+     {
+      "k": "dar",
+      "w": "dar",
+      "mean": "To give"
+     },
+     {
+      "k": "sentarse",
+      "w": "sentarse",
+      "mean": "To sit"
+     },
+     {
+      "k": "dulce",
+      "w": "dulce",
+      "mean": "Sweet"
+     },
+     {
+      "k": "limpio",
+      "w": "limpio",
+      "mean": "Clean"
+     },
+     {
+      "k": "hermoso",
+      "w": "hermoso",
+      "mean": "Beautiful"
+     },
+     {
+      "k": "fuerte",
+      "w": "fuerte",
+      "mean": "Strong"
+     },
+     {
+      "k": "hambre",
+      "w": "hambre",
+      "mean": "Hunger"
+     }
+    ],
+    [
+     {
+      "k": "saltar",
+      "w": "saltar",
+      "mean": "To jump"
+     },
+     {
+      "k": "abrir",
+      "w": "abrir",
+      "mean": "To open"
+     },
+     {
+      "k": "cerrar",
+      "w": "cerrar",
+      "mean": "To close"
+     },
+     {
+      "k": "comprar",
+      "w": "comprar",
+      "mean": "To buy"
+     },
+     {
+      "k": "saber",
+      "w": "saber",
+      "mean": "To know"
+     },
+     {
+      "k": "lento",
+      "w": "lento",
+      "mean": "Slow"
+     },
+     {
+      "k": "oscuridad",
+      "w": "oscuridad",
+      "mean": "Darkness"
+     },
+     {
+      "k": "luz",
+      "w": "luz",
+      "mean": "Light"
+     },
+     {
+      "k": "pesado",
+      "w": "pesado",
+      "mean": "Heavy"
+     },
+     {
+      "k": "valiente",
+      "w": "valiente",
+      "mean": "Brave"
+     }
+    ]
+   ]
+  },
+  "teens": {
+   "easy": [
+    [
+     {
+      "k": "amistad",
+      "w": "amistad",
+      "mean": "Friendship"
+     },
+     {
+      "k": "examen",
+      "w": "examen",
+      "mean": "Exam"
+     },
+     {
+      "k": "pregunta",
+      "w": "pregunta",
+      "mean": "Question"
+     },
+     {
+      "k": "respuesta",
+      "w": "respuesta",
+      "mean": "Answer"
+     },
+     {
+      "k": "biblioteca",
+      "w": "biblioteca",
+      "mean": "Library"
+     },
+     {
+      "k": "ciencia",
+      "w": "ciencia",
+      "mean": "Science"
+     },
+     {
+      "k": "juego",
+      "w": "juego",
+      "mean": "Game"
+     },
+     {
+      "k": "dinero",
+      "w": "dinero",
+      "mean": "Money"
+     },
+     {
+      "k": "tiempo",
+      "w": "tiempo",
+      "mean": "Time"
+     },
+     {
+      "k": "país",
+      "w": "país",
+      "mean": "Country"
+     }
+    ],
+    [
+     {
+      "k": "idioma",
+      "w": "idioma",
+      "mean": "Language"
+     },
+     {
+      "k": "historia",
+      "w": "historia",
+      "mean": "History"
+     },
+     {
+      "k": "matemáticas",
+      "w": "matemáticas",
+      "mean": "Mathematics"
+     },
+     {
+      "k": "vacaciones",
+      "w": "vacaciones",
+      "mean": "Holiday"
+     },
+     {
+      "k": "música",
+      "w": "música",
+      "mean": "Music"
+     },
+     {
+      "k": "ciudad",
+      "w": "ciudad",
+      "mean": "City"
+     },
+     {
+      "k": "salud",
+      "w": "salud",
+      "mean": "Health"
+     },
+     {
+      "k": "sueño",
+      "w": "sueño",
+      "mean": "Dream"
+     },
+     {
+      "k": "cuento",
+      "w": "cuento",
+      "mean": "Story"
+     },
+     {
+      "k": "color",
+      "w": "color",
+      "mean": "Colour"
+     }
+    ],
+    [
+     {
+      "k": "conocimiento",
+      "w": "conocimiento",
+      "mean": "Knowledge"
+     },
+     {
+      "k": "clase",
+      "w": "clase",
+      "mean": "Class"
+     },
+     {
+      "k": "tarea",
+      "w": "tarea",
+      "mean": "Homework"
+     },
+     {
+      "k": "deporte",
+      "w": "deporte",
+      "mean": "Sport"
+     },
+     {
+      "k": "valor",
+      "w": "valor",
+      "mean": "Courage"
+     },
+     {
+      "k": "verdad",
+      "w": "verdad",
+      "mean": "Truth"
+     },
+     {
+      "k": "fiesta",
+      "w": "fiesta",
+      "mean": "Festival"
+     },
+     {
+      "k": "clima",
+      "w": "clima",
+      "mean": "Weather"
+     },
+     {
+      "k": "mercado",
+      "w": "mercado",
+      "mean": "Market"
+     },
+     {
+      "k": "periódico",
+      "w": "periódico",
+      "mean": "Newspaper"
+     }
+    ],
+    [
+     {
+      "k": "práctica",
+      "w": "práctica",
+      "mean": "Practice"
+     },
+     {
+      "k": "imagen",
+      "w": "imagen",
+      "mean": "Picture"
+     },
+     {
+      "k": "ayuda",
+      "w": "ayuda",
+      "mean": "Help"
+     },
+     {
+      "k": "miedo",
+      "w": "miedo",
+      "mean": "Fear"
+     },
+     {
+      "k": "enojo",
+      "w": "enojo",
+      "mean": "Anger"
+     },
+     {
+      "k": "viaje",
+      "w": "viaje",
+      "mean": "Journey"
+     },
+     {
+      "k": "animal",
+      "w": "animal",
+      "mean": "Animal"
+     },
+     {
+      "k": "tierra",
+      "w": "tierra",
+      "mean": "Earth"
+     },
+     {
+      "k": "río",
+      "w": "río",
+      "mean": "River"
+     },
+     {
+      "k": "palabra",
+      "w": "palabra",
+      "mean": "Word"
+     }
+    ]
+   ],
+   "medium": [
+    [
+     {
+      "k": "éxito",
+      "w": "éxito",
+      "mean": "Success"
+     },
+     {
+      "k": "fracaso",
+      "w": "fracaso",
+      "mean": "Failure"
+     },
+     {
+      "k": "esfuerzo",
+      "w": "esfuerzo",
+      "mean": "Effort"
+     },
+     {
+      "k": "meta",
+      "w": "meta",
+      "mean": "Goal"
+     },
+     {
+      "k": "respeto",
+      "w": "respeto",
+      "mean": "Respect"
+     },
+     {
+      "k": "libertad",
+      "w": "libertad",
+      "mean": "Freedom"
+     },
+     {
+      "k": "opinión",
+      "w": "opinión",
+      "mean": "Opinion"
+     },
+     {
+      "k": "medio ambiente",
+      "w": "medio ambiente",
+      "mean": "Environment"
+     },
+     {
+      "k": "experiencia",
+      "w": "experiencia",
+      "mean": "Experience"
+     },
+     {
+      "k": "paciencia",
+      "w": "paciencia",
+      "mean": "Patience"
+     }
+    ],
+    [
+     {
+      "k": "idea",
+      "w": "idea",
+      "mean": "Idea"
+     },
+     {
+      "k": "problema",
+      "w": "problema",
+      "mean": "Problem"
+     },
+     {
+      "k": "solución",
+      "w": "solución",
+      "mean": "Solution"
+     },
+     {
+      "k": "recuerdo",
+      "w": "recuerdo",
+      "mean": "Memory"
+     },
+     {
+      "k": "deber",
+      "w": "deber",
+      "mean": "Duty"
+     },
+     {
+      "k": "confianza",
+      "w": "confianza",
+      "mean": "Trust"
+     },
+     {
+      "k": "victoria",
+      "w": "victoria",
+      "mean": "Victory"
+     },
+     {
+      "k": "cambio",
+      "w": "cambio",
+      "mean": "Change"
+     },
+     {
+      "k": "sociedad",
+      "w": "sociedad",
+      "mean": "Society"
+     },
+     {
+      "k": "naturaleza",
+      "w": "naturaleza",
+      "mean": "Nature"
+     }
+    ],
+    [
+     {
+      "k": "disciplina",
+      "w": "disciplina",
+      "mean": "Discipline"
+     },
+     {
+      "k": "bondad",
+      "w": "bondad",
+      "mean": "Kindness"
+     },
+     {
+      "k": "consejo",
+      "w": "consejo",
+      "mean": "Advice"
+     },
+     {
+      "k": "razón",
+      "w": "razón",
+      "mean": "Reason"
+     },
+     {
+      "k": "resultado",
+      "w": "resultado",
+      "mean": "Result"
+     },
+     {
+      "k": "peligro",
+      "w": "peligro",
+      "mean": "Danger"
+     },
+     {
+      "k": "paz",
+      "w": "paz",
+      "mean": "Peace"
+     },
+     {
+      "k": "esperanza",
+      "w": "esperanza",
+      "mean": "Hope"
+     },
+     {
+      "k": "elección",
+      "w": "elección",
+      "mean": "Choice"
+     },
+     {
+      "k": "talento",
+      "w": "talento",
+      "mean": "Talent"
+     }
+    ],
+    [
+     {
+      "k": "curiosidad",
+      "w": "curiosidad",
+      "mean": "Curiosity"
+     },
+     {
+      "k": "honestidad",
+      "w": "honestidad",
+      "mean": "Honesty"
+     },
+     {
+      "k": "error",
+      "w": "error",
+      "mean": "Mistake"
+     },
+     {
+      "k": "invento",
+      "w": "invento",
+      "mean": "Invention"
+     },
+     {
+      "k": "orgullo",
+      "w": "orgullo",
+      "mean": "Pride"
+     },
+     {
+      "k": "sorpresa",
+      "w": "sorpresa",
+      "mean": "Surprise"
+     },
+     {
+      "k": "competencia",
+      "w": "competencia",
+      "mean": "Competition"
+     },
+     {
+      "k": "planeta",
+      "w": "planeta",
+      "mean": "Planet"
+     },
+     {
+      "k": "energía",
+      "w": "energía",
+      "mean": "Energy"
+     },
+     {
+      "k": "regla",
+      "w": "regla",
+      "mean": "Rule"
+     }
+    ]
+   ],
+   "hard": [
+    [
+     {
+      "k": "imaginación",
+      "w": "imaginación",
+      "mean": "Imagination"
+     },
+     {
+      "k": "responsabilidad",
+      "w": "responsabilidad",
+      "mean": "Responsibility"
+     },
+     {
+      "k": "autoestima",
+      "w": "autoestima",
+      "mean": "Self-confidence"
+     },
+     {
+      "k": "igualdad",
+      "w": "igualdad",
+      "mean": "Equality"
+     },
+     {
+      "k": "tradición",
+      "w": "tradición",
+      "mean": "Tradition"
+     },
+     {
+      "k": "contaminación",
+      "w": "contaminación",
+      "mean": "Pollution"
+     },
+     {
+      "k": "cultura",
+      "w": "cultura",
+      "mean": "Culture"
+     },
+     {
+      "k": "gratitud",
+      "w": "gratitud",
+      "mean": "Gratitude"
+     },
+     {
+      "k": "población",
+      "w": "población",
+      "mean": "Population"
+     },
+     {
+      "k": "justicia",
+      "w": "justicia",
+      "mean": "Justice"
+     }
+    ],
+    [
+     {
+      "k": "determinación",
+      "w": "determinación",
+      "mean": "Determination"
+     },
+     {
+      "k": "inspiración",
+      "w": "inspiración",
+      "mean": "Inspiration"
+     },
+     {
+      "k": "independencia",
+      "w": "independencia",
+      "mean": "Self-reliance"
+     },
+     {
+      "k": "sabiduría",
+      "w": "sabiduría",
+      "mean": "Wisdom"
+     },
+     {
+      "k": "sacrificio",
+      "w": "sacrificio",
+      "mean": "Sacrifice"
+     },
+     {
+      "k": "prueba",
+      "w": "prueba",
+      "mean": "Evidence"
+     },
+     {
+      "k": "universo",
+      "w": "universo",
+      "mean": "Universe"
+     },
+     {
+      "k": "revolución",
+      "w": "revolución",
+      "mean": "Revolution"
+     },
+     {
+      "k": "literatura",
+      "w": "literatura",
+      "mean": "Literature"
+     },
+     {
+      "k": "ambición",
+      "w": "ambición",
+      "mean": "Ambition"
+     }
+    ],
+    [
+     {
+      "k": "oportunidad",
+      "w": "oportunidad",
+      "mean": "Opportunity"
+     },
+     {
+      "k": "logro",
+      "w": "logro",
+      "mean": "Achievement"
+     },
+     {
+      "k": "atención",
+      "w": "atención",
+      "mean": "Attention"
+     },
+     {
+      "k": "información",
+      "w": "información",
+      "mean": "Information"
+     },
+     {
+      "k": "tecnología",
+      "w": "tecnología",
+      "mean": "Technology"
+     },
+     {
+      "k": "filosofía",
+      "w": "filosofía",
+      "mean": "Philosophy"
+     },
+     {
+      "k": "agricultura",
+      "w": "agricultura",
+      "mean": "Agriculture"
+     },
+     {
+      "k": "celebración",
+      "w": "celebración",
+      "mean": "Celebration"
+     },
+     {
+      "k": "comportamiento",
+      "w": "comportamiento",
+      "mean": "Behaviour"
+     },
+     {
+      "k": "unidad",
+      "w": "unidad",
+      "mean": "Unity"
+     }
+    ],
+    [
+     {
+      "k": "emoción",
+      "w": "emoción",
+      "mean": "Emotion"
+     },
+     {
+      "k": "creatividad",
+      "w": "creatividad",
+      "mean": "Creativity"
+     },
+     {
+      "k": "soledad",
+      "w": "soledad",
+      "mean": "Loneliness"
+     },
+     {
+      "k": "generosidad",
+      "w": "generosidad",
+      "mean": "Generosity"
+     },
+     {
+      "k": "experimento",
+      "w": "experimento",
+      "mean": "Experiment"
+     },
+     {
+      "k": "antepasado",
+      "w": "antepasado",
+      "mean": "Ancestor"
+     },
+     {
+      "k": "destino",
+      "w": "destino",
+      "mean": "Destiny"
+     },
+     {
+      "k": "humildad",
+      "w": "humildad",
+      "mean": "Humility"
+     },
+     {
+      "k": "electricidad",
+      "w": "electricidad",
+      "mean": "Electricity"
+     },
+     {
+      "k": "autobiografía",
+      "w": "autobiografía",
+      "mean": "Autobiography"
+     }
+    ]
+   ]
+  },
+  "pros": {
+   "easy": [
+    [
+     {
+      "k": "oficina",
+      "w": "oficina",
+      "mean": "Office"
+     },
+     {
+      "k": "salario",
+      "w": "salario",
+      "mean": "Salary"
+     },
+     {
+      "k": "reunión",
+      "w": "reunión",
+      "mean": "Meeting"
+     },
+     {
+      "k": "cliente",
+      "w": "cliente",
+      "mean": "Customer"
+     },
+     {
+      "k": "empresa",
+      "w": "empresa",
+      "mean": "Company"
+     },
+     {
+      "k": "trabajo",
+      "w": "trabajo",
+      "mean": "Work"
+     },
+     {
+      "k": "banco",
+      "w": "banco",
+      "mean": "Bank"
+     },
+     {
+      "k": "precio",
+      "w": "precio",
+      "mean": "Price"
+     },
+     {
+      "k": "dueño",
+      "w": "dueño",
+      "mean": "Owner"
+     },
+     {
+      "k": "carta",
+      "w": "carta",
+      "mean": "Letter"
+     }
+    ],
+    [
+     {
+      "k": "negocio",
+      "w": "negocio",
+      "mean": "Business"
+     },
+     {
+      "k": "ganancia",
+      "w": "ganancia",
+      "mean": "Profit"
+     },
+     {
+      "k": "pérdida",
+      "w": "pérdida",
+      "mean": "Loss"
+     },
+     {
+      "k": "impuesto",
+      "w": "impuesto",
+      "mean": "Tax"
+     },
+     {
+      "k": "préstamo",
+      "w": "préstamo",
+      "mean": "Loan"
+     },
+     {
+      "k": "empleado",
+      "w": "empleado",
+      "mean": "Employee"
+     },
+     {
+      "k": "contrato",
+      "w": "contrato",
+      "mean": "Contract"
+     },
+     {
+      "k": "recibo",
+      "w": "recibo",
+      "mean": "Receipt"
+     },
+     {
+      "k": "firma",
+      "w": "firma",
+      "mean": "Signature"
+     },
+     {
+      "k": "departamento",
+      "w": "departamento",
+      "mean": "Department"
+     }
+    ],
+    [
+     {
+      "k": "plan",
+      "w": "plan",
+      "mean": "Plan"
+     },
+     {
+      "k": "informe",
+      "w": "informe",
+      "mean": "Report"
+     },
+     {
+      "k": "formación",
+      "w": "formación",
+      "mean": "Training"
+     },
+     {
+      "k": "equipo",
+      "w": "equipo",
+      "mean": "Team"
+     },
+     {
+      "k": "líder",
+      "w": "líder",
+      "mean": "Leader"
+     },
+     {
+      "k": "entrevista",
+      "w": "entrevista",
+      "mean": "Interview"
+     },
+     {
+      "k": "dirección",
+      "w": "dirección",
+      "mean": "Address"
+     },
+     {
+      "k": "descuento",
+      "w": "descuento",
+      "mean": "Discount"
+     },
+     {
+      "k": "ahorros",
+      "w": "ahorros",
+      "mean": "Savings"
+     },
+     {
+      "k": "alquiler",
+      "w": "alquiler",
+      "mean": "Rent"
+     }
+    ],
+    [
+     {
+      "k": "fecha límite",
+      "w": "fecha límite",
+      "mean": "Deadline"
+     },
+     {
+      "k": "gasto",
+      "w": "gasto",
+      "mean": "Expense"
+     },
+     {
+      "k": "ingreso",
+      "w": "ingreso",
+      "mean": "Income"
+     },
+     {
+      "k": "fábrica",
+      "w": "fábrica",
+      "mean": "Factory"
+     },
+     {
+      "k": "producto",
+      "w": "producto",
+      "mean": "Product"
+     },
+     {
+      "k": "socio",
+      "w": "socio",
+      "mean": "Partner"
+     },
+     {
+      "k": "calidad",
+      "w": "calidad",
+      "mean": "Quality"
+     },
+     {
+      "k": "ascenso",
+      "w": "ascenso",
+      "mean": "Promotion"
+     },
+     {
+      "k": "permiso",
+      "w": "permiso",
+      "mean": "Permission"
+     },
+     {
+      "k": "aviso",
+      "w": "aviso",
+      "mean": "Notice"
+     }
+    ]
+   ],
+   "medium": [
+    [
+     {
+      "k": "acuerdo",
+      "w": "acuerdo",
+      "mean": "Agreement"
+     },
+     {
+      "k": "inversión",
+      "w": "inversión",
+      "mean": "Investment"
+     },
+     {
+      "k": "economía",
+      "w": "economía",
+      "mean": "Economy"
+     },
+     {
+      "k": "industria",
+      "w": "industria",
+      "mean": "Industry"
+     },
+     {
+      "k": "presupuesto",
+      "w": "presupuesto",
+      "mean": "Budget"
+     },
+     {
+      "k": "política",
+      "w": "política",
+      "mean": "Policy"
+     },
+     {
+      "k": "crecimiento",
+      "w": "crecimiento",
+      "mean": "Growth"
+     },
+     {
+      "k": "demanda",
+      "w": "demanda",
+      "mean": "Demand"
+     },
+     {
+      "k": "suministro",
+      "w": "suministro",
+      "mean": "Supply"
+     },
+     {
+      "k": "gestión",
+      "w": "gestión",
+      "mean": "Management"
+     }
+    ],
+    [
+     {
+      "k": "desarrollo",
+      "w": "desarrollo",
+      "mean": "Development"
+     },
+     {
+      "k": "investigación",
+      "w": "investigación",
+      "mean": "Research"
+     },
+     {
+      "k": "anuncio",
+      "w": "anuncio",
+      "mean": "Advertisement"
+     },
+     {
+      "k": "producción",
+      "w": "producción",
+      "mean": "Production"
+     },
+     {
+      "k": "comercio",
+      "w": "comercio",
+      "mean": "Trade"
+     },
+     {
+      "k": "capital",
+      "w": "capital",
+      "mean": "Capital"
+     },
+     {
+      "k": "deuda",
+      "w": "deuda",
+      "mean": "Debt"
+     },
+     {
+      "k": "empleo",
+      "w": "empleo",
+      "mean": "Employment"
+     },
+     {
+      "k": "seguro",
+      "w": "seguro",
+      "mean": "Insurance"
+     },
+     {
+      "k": "estrategia",
+      "w": "estrategia",
+      "mean": "Strategy"
+     }
+    ],
+    [
+     {
+      "k": "negociación",
+      "w": "negociación",
+      "mean": "Negotiation"
+     },
+     {
+      "k": "eficiencia",
+      "w": "eficiencia",
+      "mean": "Efficiency"
+     },
+     {
+      "k": "autoridad",
+      "w": "autoridad",
+      "mean": "Authority"
+     },
+     {
+      "k": "comité",
+      "w": "comité",
+      "mean": "Committee"
+     },
+     {
+      "k": "evaluación",
+      "w": "evaluación",
+      "mean": "Evaluation"
+     },
+     {
+      "k": "transporte",
+      "w": "transporte",
+      "mean": "Transport"
+     },
+     {
+      "k": "cuentas",
+      "w": "cuentas",
+      "mean": "Accounts"
+     },
+     {
+      "k": "propuesta",
+      "w": "propuesta",
+      "mean": "Proposal"
+     },
+     {
+      "k": "comunicado",
+      "w": "comunicado",
+      "mean": "Announcement"
+     },
+     {
+      "k": "red",
+      "w": "red",
+      "mean": "Network"
+     }
+    ],
+    [
+     {
+      "k": "experto",
+      "w": "experto",
+      "mean": "Expert"
+     },
+     {
+      "k": "desafío",
+      "w": "desafío",
+      "mean": "Challenge"
+     },
+     {
+      "k": "progreso",
+      "w": "progreso",
+      "mean": "Progress"
+     },
+     {
+      "k": "recurso",
+      "w": "recurso",
+      "mean": "Resource"
+     },
+     {
+      "k": "objetivo",
+      "w": "objetivo",
+      "mean": "Target"
+     },
+     {
+      "k": "propósito",
+      "w": "propósito",
+      "mean": "Purpose"
+     },
+     {
+      "k": "servicio",
+      "w": "servicio",
+      "mean": "Service"
+     },
+     {
+      "k": "seguridad",
+      "w": "seguridad",
+      "mean": "Security"
+     },
+     {
+      "k": "valor",
+      "w": "valor",
+      "mean": "Value"
+     },
+     {
+      "k": "declaración",
+      "w": "declaración",
+      "mean": "Statement"
+     }
+    ]
+   ],
+   "hard": [
+    [
+     {
+      "k": "transparencia",
+      "w": "transparencia",
+      "mean": "Transparency"
+     },
+     {
+      "k": "rendición de cuentas",
+      "w": "rendición de cuentas",
+      "mean": "Accountability"
+     },
+     {
+      "k": "sostenibilidad",
+      "w": "sostenibilidad",
+      "mean": "Sustainability"
+     },
+     {
+      "k": "inflación",
+      "w": "inflación",
+      "mean": "Inflation"
+     },
+     {
+      "k": "innovación",
+      "w": "innovación",
+      "mean": "Innovation"
+     },
+     {
+      "k": "corrupción",
+      "w": "corrupción",
+      "mean": "Corruption"
+     },
+     {
+      "k": "infraestructura",
+      "w": "infraestructura",
+      "mean": "Infrastructure"
+     },
+     {
+      "k": "legislación",
+      "w": "legislación",
+      "mean": "Legislation"
+     },
+     {
+      "k": "compensación",
+      "w": "compensación",
+      "mean": "Compensation"
+     },
+     {
+      "k": "fusión",
+      "w": "fusión",
+      "mean": "Merger"
+     }
+    ],
+    [
+     {
+      "k": "bancarrota",
+      "w": "bancarrota",
+      "mean": "Bankruptcy"
+     },
+     {
+      "k": "recesión",
+      "w": "recesión",
+      "mean": "Recession"
+     },
+     {
+      "k": "subsidio",
+      "w": "subsidio",
+      "mean": "Subsidy"
+     },
+     {
+      "k": "auditoría",
+      "w": "auditoría",
+      "mean": "Audit"
+     },
+     {
+      "k": "ingresos",
+      "w": "ingresos",
+      "mean": "Revenue"
+     },
+     {
+      "k": "activo",
+      "w": "activo",
+      "mean": "Asset"
+     },
+     {
+      "k": "obligación",
+      "w": "obligación",
+      "mean": "Obligation"
+     },
+     {
+      "k": "consenso",
+      "w": "consenso",
+      "mean": "Consensus"
+     },
+     {
+      "k": "diplomacia",
+      "w": "diplomacia",
+      "mean": "Diplomacy"
+     },
+     {
+      "k": "jurisdicción",
+      "w": "jurisdicción",
+      "mean": "Jurisdiction"
+     }
+    ],
+    [
+     {
+      "k": "emprendedor",
+      "w": "emprendedor",
+      "mean": "Entrepreneur"
+     },
+     {
+      "k": "viabilidad",
+      "w": "viabilidad",
+      "mean": "Feasibility"
+     },
+     {
+      "k": "regulación",
+      "w": "regulación",
+      "mean": "Regulation"
+     },
+     {
+      "k": "arbitraje",
+      "w": "arbitraje",
+      "mean": "Arbitration"
+     },
+     {
+      "k": "depreciación",
+      "w": "depreciación",
+      "mean": "Depreciation"
+     },
+     {
+      "k": "adquisición",
+      "w": "adquisición",
+      "mean": "Procurement"
+     },
+     {
+      "k": "prosperidad",
+      "w": "prosperidad",
+      "mean": "Prosperity"
+     },
+     {
+      "k": "jerarquía",
+      "w": "jerarquía",
+      "mean": "Hierarchy"
+     },
+     {
+      "k": "incentivo",
+      "w": "incentivo",
+      "mean": "Incentive"
+     },
+     {
+      "k": "integridad",
+      "w": "integridad",
+      "mean": "Integrity"
+     }
+    ],
+    [
+     {
+      "k": "globalización",
+      "w": "globalización",
+      "mean": "Globalization"
+     },
+     {
+      "k": "privatización",
+      "w": "privatización",
+      "mean": "Privatization"
+     },
+     {
+      "k": "monopolio",
+      "w": "monopolio",
+      "mean": "Monopoly"
+     },
+     {
+      "k": "constitución",
+      "w": "constitución",
+      "mean": "Constitution"
+     },
+     {
+      "k": "censo",
+      "w": "censo",
+      "mean": "Census"
+     },
+     {
+      "k": "burocracia",
+      "w": "burocracia",
+      "mean": "Bureaucracy"
+     },
+     {
+      "k": "déficit",
+      "w": "déficit",
+      "mean": "Deficit"
+     },
+     {
+      "k": "derechos de autor",
+      "w": "derechos de autor",
+      "mean": "Copyright"
+     },
+     {
+      "k": "delegación",
+      "w": "delegación",
+      "mean": "Delegation"
+     },
+     {
+      "k": "reputación",
+      "w": "reputación",
+      "mean": "Reputation"
+     }
+    ]
+   ]
+  }
+ }
+}
