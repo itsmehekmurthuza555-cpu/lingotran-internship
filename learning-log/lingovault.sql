@@ -2,7 +2,6 @@
 DROP TABLE IF EXISTS attempts;
 DROP TABLE IF EXISTS learners;
 DROP TABLE IF EXISTS words;
-create tab
 
 CREATE TABLE words (
     word_id     INTEGER PRIMARY KEY,
@@ -56,23 +55,23 @@ INSERT INTO attempts (attempt_id, learner_id, word_id, is_correct) VALUES
     (10, 2, 3, 0);   -- Fathima, Ineffable, wrong
 
 
- 3. THE FIVE REQUIRED QUERIES
+-- 3. THE FIVE REQUIRED QUERIES
 
-
+-- QUERY 1: Attempts per learner (JOIN + COUNT + GROUP BY)
 SELECT l.name,
        COUNT(a.attempt_id) AS total_attempts
 FROM learners AS l
 JOIN attempts AS a ON a.learner_id = l.learner_id
 GROUP BY l.learner_id, l.name;
 
-
+-- QUERY 2: Correct answers per learner (SUM adds up the 1s)
 SELECT l.name,
        SUM(a.is_correct) AS correct_answers
 FROM learners AS l
 JOIN attempts AS a ON a.learner_id = l.learner_id
 GROUP BY l.learner_id, l.name;
 
-
+-- QUERY 3: Hardest word = the word with the most wrong answers
 SELECT w.word,
        COUNT(*) AS wrong_answers
 FROM words AS w
@@ -83,7 +82,7 @@ ORDER BY wrong_answers DESC
 LIMIT 1;
 
 
-
+-- QUERY 4: Learners with no attempts (LEFT JOIN + IS NULL)
 SELECT l.name
 FROM learners AS l
 LEFT JOIN attempts AS a ON a.learner_id = l.learner_id
