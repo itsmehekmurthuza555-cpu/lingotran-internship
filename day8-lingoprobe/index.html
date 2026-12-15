@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lingoprobe – Kannada Vocab MCQ</title>
+<meta name="claude:search" content="A 10-question multiple-choice vocabulary quiz where learners pick the Kannada word for an English word. Learners choose one option per question, move with Previous and Next, submit once, and see a score with a review of right and wrong answers. Plain white card layout with purple buttons. Also called an MCQ activity or language quiz.">
+<style>@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}</style>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f4f7;
+    color: #1d1d24;
+    line-height: 1.5;
+  }
+  .card {
+    max-width: 560px;
+    margin: 32px auto;
+    background: #ffffff;
+    border: 1px solid #dcdce4;
+    border-radius: 12px;
+    padding: 24px;
+  }
+  h1 { font-size: 22px; margin: 0 0 8px; }
+  h2 { font-size: 19px; margin: 8px 0 16px; }
+  .muted { color: #5a5a66; font-size: 15px; }
+  .progress-text { font-size: 14px; color: #5a5a66; }
+  .bar { height: 8px; background: #e7e7ee; border-radius: 4px; margin: 8px 0 16px; }
+  .bar-fill { height: 8px; background: #4b47c9; border-radius: 4px; width: 0; }
+  .option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 52px;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    border: 1px solid #cfcfd9;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 17px;
+  }
+  .option:hover { background: #f1f1fb; }
+  .option input { width: 20px; height: 20px; flex-shrink: 0; }
+  .option.selected { border-color: #4b47c9; background: #ecebfd; }
+  .option .roman { color: #5a5a66; font-size: 14px; }
+  .buttons { display: flex; justify-content: space-between; gap: 12px; margin-top: 16px; }
+  button {
+    font-size: 16px;
+    padding: 12px 20px;
+    min-height: 46px;
+    border-radius: 8px;
+    border: 1px solid #4b47c9;
+    background: #4b47c9;
+    color: #ffffff;
+    cursor: pointer;
+  }
+  button.secondary { background: #ffffff; color: #4b47c9; }
+  button:disabled { opacity: 0.5; cursor: not-allowed; }
+  button:focus-visible, .option:focus-within { outline: 3px solid #f0a020; outline-offset: 2px; }
+  .error { color: #b3261e; font-size: 15px; min-height: 22px; margin-top: 8px; }
+  .score { font-size: 40px; font-weight: bold; margin: 8px 0; }
+  .review-item { border-top: 1px solid #e3e3ea; padding: 10px 0; font-size: 15px; }
+  .right { color: #1e7a3c; }
+  .wrong { color: #b3261e; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+
+<main class="card">
+
+  <!-- Start screen -->
+  <section id="start-screen">
+    <h1>Lingoprobe – Kannada Vocab MCQ</h1>
+    <p class="muted">10 questions. Pick the Kannada word for each English word.</p>
+    <button id="start-btn">Start quiz</button>
+  </section>
+
+  <!-- Question screen -->
+  <section id="quiz-screen" class="hidden">
+    <div class="progress-text" id="progress-text">Question 1 of 10</div>
+    <div class="bar"><div class="bar-fill" id="bar-fill"></div></div>
+    <h2 id="question-text">Question</h2>
+    <form id="options-form"></form>
+    <div class="error" id="error-text" role="alert"></div>
+    <div class="buttons">
+      <button class="secondary" id="prev-btn">Previous</button>
+      <button id="next-btn">Next</button>
+    </div>
+  </section>
+
+  <!-- Result screen -->
+  <section id="result-screen" class="hidden">
+    <h1>Your result</h1>
+    <div class="score" id="score-text">0/10</div>
+    <p class="muted" id="score-message"></p>
+    <div id="review-list"></div>
+    <div class="buttons">
+      <button id="restart-btn">Try again</button>
+    </div>
+  </section>
+
+</main>
+
+<script>
+  // ---------- Quiz data (Kannada words need checking by a fluent speaker) ----------
+  const questions = [
+    { english: "Water",  options: [["ಹಾಲು","haalu"],["ನೀರು","neeru"],["ಮನೆ","mane"],["ಮರ","mara"]], answer: 1 },
+    { english: "Book",   options: [["ಪುಸ್ತಕ","pustaka"],["ಊಟ","oota"],["ಹೂವು","hoovu"],["ಅಮ್ಮ","amma"]], answer: 0 },
+    { english: "House",  options: [["ಮರ","mara"],["ಹಾಲು","haalu"],["ಮನೆ","mane"],["ಸೂರ್ಯ","soorya"]], answer: 2 },
+    { english: "Meal",   options: [["ನೀರು","neeru"],["ಪುಸ್ತಕ","pustaka"],["ಸ್ನೇಹಿತ","snehita"],["ಊಟ","oota"]], answer: 3 },
+    { english: "Sun",    options: [["ಸೂರ್ಯ","soorya"],["ಮನೆ","mane"],["ಹೂವು","hoovu"],["ಹಾಲು","haalu"]], answer: 0 },
+    { english: "Mother", options: [["ಮರ","mara"],["ಅಮ್ಮ","amma"],["ಊಟ","oota"],["ನೀರು","neeru"]], answer: 1 },
+    { english: "Flower", options: [["ಸ್ನೇಹಿತ","snehita"],["ಸೂರ್ಯ","soorya"],["ಹೂವು","hoovu"],["ಪುಸ್ತಕ","pustaka"]], answer: 2 },
+    { english: "Tree",   options: [["ಹಾಲು","haalu"],["ಅಮ್ಮ","amma"],["ಮನೆ","mane"],["ಮರ","mara"]], answer: 3 },
+    { english: "Milk",   options: [["ಹಾಲು","haalu"],["ಹೂವು","hoovu"],["ನೀರು","neeru"],["ಊಟ","oota"]], answer: 0 },
+    { english: "Friend", options: [["ಮನೆ","mane"],["ಸ್ನೇಹಿತ","snehita"],["ಸೂರ್ಯ","soorya"],["ಅಮ್ಮ","amma"]], answer: 1 }
+  ];
+
+  // ---------- Saved state (kept if the page is refreshed) ----------
+  const SAVE_KEY = "lingoprobe-mcq-v1";
+  let state = { started: false, current: 0, answers: [], submitted: false };
+
+  function saveState() {
+    try { localStorage.setItem(SAVE_KEY, JSON.stringify(state)); } catch (e) { /* storage not available */ }
+  }
+
+  function loadState() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(SAVE_KEY));
+      if (saved && Array.isArray(saved.answers)) state = saved;
+    } catch (e) { /* ignore broken data */ }
+  }
+
+  // ---------- Screens ----------
+  const startScreen  = document.getElementById("start-screen");
+  const quizScreen   = document.getElementById("quiz-screen");
+  const resultScreen = document.getElementById("result-screen");
+
+  function showScreen(screen) {
+    startScreen.classList.add("hidden");
+    quizScreen.classList.add("hidden");
+    resultScreen.classList.add("hidden");
+    screen.classList.remove("hidden");
+  }
+
+  // ---------- Question screen ----------
+  const form      = document.getElementById("options-form");
+  const errorText = document.getElementById("error-text");
+  const prevBtn   = document.getElementById("prev-btn");
+  const nextBtn   = document.getElementById("next-btn");
+
+  function showQuestion() {
+    const q = questions[state.current];
+    document.getElementById("progress-text").textContent =
+      "Question " + (state.current + 1) + " of " + questions.length;
+    document.getElementById("bar-fill").style.width =
+      ((state.current + 1) / questions.length * 100) + "%";
+    document.getElementById("question-text").textContent =
+      "What is the Kannada word for \"" + q.english + "\"?";
+
+    form.innerHTML = "";
+    q.options.forEach(function (opt, i) {
+      const label = document.createElement("label");
+      label.className = "option";
+      const input = document.createElement("input");
+      input.type = "radio";
+      input.name = "answer";
+      input.value = i;
+      if (state.answers[state.current] === i) {
+        input.checked = true;
+        label.classList.add("selected");
+      }
+      input.addEventListener("change", function () {
+        state.answers[state.current] = i;
+        errorText.textContent = "";
+        saveState();
+        document.querySelectorAll(".option").forEach(function (o) { o.classList.remove("selected"); });
+        label.classList.add("selected");
+      });
+      const word = document.createElement("span");
+      word.textContent = opt[0] + " ";
+      const roman = document.createElement("span");
+      roman.className = "roman";
+      roman.textContent = "(" + opt[1] + ")";
+      word.appendChild(roman);
+      label.appendChild(input);
+      label.appendChild(word);
+      form.appendChild(label);
+    });
+
+    errorText.textContent = "";
+    prevBtn.disabled = state.current === 0;
+    nextBtn.disabled = false;
+    nextBtn.textContent = state.current === questions.length - 1 ? "Submit" : "Next";
+  }
+
+  // Stop the Enter key inside the options from reloading the page
+  form.addEventListener("submit", function (e) { e.preventDefault(); });
+
+  prevBtn.addEventListener("click", function () {
+    if (state.current > 0) {
+      state.current--;
+      saveState();
+      showQuestion();
+    }
+  });
+
+  nextBtn.addEventListener("click", function () {
+    if (state.answers[state.current] === undefined || state.answers[state.current] === null) {
+      errorText.textContent = "Pick an answer first.";
+      return;
+    }
+    if (state.current < questions.length - 1) {
+      state.current++;
+      saveState();
+      showQuestion();
+    } else {
+      submitQuiz();
+    }
+  });
+
+  // ---------- Submit (only once, even on double-click) ----------
+  function submitQuiz() {
+    if (state.submitted) return;
+    nextBtn.disabled = true;
+    state.submitted = true;
+    saveState();
+    showResult();
+  }
+
+  // ---------- Result screen ----------
+  function showResult() {
+    let score = 0;
+    const list = document.getElementById("review-list");
+    list.innerHTML = "";
+
+    questions.forEach(function (q, i) {
+      const chosen = state.answers[i];
+      const isRight = chosen === q.answer;
+      if (isRight) score++;
+
+      const item = document.createElement("div");
+      item.className = "review-item";
+      const yourAnswer = chosen === undefined || chosen === null ? "No answer" : q.options[chosen][0];
+      item.innerHTML = "";
+      const line1 = document.createElement("div");
+      line1.textContent = (i + 1) + ". " + q.english + " – ";
+      const mark = document.createElement("span");
+      mark.className = isRight ? "right" : "wrong";
+      mark.textContent = isRight ? "Correct" : "Wrong";
+      line1.appendChild(mark);
+      const line2 = document.createElement("div");
+      line2.className = "muted";
+      line2.textContent = "Your answer: " + yourAnswer +
+        (isRight ? "" : " · Correct: " + q.options[q.answer][0] + " (" + q.options[q.answer][1] + ")");
+      item.appendChild(line1);
+      item.appendChild(line2);
+      list.appendChild(item);
+    });
+
+    document.getElementById("score-text").textContent = score + "/" + questions.length;
+    document.getElementById("score-message").textContent =
+      score === questions.length ? "Perfect score!" :
+      score >= 7 ? "Good job! Check the ones you missed below." :
+      "Keep practising. Review the answers below.";
+    showScreen(resultScreen);
+  }
+
+  // ---------- Start and restart ----------
+  document.getElementById("start-btn").addEventListener("click", function () {
+    state = { started: true, current: 0, answers: [], submitted: false };
+    saveState();
+    showScreen(quizScreen);
+    showQuestion();
+  });
+
+  document.getElementById("restart-btn").addEventListener("click", function () {
+    state = { started: true, current: 0, answers: [], submitted: false };
+    saveState();
+    showScreen(quizScreen);
+    showQuestion();
+  });
+
+  // ---------- On page load: continue where the learner left off ----------
+  loadState();
+  if (state.submitted) {
+    showResult();
+  } else if (state.started) {
+    showScreen(quizScreen);
+    showQuestion();
+  } else {
+    showScreen(startScreen);
+  }
+</script>
+</body>
+</html>
