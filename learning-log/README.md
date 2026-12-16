@@ -27,7 +27,7 @@ My personal website, with my about, experience, projects, skills and contact det
 | 2 | **LingoFlip** | A Kannada word quiz with 4 choices, a timer, lives and streaks. | [Live](https://mehekuza.github.io/lingotran-internship/lingoflip/) · [Code](../lingoflip/) |
 | 3 | **LingoQuest (Quizora)** | A retro arcade word quiz in English, Kannada and Spanish for Kids, Teens and Pros. | [Live](https://mehekuza.github.io/lingotran-internship/lingoquest/) · [Code](../lingoquest/) |
 | 4 | **LingoVault** | A SQLite database of words, learners and attempts, built while learning SQL. | [SQL file](lingovault.sql) · [Glossary](glossary.md) |
-| 5 | **LingoProbe** | QA testing of a Kannada MCQ activity: test cases and bug reports. | [Live](https://mehekuza.github.io/lingotran-internship/day8-lingoprobe/) · [Report](../day8-lingoprobe/lingoprobe.md) |
+| 5 | **LingoProbe** | QA testing of a Kannada MCQ activity: test cases and bug reports. | [Live](https://mehekuza.github.io/lingotran-internship/lingoprobe/) · [Report](../lingoprobe/lingoprobe.md) |
 
 ---
 

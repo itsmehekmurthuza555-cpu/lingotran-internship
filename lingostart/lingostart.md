@@ -187,7 +187,7 @@ git push
 - ▶️ `node file.js` runs a JavaScript file right in the terminal.
 
 **Folder organisation**
-- I keep **one main repo** for the whole internship and make a **new folder for each day's task** inside it (like `day8-lingoprobe/`, `day9/`).
+- I keep **one main repo** for the whole internship and make a **new folder for each task** inside it (like `lingoprobe/`, `lingolens/`).
 - Way cleaner than making a new repo every single day. Learned that the hard way 💀
 
 ---
