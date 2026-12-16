@@ -20,6 +20,7 @@ Git helps us track the changes made to those files.
 - **Loop**: repeats code for each item, so you don't have to write it again and again. Example: `for (let word of words) { ... }`
 
 # SQL words (Day 7 – LingoVault)
+
 Today I built a small database called LingoVault in DB Browser for SQLite. It has 3 tables: words (my 5 vocab words like Avoid and Ineffable), learners (Anisha, Fathima and Zahra) and attempts (10 tries showing who got which word right or wrong). These are the 5 terms that finally made sense to me while building it.
 
 6. Primary Key – The unique ID for every row, like a roll number. No two rows can have the same one and it can't be empty. In my words table, word_id is the primary key, so Avoid is always 1 and Ineffable is always 3.
